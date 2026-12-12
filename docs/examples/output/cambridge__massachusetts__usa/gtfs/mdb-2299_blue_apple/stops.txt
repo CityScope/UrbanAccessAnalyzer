@@ -1,0 +1,8 @@
+stop_id,stop_code,stop_name,stop_desc,stop_lat,stop_lon,zone_id,stop_url,location_type,parent_station,stop_timezone,wheelchair_boarding,platform_code,tts_stop_name
+4205178,,Mansfield MBTA,,42.032634959410544,-71.21982175926358,,,0,,America/New_York,0,,
+1,,Newton Riverside MBTA Station,,42.33485234460848,-71.25437831511708,,,0,,,,,
+4205179,,Terminal A - Arrivals,,42.36430199120515,-71.02035346533937,,,0,,America/New_York,0,,
+4205180,,Terminal B - Arrivals,,42.36308782843079,-71.01916981750537,,,0,,America/New_York,0,,
+4205181,,Terminal B - Arrivals,,42.36363143403638,-71.01843527703626,,,0,,America/New_York,0,,
+4205182,,Terminal C - Arrivals,,42.36748215967813,-71.01810743990518,,,0,,America/New_York,0,,
+4205183,,Terminal E - Arrivals,,42.369823054008414,-71.02077255467596,,,0,,America/New_York,0,,

@@ -1,0 +1,39 @@
+stop_id,stop_city
+2535801,St Albans
+2535802,Essex Junction
+2535860,Waterbury
+2535861,Montpelier
+2535862,Randolph
+2535863,White River Junction
+2535864,Windsor
+2535865,Claremont
+2535866,Bellows Falls
+2535867,Brattleboro
+2535868,Greenfield
+2535869,Northampton
+2535870,Holyoke
+2535871,Springfield
+2535872,Windsor Locks
+2535873,Hartford
+2535874,Berlin
+2535875,Meriden
+2535876,Wallingford
+2535877,New Haven
+2535878,Bridgeport
+2535879,Stamford
+2535880,Manhattan Community Board 4
+2535881,Newark
+2535882,Iselin
+2535883,Trenton
+2535884,Philadelphia
+2535885,Wilmington
+2535886,Baltimore
+2535887,Baltimore
+2535888,New Carrollton
+2535889,"Washington, DC"
+2618100,Rutland
+2618101,Castleton
+2618102,Fort Edward
+2618587,Boston
+2618588,Montpelier
+2618589,Burlington

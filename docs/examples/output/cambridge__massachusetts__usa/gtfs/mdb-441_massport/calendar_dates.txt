@@ -1,0 +1,18 @@
+service_id,date,holiday_name,exception_type
+c_72147_b_87620_d_79,20261209,Massport December 9th,2
+c_72147_b_87620_d_31,20261209,Massport December 9th,2
+c_72147_b_87620_d_127,20261209,Massport December 9th,2
+c_72094_b_87289_d_96,20261220,Modified Service,2
+c_72094_b_87289_d_64,20270103,Woburn Weekday Service – Christmas/New Year,2
+c_72094_b_87289_d_64,20261227,Woburn Weekday Service – Christmas/New Year,2
+c_72094_b_87289_d_64,20261220,Modified Service,2
+c_72094_b_87289_d_32,20270102,Woburn Weekday Service – Christmas/New Year,2
+c_72094_b_87289_d_32,20261226,Woburn Weekday Service – Christmas/New Year,2
+c_72094_b_87289_d_127,20261220,Modified Service,2
+c_71756_b_87288_d_79,20261209,Massport December 9th,2
+c_71756_b_87288_d_48,20261225,Christmas Day,2
+c_71756_b_87288_d_31,20261225,Christmas Day,2
+c_71756_b_87288_d_31,20261209,Massport December 9th,2
+c_71756_b_87288_d_127,20261225,Christmas Day,2
+c_71756_b_87288_d_127,20261209,Massport December 9th,2
+c_71717_b_none_d_0,20261220,Modified Service,1

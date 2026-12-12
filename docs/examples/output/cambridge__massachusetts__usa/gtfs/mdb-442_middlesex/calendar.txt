@@ -1,0 +1,2 @@
+service_id,monday,tuesday,wednesday,thursday,friday,saturday,sunday,start_date,end_date
+Year Round (Weekday) / middlesex-ma-us_gtfsm.zip,1,1,1,1,1,0,0,20260731,20270129

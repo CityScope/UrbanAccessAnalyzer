@@ -1,0 +1,5 @@
+﻿route_id,agency_id,route_short_name,route_long_name,route_desc,route_type,route_url,route_color,route_text_color,route_sort_order,continuous_pickup,continuous_drop_off
+BX93N,BX,,Boston Express 93 North,,3,,005595,FFEE00,,,
+BX93S,BX,,Boston Express 93 South,,3,,005595,FFEE00,,,
+BX3N,BX,,Boston Express 3 North,,3,,005595,FFEE00,,,
+BX3S,BX,,Boston Express 3 South,,3,,005595,FFEE00,,,

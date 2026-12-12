@@ -1,0 +1,6 @@
+stop_id,stop_code,stop_name,stop_desc,stop_lat,stop_lon,zone_id,stop_url,location_type,parent_station,stop_timezone,wheelchair_boarding,platform_code,tts_stop_name
+831907,,Haymarket Station,,42.36301568941759,-71.05833180737494,,,0,,America/New_York,0,,
+831904,,Alewife Station,,42.395452770605,-71.142535842606,,,0,,America/New_York,0,,
+831908,,MITRE,,42.504777898214,-71.236252093254,,,0,,America/New_York,0,,
+831910,,Crosby Center,,42.510461003215,-71.248422654106,,,0,,America/New_York,0,,
+831909,,E Ink,,42.530488,-71.277932,,,0,,America/New_York,0,,

@@ -29,6 +29,7 @@ class CsrNetwork:
     Built from node and edge tables (``node_id``; ``u``, ``v``, ``length_m``); edges are made undirected and unique.
     """
     def __init__(self, nodes: pl.DataFrame, edges: pl.DataFrame, crs: str):
+        """Build the compressed sparse row network from node and edge tables."""
         self.crs = crs
         ids = nodes["node_id"].to_numpy()
         self.node_index = {int(i): k for k, i in enumerate(ids)}   # only used for small lookups; bulk work uses searchsorted

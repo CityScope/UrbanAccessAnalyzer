@@ -1,0 +1,2 @@
+route_id,agency_id,route_short_name,route_long_name,route_desc,route_type,route_url,route_color,route_text_color,continuous_pickup,continuous_drop_off,route_sort_order
+4511,555,,Middlesex 3 TMA Shuttle,,3,https://irp-cdn.multiscreensite.com/c0f631b0/files/uploaded/M3TMA%20Shuttle%20Schedule%2010-31-18.pdf,48b263,ffffff,1,1,1

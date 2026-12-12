@@ -1,0 +1,25 @@
+route_id,agency_id,route_short_name,route_long_name,route_desc,route_type,route_color,route_text_color
+90bc42db-b22a-4a51-949e-1695059bb07c,478a27db-1bf2-463e-9806-f038e89fc0ae,"RT105","Route 105","Blandin Hub to Golden Triangle locations via West Natick",3,DC143C,000000
+5a87551c-7a13-40c6-aaf3-16a66c7b7b31,478a27db-1bf2-463e-9806-f038e89fc0ae,"RT309","Route 309","Southborough MBTA to Natick Mall",3,DC143C,000000
+109a14ba-9c77-4dd1-aecc-e44f4d71b736,478a27db-1bf2-463e-9806-f038e89fc0ae,"RT304","Route 304","Milford Library to Milford Crossing",3,DC143C,000000
+39e5c60f-1601-404d-8760-adc5b0d972e3,478a27db-1bf2-463e-9806-f038e89fc0ae,"RT306","Route 306","Blandin Hub to Milford Library",3,DC143C,000000
+5a106bb1-3283-426c-af81-47ce1bc078fd,478a27db-1bf2-463e-9806-f038e89fc0ae,"RT301","Route 301","Nobscot to Natick Center MBTA",3,DC143C,000000
+41f46a2b-8a33-4d9f-b7cf-34918908ef76,478a27db-1bf2-463e-9806-f038e89fc0ae,"RT104","Route 104","Blandin Hub to Market Basket",3,DC143C,000000
+17acd85e-b2fb-41a0-a179-87c20b57dd03,478a27db-1bf2-463e-9806-f038e89fc0ae,"NCS","MathWorks Natick Shuttle","MathWorks Natick Shuttle",3,DC143C,000000
+33f76057-92bb-4be0-9113-472a403e114a,478a27db-1bf2-463e-9806-f038e89fc0ae,"RT204","Route 204","Shaws Target along Route 20 Marlborough",3,DC143C,000000
+ef8adf47-8d22-4114-bd35-38f80210912e,478a27db-1bf2-463e-9806-f038e89fc0ae,"MWES","MathWorks Framingham Shuttle","MathWorks Framingham Shuttle",3,DC143C,000000
+aa251eb6-f57d-42d2-bcbc-e7b4bea34618,478a27db-1bf2-463e-9806-f038e89fc0ae,"MBCS","Mass Bay Campus to Campus Shuttle","Mass Bay Campus to Campus Shuttle",3,DC143C,000000
+8c0ac062-1d51-44f0-88da-35dadb6db8d8,478a27db-1bf2-463e-9806-f038e89fc0ae,"RT305","Route 305","Blandin Hub to Dell Hopkinton",3,DC143C,000000
+0f6e2e98-4f45-4a3b-9927-651580424363,478a27db-1bf2-463e-9806-f038e89fc0ae,"RT101","Route 101","Banana Lot to MW Medical FSU Framingham Common",3,DC143C,000000
+f9f1a217-833b-42ef-affc-edc28e302365,478a27db-1bf2-463e-9806-f038e89fc0ae,"RT302","Route 302","Southborough MBTA to Solmon Pond Mall",3,DC143C,000000
+21dcda20-8bd8-42fe-b1d4-62c941cfc699,478a27db-1bf2-463e-9806-f038e89fc0ae,"RT206","Route 206","West Natick MBTA to Natick Mall",3,DC143C,000000
+6a107477-99d5-416a-aa74-32c1380cb4d2,478a27db-1bf2-463e-9806-f038e89fc0ae,"RT102","Route 102","Blandin Hub to Natick Mall to Sherwood Plaza and to Blandin",3,DC143C,000000
+7ccc30f0-4e61-40db-8aa8-c1dfd1cc4ac0,478a27db-1bf2-463e-9806-f038e89fc0ae,"RT202","Route 202","Natick Center MBTA to Ashland MBTA",3,DC143C,000000
+e12e5fa1-ce20-4d6f-8743-ac9a92c38fd9,478a27db-1bf2-463e-9806-f038e89fc0ae,"RT103","Route 103","Blandin to Banana Lot to the Mall FHS and Saxonville via Concord",3,DC143C,000000
+bb870ab1-5972-4262-b756-62ee2188a1af,478a27db-1bf2-463e-9806-f038e89fc0ae,"495C","495 Connector","Shuttle Connecting the Franklin MBTA to the South Acton MBTA Station",3,DC143C,000000
+b67f000e-363d-4226-b898-f0b3377daccf,478a27db-1bf2-463e-9806-f038e89fc0ae,"RT203","Route 203","Nobscot to the Natick Mall",3,DC143C,000000
+09e41648-49ee-4f18-99b3-3a9c3a21a82a,478a27db-1bf2-463e-9806-f038e89fc0ae,"RT108","Route 108","Downtown Marlborough Loop",3,DC143C,000000
+f1a34375-d08d-4645-a3e6-b3d60a895644,478a27db-1bf2-463e-9806-f038e89fc0ae,"MBRS","Mass Bay Riverside Shuttle","Mass Bay Riverside Shuttle",3,DC143C,000000
+c095473d-2171-4dbf-8cb2-29bab0257af4,478a27db-1bf2-463e-9806-f038e89fc0ae,"RT207","Route 207","Banana Lot to Downtown Marlborough",3,DC143C,000000
+90d7a156-65f8-461e-a188-d39f0c425b0e,478a27db-1bf2-463e-9806-f038e89fc0ae,"RT107","Route 107","Banana Lot to NY Ave Staples",3,DC143C,000000
+6ea4e266-f812-44bc-982e-18bf67059441,478a27db-1bf2-463e-9806-f038e89fc0ae,"RT201","Route 201","Natick Mall Woodland Station ",3,DC143C,000000

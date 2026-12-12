@@ -1,0 +1,2 @@
+agency_id,agency_name,agency_url,agency_timezone,agency_lang
+447,Lowell Regional Transit Authority,http://www.lrta.com,America/New_York,en

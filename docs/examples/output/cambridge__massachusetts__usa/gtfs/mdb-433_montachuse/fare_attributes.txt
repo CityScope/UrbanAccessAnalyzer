@@ -1,0 +1,10 @@
+agency_id,fare_id,price,currency_type,payment_method,transfers,transfer_duration
+401,1724,0.00,USD,0,1,0
+401,1725,0.00,USD,0,0,0
+401,1727,0.00,USD,0,0,0
+401,1728,0.00,USD,0,0,0
+401,2379,0.00,USD,0,0,0
+401,5008,0.00,USD,0,0,0
+401,5021,0.00,USD,0,0,0
+401,5111,0.00,USD,0,0,0
+401,5170,0.00,USD,0,0,0

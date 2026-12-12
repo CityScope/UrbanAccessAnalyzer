@@ -110,6 +110,7 @@ class StreetNetwork:
     """
 
     def __init__(self, nodes: pl.DataFrame, edges: pl.DataFrame, crs: str):
+        """Hold the street network nodes and edges and their CRS."""
         self.nodes = nodes
         self.edges = edges
         self.crs = crs
@@ -432,6 +433,7 @@ class AccessibilityAnalyzer:
     """Orchestrates a :class:`StreetNetwork` + :class:`PointsOfInterest` into isochrones."""
 
     def __init__(self, street_network: StreetNetwork, points: PointsOfInterest):
+        """Pair a street network with the points of interest to reach."""
         self.street_network = street_network
         self.points = points
 

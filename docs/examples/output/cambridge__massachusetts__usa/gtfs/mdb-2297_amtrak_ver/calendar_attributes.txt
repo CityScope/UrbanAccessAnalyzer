@@ -1,0 +1,8 @@
+service_id,service_description
+c_70808_b_83677_d_80,Megabus - Burlington (FSu)
+c_20409_b_80131_d_97,Year Round (MSaSu)
+c_20409_b_80131_d_96,Year Round (Weekend)
+c_20409_b_80131_d_31,Year Round (Weekday)
+c_20409_b_80131_d_30,Year Round (TuWThF)
+c_20409_b_80131_d_127,Year Round (All days of week)
+c_20409_b_80131_d_1,Year Round (Monday only)

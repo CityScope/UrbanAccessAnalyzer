@@ -1,0 +1,201 @@
+service_id,service_description,service_schedule_name,service_schedule_type,service_schedule_typicality,rating_start_date,rating_end_date,rating_description
+BUS20264-hbb46017-Sunday-02,Sunday schedule,Sunday,Sunday,1,20260906,20261212,Fall
+BUS20264-hbb46fr1-Weekday-02,Friday schedule,Friday,Weekday,1,20260906,20261212,Fall
+BUS20264-hbb46wk1-Weekday-02,Monday - Thursday schedule,Monday - Thursday,Weekday,1,20260906,20261212,Fall
+BUS20264-hbc46046-Saturday-02,Saturday schedule,Saturday,Saturday,1,20260906,20261212,Fall
+BUS20264-hbc46f41-Weekday-02,Weekday schedule (reduced service),Weekday (reduced service),Weekday,5,20260906,20261212,Fall
+BUS20264-hbc46wk1-Weekday-02,Monday - Thursday schedule,Monday - Thursday,Weekday,1,20260906,20261212,Fall
+BUS20264-hbg46017-Sunday-02,Sunday schedule,Sunday,Sunday,1,20260906,20261212,Fall
+BUS20264-hbg46fr1-Weekday-02,Friday schedule,Friday,Weekday,1,20260906,20261212,Fall
+BUS20264-hbg46wk1-Weekday-02,Monday - Thursday schedule,Monday - Thursday,Weekday,1,20260906,20261212,Fall
+BUS20264-hbl46027-Sunday-02,Sunday schedule,Sunday,Sunday,1,20260906,20261212,Fall
+BUS20264-hbl46f21-Weekday-02,Weekday schedule (modified service),Weekday (modified service),Weekday,4,20260906,20261212,Fall
+BUS20264-hbl46wk1-Weekday-02,Monday - Thursday schedule,Monday - Thursday,Weekday,1,20260906,20261212,Fall
+BUS20264-hbq46017-Sunday-02,Sunday schedule,Sunday,Sunday,1,20260906,20261212,Fall
+BUS20264-hbq46fr1-Weekday-02,Friday schedule,Friday,Weekday,1,20260906,20261212,Fall
+BUS20264-hbq46wk1-Weekday-02,Monday - Thursday schedule,Monday - Thursday,Weekday,1,20260906,20261212,Fall
+BUS20264-hbs46fr1-Weekday-02,Friday schedule,Friday,Weekday,1,20260906,20261212,Fall
+BUS20264-hbs46sw1-Weekday-02,Weekday schedule,Weekday,Weekday,1,20260906,20261212,Fall
+BUS20264-hbs46sw7-Sunday-02,Sunday schedule,Sunday,Sunday,1,20260906,20261212,Fall
+BUS20264-hbt46017-Sunday-02,Sunday schedule,Sunday,Sunday,1,20260906,20261212,Fall
+BUS20264-hbt46fr1-Weekday-02,Friday schedule,Friday,Weekday,1,20260906,20261212,Fall
+BUS20264-hbt46wk1-Weekday-02,Monday - Thursday schedule,Monday - Thursday,Weekday,1,20260906,20261212,Fall
+BUS20264-sbc46w16-Saturday-01,Saturday schedule (modified service),Saturday (modified service),Saturday,4,20260906,20261212,Fall
+BUS20264-sbc46w17-Sunday-01,Sunday schedule (modified service),Sunday (modified service),Sunday,4,20260906,20261212,Fall
+BUS20264-sbc46wf1-Weekday-01,Weekday schedule (modified service),Weekday (modified service),Weekday,4,20260906,20261212,Fall
+BUS20271-hba17011-Weekday-02,Weekday schedule,Weekday,Weekday,1,20261213,20270403,Winter
+BUS20271-hba17ns1-Weekday-02,Weekday schedule (no school),Weekday (no school),Weekday,1,20261213,20270403,Winter
+BUS20271-hbb17fr1-Weekday-02,Friday schedule,Friday,Weekday,1,20261213,20270403,Winter
+BUS20271-hbb17sf1-Weekday-02,Friday schedule (no school),Friday,Weekday,1,20261213,20270403,Winter
+BUS20271-hbb17sn1-Weekday-02,Monday - Thursday schedule (no school),Monday - Thursday (no school),Weekday,1,20261213,20270403,Winter
+BUS20271-hbc17fr1-Weekday-02,Friday schedule,Friday,Weekday,1,20261213,20270403,Winter
+BUS20271-hbc17sf1-Weekday-02,Friday schedule (no school),Friday,Weekday,1,20261213,20270403,Winter
+BUS20271-hbc17sn1-Weekday-02,Monday - Thursday schedule (no school),Monday - Thursday (no school),Weekday,1,20261213,20270403,Winter
+BUS20271-hbf17011-Weekday-02,Weekday schedule,Weekday,Weekday,1,20261213,20270403,Winter
+BUS20271-hbf17ns1-Weekday-02,Weekday schedule (no school),Weekday (no school),Weekday,1,20261213,20270403,Winter
+BUS20271-hbg17fr1-Weekday-02,Friday schedule,Friday,Weekday,1,20261213,20270403,Winter
+BUS20271-hbg17sf1-Weekday-02,Friday schedule (no school),Friday,Weekday,1,20261213,20270403,Winter
+BUS20271-hbg17sn1-Weekday-02,Monday - Thursday schedule (no school),Monday - Thursday (no school),Weekday,1,20261213,20270403,Winter
+BUS20271-hbl17fr1-Weekday-02,Friday schedule,Friday,Weekday,1,20261213,20270403,Winter
+BUS20271-hbl17sf1-Weekday-02,Friday schedule (no school),Friday,Weekday,1,20261213,20270403,Winter
+BUS20271-hbl17sn1-Weekday-02,Monday - Thursday schedule (no school),Monday - Thursday (no school),Weekday,1,20261213,20270403,Winter
+BUS20271-hbq17fr1-Weekday-02,Friday schedule,Friday,Weekday,1,20261213,20270403,Winter
+BUS20271-hbq17sf1-Weekday-02,Friday schedule (no school),Friday,Weekday,1,20261213,20270403,Winter
+BUS20271-hbq17sn1-Weekday-02,Monday - Thursday schedule (no school),Monday - Thursday (no school),Weekday,1,20261213,20270403,Winter
+BUS20271-hbs17fr1-Weekday-02,Friday schedule,Friday,Weekday,1,20261213,20270403,Winter
+BUS20271-hbs17sf1-Weekday-02,Friday schedule (no school),Friday,Weekday,1,20261213,20270403,Winter
+BUS20271-hbs17sn1-Weekday-02,Monday - Thursday schedule (no school),Monday - Thursday (no school),Weekday,1,20261213,20270403,Winter
+BUS20271-hbt17fr1-Weekday-02,Friday schedule,Friday,Weekday,1,20261213,20270403,Winter
+BUS20271-hbt17sf1-Weekday-02,Friday schedule (no school),Friday,Weekday,1,20261213,20270403,Winter
+BUS20271-hbt17sn1-Weekday-02,Monday - Thursday schedule (no school),Monday - Thursday (no school),Weekday,1,20261213,20270403,Winter
+BUS20271-htn17fr1-Weekday-02,Friday schedule,Friday,Weekday,1,20261213,20270403,Winter
+BUS20271-htn17sf1-Weekday-02,Friday schedule (no school),Friday,Weekday,1,20261213,20270403,Winter
+BUS20271-htn17sn1-Weekday-02,Monday - Thursday schedule (no school),Monday - Thursday (no school),Weekday,1,20261213,20270403,Winter
+Blue-43-Friday-0004c,Friday schedule (None),Friday (None),Friday,4,20261212,20261220,Winter 2027
+Blue-43-Saturday-0004c,Saturday schedule (None),Saturday (None),Saturday,4,20261212,20261220,Winter 2027
+Blue-43-Sunday-0004c,Sunday schedule (None),Sunday (None),Sunday,4,20261212,20261220,Winter 2027
+Blue-43-Weekday-0004c,Weekday schedule (None),Weekday (None),Weekday,4,20261212,20261220,Winter 2027
+Blue-44-Friday-0004c,Friday schedule (None),Friday (None),Friday,4,20261212,20261220,Winter 2027
+Blue-44-Saturday-0004c,Saturday schedule (None),Saturday (None),Saturday,4,20261212,20261220,Winter 2027
+Blue-44-Sunday-0004c,Sunday schedule (None),Sunday (None),Sunday,4,20261212,20261220,Winter 2027
+Blue-44-Weekday-0004c,Weekday schedule (None),Weekday (None),Weekday,4,20261212,20261220,Winter 2027
+Boat-1-Wdy-BlueLineSurge-Fll-26,Weekday schedule,Weekday,Weekday,1,20261013,,Fall/Winter
+Boat-EastBoston-Sa-BlueLineSurge-Fll-26,Saturday schedule,Saturday,Saturday,1,20261013,,Fall/Winter
+Boat-EastBoston-Saturday-Fall-26,Saturday schedule,Saturday,Saturday,1,20261013,,Fall/Winter
+Boat-EastBoston-Su-BlueLineSurge-Fll-26,Sunday schedule,Sunday,Sunday,1,20261013,,Fall/Winter
+Boat-EastBoston-Sunday-Fall-26,Sunday schedule,Sunday,Sunday,1,20261013,,Fall/Winter
+Boat-EastBoston-Weekday-Fall-26,Weekday schedule,Weekday,Weekday,1,20261013,,Fall/Winter
+Boat-F1-Wdy-AfterThanksg-XME-NYE-Fll-26,Weekday schedule,Weekday,Weekday,1,20261013,,Fall/Winter
+Boat-F1-Weekday-Fall-26,Weekday schedule,Weekday,Weekday,1,20261013,,Fall/Winter
+Boat-F10-Weekday-Fall-26,Weekday schedule,Weekday,Weekday,1,20261013,,Fall/Winter
+Boat-F2H-Weekday-Fall-26,Weekday schedule,Weekday,Weekday,1,20261013,,Fall/Winter
+Boat-F4-Saturday-Fall-26,Saturday schedule,Saturday,Saturday,1,20261013,,Fall/Winter
+Boat-F4-Sunday-Fall-26,Sunday schedule,Sunday,Sunday,1,20261013,,Fall/Winter
+Boat-F4-Weekday-Fall-26,Weekday schedule,Weekday,Weekday,1,20261013,,Fall/Winter
+Boat-F6-Weekday-Fall-26,Weekday schedule,Weekday,Weekday,1,20261013,,Fall/Winter
+Boat-F7-Weekday-Fall-26,Weekday schedule,Weekday,Weekday,1,20261013,,Fall/Winter
+Boat-Lynn-Weekday-Fall-26,Weekday schedule,Weekday,Weekday,1,20261013,,Fall/Winter
+CR-ForgeParkWalpole-FallWinterWeekday,Weekday schedule,Weekday,Weekday,4,20261026,20270403,Fall/Winter
+CR-FraminghamSouthStation-Dec-EA,Other schedule,Other,Other,4,20261026,20261212,Fall/Winter
+CR-FraminghamSouthStation-Dec-Wkd,Friday schedule,Friday,Friday,4,20261026,20261212,Fall/Winter
+CR-FraminghamSouthStation-Dec-Wknd,Weekend schedule,Weekend,Weekend,4,20261026,20261212,Fall/Winter
+ChristmasDay-NewYearsDay,Holiday (Sunday schedule),Holiday,Sunday,3,20261213,20270403,Winter
+ChristmasEve,Weekday schedule,Weekday,Weekday,1,20261013,,Fall/Winter
+DIV20264-hlb46tf1-Weekday-01,Weekday schedule (modified service),Weekday (modified service),Weekday,4,20260906,20261212,Fall
+DIV20264-hlb46tt1-Weekday-01,Weekday schedule (modified service),Weekday (modified service),Weekday,4,20260906,20261212,Fall
+DIV20264-hlb46tt6-Saturday-01,Saturday schedule (modified service),Saturday (modified service),Saturday,4,20260906,20261212,Fall
+DIV20264-hlb46tt7-Sunday-01,Sunday schedule (modified service),Sunday (modified service),Sunday,4,20260906,20261212,Fall
+DIV20264-hmb46am6-Saturday-01,Saturday schedule (modified service),Saturday (modified service),Saturday,4,20260906,20261212,Fall
+DIV20264-hmo46gf1-Weekday-01,Weekday schedule (modified service),Weekday (modified service),Weekday,4,20260906,20261212,Fall
+DIV20264-hmo46gl1-Weekday-01,Weekday schedule (modified service),Weekday (modified service),Weekday,4,20260906,20261212,Fall
+DIV20264-hmo46gl6-Saturday-01,Saturday schedule (modified service),Saturday (modified service),Saturday,4,20260906,20261212,Fall
+DIV20264-hmo46gl7-Sunday-01,Sunday schedule (modified service),Sunday (modified service),Sunday,4,20260906,20261212,Fall
+DIV20271-hmb17am1-Weekday-01,Weekday schedule (modified service),Weekday (modified service),Weekday,4,20261213,20270403,Winter
+DIV20271-hmb17am6-Saturday-01,Saturday schedule (modified service),Saturday (modified service),Saturday,4,20261213,20270403,Winter
+DIV20271-hmb17am7-Sunday-01,Sunday schedule (modified service),Sunday (modified service),Sunday,4,20261213,20270403,Winter
+DIV20271-hmb17fm1-Weekday-01,Weekday schedule (modified service),Weekday (modified service),Weekday,4,20261213,20270403,Winter
+FALL 2026-NORTHSS-Weekend-1B,Weekend schedule,Weekend,Weekend,1,20261026,,Fall/Winter
+FALL 2026-NORTHSS-Weekend-1B-S6561ad1d,Weekend schedule,Weekend,Weekend,1,20261026,,Fall/Winter
+FALL 2026-NORTHSS-Weekend-1B-S7d8482ee,Weekend schedule,Weekend,Weekend,1,20261026,,Fall/Winter
+FALL 2026-NORTHSS-Weekend-1B-S9d378dcf,Weekend schedule,Weekend,Weekend,1,20261026,,Fall/Winter
+FALL 2026-NORTHWKD-Weekday-1B,Weekday schedule,Weekday,Weekday,1,20261026,,Fall/Winter
+FALL 2026-NORTHWKD-Weekday-1B-S6561ad1d,Weekday schedule,Weekday,Weekday,1,20261026,,Fall/Winter
+FALL 2026-NORTHWKD-Weekday-1B-S7d8482ee,Weekday schedule,Weekday,Weekday,1,20261026,,Fall/Winter
+FALL 2026-NORTHWKD-Weekday-1B-S9d378dcf,Weekday schedule,Weekday,Weekday,1,20261026,,Fall/Winter
+FALL 2026-SOUTHSS-Weekend-1,Weekend schedule,Weekend,Weekend,1,20261026,,Fall/Winter
+FALL 2026-SOUTHSS-Weekend-1-S0b87ffae,Weekend schedule,Weekend,Weekend,1,20261026,,Fall/Winter
+FALL 2026-SOUTHSS-Weekend-1-S85407dc6,Weekend schedule,Weekend,Weekend,1,20261026,,Fall/Winter
+FALL 2026-SOUTHSS-Weekend-1-Sb0e4ed14,Weekend schedule,Weekend,Weekend,1,20261026,,Fall/Winter
+FALL 2026-SOUTHSS-Weekend-1-Sb7371956,Weekend schedule,Weekend,Weekend,1,20261026,,Fall/Winter
+FALL 2026-SOUTHSS-Weekend-1-Sc9a3b080,Weekend schedule,Weekend,Weekend,1,20261026,,Fall/Winter
+FALL 2026-SOUTHSS-Weekend-1-Scb37d3c2,Weekend schedule,Weekend,Weekend,1,20261026,,Fall/Winter
+FALL 2026-SOUTHSS-Weekend-1-Sd88ed885,Weekend schedule,Weekend,Weekend,1,20261026,,Fall/Winter
+FALL 2026-SOUTHSS-Weekend-14,Weekend schedule (modified service),Weekend (modified service),Weekend,4,20261026,,Fall/Winter
+FALL 2026-SOUTHSS-Weekend-14-S85407dc6,Weekend schedule (modified service),Weekend (modified service),Weekend,4,20261026,,Fall/Winter
+FALL 2026-SOUTHSS-Weekend-14-Sb0e4ed14,Weekend schedule (modified service),Weekend (modified service),Weekend,4,20261026,,Fall/Winter
+FALL 2026-SOUTHSS-Weekend-14-Sb7371956,Weekend schedule (modified service),Weekend (modified service),Weekend,4,20261026,,Fall/Winter
+FALL 2026-SOUTHSS-Weekend-14-Sc9a3b080,Weekend schedule (modified service),Weekend (modified service),Weekend,4,20261026,,Fall/Winter
+FALL 2026-SOUTHSS-Weekend-14-Scb37d3c2,Weekend schedule (modified service),Weekend (modified service),Weekend,4,20261026,,Fall/Winter
+FALL 2026-SOUTHSS-Weekend-14-Sd88ed885,Weekend schedule (modified service),Weekend (modified service),Weekend,4,20261026,,Fall/Winter
+FALL 2026-SOUTHSS-Weekend-62-Sf7dfbbb4,Weekend schedule (modified service),Weekend (modified service),Weekend,4,20261026,,Fall/Winter
+FALL 2026-SOUTHWKD-Weekday-14,Weekday schedule (modified service),Weekday (modified service),Weekday,4,20261026,,Fall/Winter
+FALL 2026-SOUTHWKD-Weekday-14-S0b87ffae,Weekday schedule (modified service),Weekday (modified service),Weekday,4,20261026,,Fall/Winter
+FALL 2026-SOUTHWKD-Weekday-14-S85407dc6,Weekday schedule (modified service),Weekday (modified service),Weekday,4,20261026,,Fall/Winter
+FALL 2026-SOUTHWKD-Weekday-14-Sb0e4ed14,Weekday schedule (modified service),Weekday (modified service),Weekday,4,20261026,,Fall/Winter
+FALL 2026-SOUTHWKD-Weekday-14-Sb7371956,Weekday schedule (modified service),Weekday (modified service),Weekday,4,20261026,,Fall/Winter
+FALL 2026-SOUTHWKD-Weekday-14-Sc9a3b080,Weekday schedule (modified service),Weekday (modified service),Weekday,4,20261026,,Fall/Winter
+FALL 2026-SOUTHWKD-Weekday-14-Scb37d3c2,Weekday schedule (modified service),Weekday (modified service),Weekday,4,20261026,,Fall/Winter
+FALL 2026-SOUTHWKD-Weekday-14-Sd88ed885,Weekday schedule (modified service),Weekday (modified service),Weekday,4,20261026,,Fall/Winter
+FALL 2026-SOUTHWKD-Weekday-15,Weekday schedule (modified service),Weekday (modified service),Weekday,4,20261026,,Fall/Winter
+FALL 2026-SOUTHWKD-Weekday-15-S0b87ffae,Weekday schedule (modified service),Weekday (modified service),Weekday,4,20261026,,Fall/Winter
+FALL 2026-SOUTHWKD-Weekday-15-S85407dc6,Weekday schedule (modified service),Weekday (modified service),Weekday,4,20261026,,Fall/Winter
+FALL 2026-SOUTHWKD-Weekday-15-Sb0e4ed14,Weekday schedule (modified service),Weekday (modified service),Weekday,4,20261026,,Fall/Winter
+FALL 2026-SOUTHWKD-Weekday-15-Sb7371956,Weekday schedule (modified service),Weekday (modified service),Weekday,4,20261026,,Fall/Winter
+FALL 2026-SOUTHWKD-Weekday-15-Sc9a3b080,Weekday schedule (modified service),Weekday (modified service),Weekday,4,20261026,,Fall/Winter
+FALL 2026-SOUTHWKD-Weekday-15-Scb37d3c2,Weekday schedule (modified service),Weekday (modified service),Weekday,4,20261026,,Fall/Winter
+FALL 2026-SOUTHWKD-Weekday-15-Sd88ed885,Weekday schedule (modified service),Weekday (modified service),Weekday,4,20261026,,Fall/Winter
+FALL 2026-SOUTHWKD-Weekday-63-Sf7dfbbb4,Weekday schedule (modified service),Weekday (modified service),Weekday,4,20261026,,Fall/Winter
+Fall/WinterWeekday,Weekday schedule (modified service),Weekday (modified service),Weekday,4,20261026,,Fall/Winter
+FallSaturday,Saturday schedule,Saturday,Saturday,1,20260906,20261212,Fall
+FallWeekday,Weekday schedule,Weekday,Weekday,1,20260906,20261212,Fall
+Green-B-9-Friday-949cf,Friday schedule (None),Friday (None),Friday,4,20261204,20261207,Winter 2027
+Green-B-9-Saturday-949cf,Saturday schedule (None),Saturday (None),Saturday,4,20261204,20261207,Winter 2027
+Green-B-9-Sunday-949cf,Sunday schedule (None),Sunday (None),Sunday,4,20261204,20261207,Winter 2027
+Green-B-9-Weekday-949cf,Weekday schedule (None),Weekday (None),Weekday,4,20261204,20261207,Winter 2027
+Green-D-32-Friday-949cf,Friday schedule (None),Friday (None),Friday,4,20261204,20261207,Winter 2027
+Green-D-32-Saturday-949cf,Saturday schedule (None),Saturday (None),Saturday,4,20261204,20261207,Winter 2027
+Green-D-32-Sunday-949cf,Sunday schedule (None),Sunday (None),Sunday,4,20261204,20261207,Winter 2027
+Green-D-32-Weekday-949cf,Weekday schedule (None),Weekday (None),Weekday,4,20261204,20261207,Winter 2027
+LRV20264-alb46011-Weekday-01,Monday - Thursday schedule,Monday - Thursday,Weekday,1,20260906,20261212,Fall
+LRV20264-hlb46016-Saturday-01,Saturday schedule,Saturday,Saturday,1,20260906,20261212,Fall
+LRV20264-hlb46fr1-Weekday-01,Friday schedule,Friday,Weekday,1,20260906,20261212,Fall
+LRV20264-hlm46011-Weekday-01,Monday - Thursday schedule,Monday - Thursday,Weekday,1,20260906,20261212,Fall
+LRV20264-hlm46017-Sunday-01,Sunday schedule,Sunday,Sunday,1,20260906,20261212,Fall
+LRV20264-hlm46fr1-Weekday-01,Friday schedule,Friday,Weekday,1,20260906,20261212,Fall
+LRV20271-hlb17011-Weekday-01,Monday - Thursday schedule,Monday - Thursday,Weekday,1,20261213,20270403,Winter
+LRV20271-hlb17fr1-Weekday-01,Friday schedule,Friday,Weekday,1,20261213,20270403,Winter
+LRV20271-hlb17hl7-Sunday-01,Holiday (Sunday schedule),Holiday,Sunday,3,20261213,20270403,Winter
+LRV20271-hlb17sp7-Sunday-01,Sunday schedule (modified service),Sunday (modified service),Sunday,4,20261213,20270403,Winter
+LRV20271-hlm17011-Weekday-01,Monday - Thursday schedule,Monday - Thursday,Weekday,1,20261213,20270403,Winter
+LRV20271-hlm17fr1-Weekday-01,Friday schedule,Friday,Weekday,1,20261213,20270403,Winter
+MartinLutherKingDay-PresidentsDay,Holiday (Saturday schedule),Holiday,Saturday,3,20261213,20270403,Winter
+NewYearsEve,New Year's Eve schedule,New Year's Eve,Weekday,2,20261213,20270403,Winter
+PRIV20264-hpa46017-Sunday-01,Sunday schedule,Sunday,Sunday,1,20260906,20261212,Fall
+PRIV20264-hpp46017-Sunday-01,Sunday schedule,Sunday,Sunday,1,20260906,20261212,Fall
+PRIV20264-hpp46fr1-Weekday-01,Friday schedule,Friday,Weekday,1,20260906,20261212,Fall
+PRIV20264-hpp46wk1-Weekday-01,Monday - Thursday schedule,Monday - Thursday,Weekday,1,20260906,20261212,Fall
+PRIV20264-hpv46017-Sunday-01,Sunday schedule,Sunday,Sunday,1,20260906,20261212,Fall
+PRIV20271-hpa17011-Weekday-01,Weekday schedule,Weekday,Weekday,1,20261213,20270403,Winter
+PRIV20271-hpp17fr1-Weekday-01,Friday schedule,Friday,Weekday,1,20261213,20270403,Winter
+PRIV20271-hpp17sf1-Weekday-01,Friday schedule (no school),Friday,Weekday,1,20261213,20270403,Winter
+PRIV20271-hpp17sn1-Weekday-01,Monday - Thursday schedule (no school),Monday - Thursday (no school),Weekday,1,20261213,20270403,Winter
+PRIV20271-hpv17011-Weekday-01,Weekday schedule,Weekday,Weekday,1,20261213,20270403,Winter
+RTL20264-hmb46011-Weekday-01,Monday - Thursday schedule,Monday - Thursday,Weekday,1,20260906,20261212,Fall
+RTL20264-hmb46016-Saturday-01,Saturday schedule,Saturday,Saturday,1,20260906,20261212,Fall
+RTL20264-hmb46017-Sunday-01,Sunday schedule,Sunday,Sunday,1,20260906,20261212,Fall
+RTL20264-hmb46fr1-Weekday-01,Friday schedule,Friday,Weekday,1,20260906,20261212,Fall
+RTL20264-hmo46011-Weekday-01,Monday - Thursday schedule,Monday - Thursday,Weekday,1,20260906,20261212,Fall
+RTL20264-hmo46016-Saturday-01,Saturday schedule,Saturday,Saturday,1,20260906,20261212,Fall
+RTL20264-hmo46fr1-Weekday-01,Friday schedule,Friday,Weekday,1,20260906,20261212,Fall
+RTL20264-hms46011-Weekday-01,Monday - Thursday schedule,Monday - Thursday,Weekday,1,20260906,20261212,Fall
+RTL20264-hms46017-Sunday-01,Sunday schedule,Sunday,Sunday,1,20260906,20261212,Fall
+RTL20264-hms46fr1-Weekday-01,Friday schedule,Friday,Weekday,1,20260906,20261212,Fall
+RTL20271-hmb17011-Weekday-01,Monday - Thursday schedule,Monday - Thursday,Weekday,1,20261213,20270403,Winter
+RTL20271-hmb17016-Saturday-01,Saturday schedule,Saturday,Saturday,1,20261213,20270403,Winter
+RTL20271-hmb17017-Sunday-01,Sunday schedule,Sunday,Sunday,1,20261213,20270403,Winter
+RTL20271-hmb17fr1-Weekday-01,Friday schedule,Friday,Weekday,1,20261213,20270403,Winter
+RTL20271-hmo17011-Weekday-01,Monday - Thursday schedule,Monday - Thursday,Weekday,1,20261213,20270403,Winter
+RTL20271-hmo17fr1-Weekday-01,Friday schedule,Friday,Weekday,1,20261213,20270403,Winter
+RTL20271-hms17011-Weekday-01,Monday - Thursday schedule,Monday - Thursday,Weekday,1,20261213,20270403,Winter
+RTL20271-hms17017-Sunday-01,Sunday schedule,Sunday,Sunday,1,20261213,20270403,Winter
+RTL20271-hms17df1-Weekday-01,Weekday schedule (modified service),Weekday (modified service),Weekday,4,20261213,20270403,Winter
+RTL20271-hms17dp1-Weekday-01,Weekday schedule (modified service),Weekday (modified service),Weekday,4,20261213,20270403,Winter
+RTL20271-hms17fr1-Weekday-01,Friday schedule,Friday,Weekday,1,20261213,20270403,Winter
+RTL20271-hms17pd7-Sunday-01,Holiday (Sunday schedule),Holiday,Sunday,3,20261213,20270403,Winter
+WinterSaturday,Saturday schedule,Saturday,Saturday,1,20261213,20270403,Winter
+WinterSunday,Sunday schedule,Sunday,Sunday,1,20261213,20270403,Winter
+WinterWeekday,Monday - Thursday schedule,Monday - Thursday,Weekday,1,20261213,20270403,Winter
+canonical,Canonical reference trips only,Canonical reference trips,Other,6,20220313,,Reference
+fare_free_nye_evening,Free fares after 8pm New Year's Eve,Modified,Other,0,20261213,20270403,Fares
+fare_free_nye_past_midnight,Free fares after 8pm New Year's Eve,Modified,Other,0,20261213,20270403,Fares
+fare_regular,Regular fares,Regular,Other,0,20231217,,Fares

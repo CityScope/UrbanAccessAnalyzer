@@ -1,0 +1,5 @@
+route_id,service_id,trip_id,trip_headsign,trip_short_name,direction_id,block_id,shape_id,wheelchair_accessible,bikes_allowed
+5342,Year Round (Weekday),t_23797_b_26731_tn_0,Boston,,1,19651,8781,,
+5342,Year Round (Weekday),t_23794_b_26731_tn_0,Boston,,1,19651,8782,,
+5342,Year Round (Weekday),t_23795_b_26731_tn_0,Concord,,0,19651,8783,,
+5342,Year Round (Weekday),t_23796_b_26731_tn_0,Acton,,0,19651,8784,,

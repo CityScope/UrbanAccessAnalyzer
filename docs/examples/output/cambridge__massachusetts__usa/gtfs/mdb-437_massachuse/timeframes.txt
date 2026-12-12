@@ -1,0 +1,6 @@
+timeframe_group_id,start_time,end_time,service_id
+timeframe_regular,,,fare_regular
+timeframe_regular,00:00:00,20:00:00,fare_free_nye_evening
+timeframe_systemwide_free,20:00:00,24:00:00,fare_free_nye_evening
+timeframe_systemwide_free,00:00:00,02:30:00,fare_free_nye_past_midnight
+timeframe_regular,02:30:00,24:00:00,fare_free_nye_past_midnight

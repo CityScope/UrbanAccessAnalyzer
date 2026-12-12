@@ -1,0 +1,30 @@
+route_id,agency_id,route_short_name,route_long_name,route_desc,route_type,route_url,route_color,route_text_color
+6162,240,"16","16 - Washington Street/Westgate Plaza",Bus may be flagged along route except in no-stop zones--see mvrta.com for details.,3,https://www.mvrta.com/routes/route-16/,23868F,FFFFFF
+6163,240,"18","18 - Riverside/Groveland",Bus may be flagged along route except in no-stop zones--see mvrta.com for details.,3,https://www.mvrta.com/routes/route-18/,007EC3,FFFFFF
+6164,240,"21","21 - Andover Shuttle",Bus may be flagged along route except in no-stop zones--see mvrta.com for details.,3,https://www.mvrta.com/routes/route-21/,FFD52D,000000
+6165,240,"15","15 - Hilldale/Westgate",Bus may be flagged along route except in no-stop zones--see mvrta.com for details.,3,https://www.mvrta.com/routes/route-15/,A361C7,FFFFFF
+6166,240,"26","26 - IRS Raytheon",Bus may be flagged along route except in no-stop zones--see mvrta.com for details.,3,https://www.mvrta.com/routes/route-26/,363232,FFFFFF
+6167,240,"14","14 - Bradford/Ward Hill",Bus may be flagged along route except in no-stop zones--see mvrta.com for details.,3,https://www.mvrta.com/routes/route-14/,A82555,FFFFFF
+6168,240,"1","01 - Lawrence-Haverhill via Loop/Pleasant Valley St.",Bus may be flagged along route except in no-stop zones--see mvrta.com for details.,3,https://www.mvrta.com/routes/route-1/,EE7D31,000000
+6169,240,"13","13 - Plaistow via Main Street/North Avenue",Bus may be flagged along route except in no-stop zones--see mvrta.com for details.,3,https://www.mvrta.com/routes/route-13/,1AAE78,000000
+6170,240,"27","27 - Beacon St Tripper",Bus may be flagged along route except in no-stop zones--see mvrta.com for details.,3,https://www.mvrta.com/routes/route-37/,363232,FFFFFF
+6171,240,"22","22 - Buttonwoods Express",Bus may be flagged along route except in no-stop zones--see mvrta.com for details.,3,https://www.mvrta.com/routes/route-22/,363232,FFFFFF
+6172,240,"4","04 - Prospect Hill via Howard/Ferry",Bus may be flagged along route except in no-stop zones--see mvrta.com for details.,3,https://www.mvrta.com/routes/route-4/,CA2F91,FFFFFF
+6173,240,"17","17 -Haverhill-Salisbury Beach via Amesbury",Bus may be flagged along route except in no-stop zones--see mvrta.com for details.,3,https://www.mvrta.com/routes/route-17/,DD186D,FFFFFF
+6174,240,"19","19 - Newburyport CR-Amesbury",Bus may be flagged along route except in no-stop zones--see mvrta.com for details.,3,https://www.mvrta.com/routes/route-19/,33CBCC,000000
+6175,240,"20","20 - Newburyport CR-Salisbury",Bus may be flagged along route except in no-stop zones--see mvrta.com for details.,3,https://www.mvrta.com/routes/route-20/,FFC967,000000
+6177,240,"5","05 - Water Street",Bus may be flagged along route except in no-stop zones--see mvrta.com for details.,3,https://www.mvrta.com/routes/route-5/,6D6969,FFFFFF
+6178,240,"6","06 - Holy Family Hospital via Hampshire and Lawrence Streets",Bus may be flagged along route except in no-stop zones--see mvrta.com for details.,3,https://www.mvrta.com/routes/route-6/,FEC00D,000000
+6179,240,"3","03 - North Andover Mall via Downtown North Andover",Bus may be flagged along route except in no-stop zones--see mvrta.com for details.,3,https://www.mvrta.com/routes/route-3/,3FA9D6,000000
+6180,240,"7","07 - Beacon Mt. Vernon North River Streets",Bus may be flagged along route except in no-stop zones--see mvrta.com for details.,3,https://www.mvrta.com/routes/route-7/,F5B496,000000
+6181,240,"8","08 - Woodridge via Colonial Heights North Andover Mall",Bus may be flagged along route except in no-stop zones--see mvrta.com for details.,3,https://www.mvrta.com/routes/route-8/,2F5598,FFFFFF
+6182,240,"9","09 - North Andover Mall via Phillips Street",Bus may be flagged along route except in no-stop zones--see mvrta.com for details.,3,https://www.mvrta.com/routes/route-9/,00863D,FFFFFF
+6183,240,"10","10 - Methuen Square via Broadway",Bus may be flagged along route except in no-stop zones--see mvrta.com for details.,3,https://www.mvrta.com/routes/route-10/,993401,FFFFFF
+6184,240,"24","24 - Lawrence-Lowell",Bus may be flagged along route except in no-stop zones--see mvrta.com for details.,3,https://www.mvrta.com/routes/route-24/,88DB55,000000
+6185,240,"12","12 - Lawrence Crosstown",Bus may be flagged along route except in no-stop zones--see mvrta.com for details.,3,https://www.mvrta.com/routes/route-12/,F69ACB,000000
+6186,240,"2","02 - Andover via South Broadway",Bus may be flagged along route except in no-stop zones--see mvrta.com for details.,3,https://www.mvrta.com/routes/route-2/,E51A08,FFFFFF
+6473,240,"11","11 - Newburyport Limited",Newburyport,3,,4C256F,FFFFFF
+6813,240,"0","0 -  Essex Crosstown Essex Plaza",Crosstown Essex Plaza,3,,99D3F3,000000
+6983,240,"25","25 Methuen Crosstown Merrimack Plaza / Dana Farber",Crosstown,3,,B79CFF,080808
+6985,240,"28","28 Salem New Hampshire /  Tuscan Village ",Tuscan Village,3,,0AD69A,000000
+7070,240,"Amesbury Town Park","30 Amesbury Town Park",Amesbury Town Park,3,,0452B1,000000

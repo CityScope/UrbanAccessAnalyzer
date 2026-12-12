@@ -1,0 +1,97 @@
+stop_id,stop_city
+2328734,Great Barrington
+2328683,North Adams
+2506702,Mayo Beach
+2506688,Eastham
+2328661,Boston
+2328655,Amherst
+2328761,Falmouth
+2506692,Harwich
+2328756,Wareham
+2328725,Boston
+2328749,Sheffield
+2335495,Winsted
+2328694,Williamstown
+2335559,Stockbridge
+2328730,Danbury
+2335594,Mansfield
+2328747,Providence
+2506690,North Eastham
+2328741,New Bedford
+2506696,Fresh Brook
+2615651,Rockland
+2328653,Albany
+2430112,Amherst
+2328668,Framingham
+2335541,Great Barrington
+2328692,Troy
+2328739,Mansfield
+2328696,Millbury
+2335499,Charlemont
+2328658,Boston
+2328754,Mansfield
+2506701,Mayo Beach
+2335496,Lenox
+2506700,North Truro
+2328657,Baltimore
+2328685,Philadelphia
+2335614,Portsmouth
+2328695,Worcester
+2328681,New Haven
+4226662,West Bridgewater
+2328736,Barnstable
+2328738,Lenox
+2328724,Barnstable
+2506697,South Truro
+2328682,Manhattan Community Board 5
+2328670,Greenfield
+2328669,Framingham
+2328750,Somerset
+2328656,Amherst
+2328757,Warwick
+2506698,South Truro
+2328684,Northampton
+2328688,South Hadley
+2328755,Torrington
+2506695,Mayflower Heights
+2328689,Springfield
+2328693,Washington
+2328733,Farmington
+2328748,Bourne
+2328666,Deerfield
+2328753,Stockbridge
+2328686,Shelburne
+2328667,Everett
+2328731,Fall River
+3446919,College Park
+2506699,North Truro
+2328743,Newport
+2506691,North Eastham
+2328760,Winsted
+2328732,Falmouth
+2328654,Amherst
+2328664,Chelsea
+2328758,Waterbury
+2506694,East Orleans
+2335500,Shelburne
+2328729,Wangum Village
+2328727,Bourne
+2506693,East Orleans
+2615652,Plymouth
+2382709,Barnstable
+2328746,Providence
+2328672,Holyoke
+2328671,Hartford
+2328728,Bourne
+2328751,Southbury
+2328663,Charlemont
+2328687,Silver Spring
+2328723,Albany
+2506689,Eastham
+2328744,Pittsfield
+2328659,Boston
+2328737,Lee
+2328691,Troy
+2328660,Boston
+2335497,Boston
+2335593,Troy

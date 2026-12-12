@@ -1,0 +1,56 @@
+route_id,direction_id,direction
+77036,1,Southbound
+77035,0,Northbound
+77034,0,Northbound
+77033,1,Southbound
+77031,0,Northbound
+77030,1,Southbound
+77029,0,Northbound
+77028,1,Eastbound
+77027,0,Westbound
+77007,1,Southbound
+76988,0,Northbound
+76987,0,Northbound
+76986,1,Southbound
+76984,1,Southbound
+76983,1,Eastbound
+76982,1,Southbound
+76981,0,Westbound
+76980,1,Eastbound
+14472,1,Southbound
+14357,0,Northbound
+14355,0,Northbound
+14354,1,Southbound
+14353,1,Eastbound
+14351,0,Westbound
+14350,1,Eastbound
+14349,1,Southbound
+14348,0,Westbound
+14347,1,Eastbound
+14346,0,Northbound
+14345,1,Eastbound
+14344,0,No direction
+14343,0,No direction
+14339,0,No direction
+14338,1,Eastbound
+14338,0,Westbound
+14338,0,No direction
+14337,0,No direction
+14335,0,Westbound
+14333,0,Westbound
+14329,0,Northbound
+14313,1,Southbound
+14294,1,Southbound
+14284,1,Southbound
+14281,0,Northbound
+14281,0,No direction
+14268,0,Northbound
+14267,1,Southbound
+14265,0,Northbound
+14263,1,Southbound
+14263,0,Northbound
+14260,1,Eastbound
+14257,0,Westbound
+14256,0,No direction
+14255,0,Westbound
+14253,1,Eastbound

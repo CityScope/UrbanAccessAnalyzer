@@ -1,0 +1,23 @@
+route_id,agency_id,route_short_name,route_long_name,route_desc,route_type,route_color,route_text_color
+9,447,9,Lowell Circulator,,3,4D4D4D,FFFFFF
+8,447,8,Centralville,,3,444582,FFFFFF
+6,447,6,Broadway/UMass Lowell,,3,F5A658,000000
+4,447,4,Highlands via Stevens,,3,3AA7E5,000000
+3,447,3,South Lowell,,3,EB73AC,000000
+1,447,1,Christian Hill,,3,449165,FFFFFF
+19,447,19,Pheasant Lane Mall via Middlesex Street,,3,AEF6EA,000000
+18,447,18,Downtown Shuttle,,3,EABD00,000000
+17,447,17,North Chelmsford via Middlesex Street,,3,998675,000000
+16,447,16,Chelmsford via Chelmsford Street,,3,FF7CAC,000000
+15-16,447,156,Chelmsford Center/Westford via Rtes. 129/110,,3,8CC53F,000000
+15,447,15,Chelmsford/Westford via Rte. 129/110,,3,8DC642,000000
+21,447,21,Wilmington Train Station/Burlington Mall,,3,000000,FFFFFF
+20,447,20,Orange Line/UMass Lowell North,,3,F09829,000000
+14,447,14,Burlington Mall/Lahey Clinic,,3,993E9B,FFFFFF
+2,447,2,Belvidere,,3,9A6FCE,000000
+13,447,13,Billerica via Edson,,3,009344,FFFFFF
+12,447,12,Tewksbury via Rte. 38/Wilmington Train Station,,3,FBB03B,000000
+11,447,11,IRS/Raytheon via Rte. 133,,3,1B1564,FFFFFF
+10,447,10,Dracut/Tyngsboro,,3,5151FE,FFFFFF
+7,447,7,Pawtucketville/UMass Lowell North,,3,AED166,000000
+5,447,5,Westford Street/Drum Hill,,3,BC2026,FFFFFF

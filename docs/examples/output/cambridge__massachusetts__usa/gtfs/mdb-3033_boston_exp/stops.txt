@@ -1,0 +1,7 @@
+﻿stop_id,stop_code,stop_name,stop_desc,stop_lat,stop_lon,zone_id,stop_url,location_type,parent_station,stop_timezone,wheelchair_boarding
+BSS,,Boston South Station,,42.3523178,-71.0578762,,,,,America/New_York,
+BLA,,Boston Logan International Airport,,42.3665665,-71.0164618,,,,,America/New_York,
+NL,,North Londonderry NH  (Exit 5),,42.9177258,-71.3772768,,,,,America/New_York,
+SALE,,Salem NH (Exit 2),,42.7756184,-71.2393189,,,,,America/New_York,
+NASH,,Nashua NH (Exit 8),,42.7909169,-71.503963,,,,,America/New_York,
+TYNG,,Tyngsboro MA (Exit 90),,42.6795106,-71.4340393,,,,,America/New_York,

@@ -1,0 +1,1201 @@
+route_pattern_id,route_id,direction_id,route_pattern_name,route_pattern_time_desc,route_pattern_typicality,route_pattern_sort_order,representative_trip_id,canonical_route_pattern
+Red-3-0,Red,0,Alewife - Braintree,,1,100100000,canonical-Red-C1-0,1
+Red-1-0,Red,0,Alewife - Ashmont,,1,100100001,canonical-Red-C2-0,1
+Red-3-1,Red,1,Braintree - Alewife,,1,100101000,canonical-Red-C1-1,1
+Red-1-1,Red,1,Ashmont - Alewife,,1,100101001,canonical-Red-C2-1,1
+Mattapan-_-0,Mattapan,0,Ashmont - Mattapan,,1,100110000,canonical-Mattapan-C1-0,1
+Mattapan-_-1,Mattapan,1,Mattapan - Ashmont,,1,100111000,canonical-Mattapan-C1-1,1
+Orange-3-0,Orange,0,Oak Grove - Forest Hills,,1,100200000,canonical-Orange-C1-0,1
+Orange-3-1,Orange,1,Forest Hills - Oak Grove,,1,100201000,canonical-Orange-C1-1,1
+Green-B-812-0,Green-B,0,Government Center - Boston College,,1,100320000,canonical-Green-B-C1-0,1
+Green-B-816-0,Green-B,0,Medford/Tufts - Boston College,Mornings only,3,100320040,77745922,2
+Green-B-81-0,Green-B,0,Babcock Street - Boston College,,3,100320070,81107145,2
+Green-B-812-1,Green-B,1,Boston College - Government Center,,1,100321000,canonical-Green-B-C1-1,1
+Green-B-816-1,Green-B,1,Boston College - Medford/Tufts,Early mornings only,3,100321040,77745921,2
+Green-B-81-1,Green-B,1,Boston College - Babcock Street,,3,100321070,81107296,2
+Green-C-832-0,Green-C,0,Government Center - Cleveland Circle,,1,100330000,canonical-Green-C-C1-0,1
+Green-C-836-0,Green-C,0,Medford/Tufts - Cleveland Circle,Mornings only,3,100330040,77744752,2
+Green-C-0-0,Green-C,0,Saint Mary's Street - Cleveland Circle,,3,100330070,81107605,2
+Green-C-832-1,Green-C,1,Cleveland Circle - Government Center,,1,100331000,canonical-Green-C-C1-1,1
+Green-C-836-1,Green-C,1,Cleveland Circle - Medford/Tufts,Early mornings only,3,100331040,77744882,2
+Green-C-0-1,Green-C,1,Cleveland Circle - Saint Mary's Street,,3,100331070,81107456,2
+Green-D-855-0,Green-D,0,Union Square - Riverside,,1,100340000,canonical-Green-D-C1-0,1
+Green-D-845-0,Green-D,0,Union Square - Reservoir,Weekday late nights only,3,100340040,77745324,2
+Green-D-85-0,Green-D,0,Brookline Hills - Riverside,,3,100340060,81108553,2
+Green-D-855-1,Green-D,1,Riverside - Union Square,,1,100341000,canonical-Green-D-C1-1,1
+Green-D-845-1,Green-D,1,Reservoir - Union Square,Weekday early mornings only,3,100341040,77744915,2
+Green-D-85-1,Green-D,1,Riverside - Brookline Hills,,3,100341060,81108554,2
+Green-E-886-0,Green-E,0,Medford/Tufts - Heath Street,,1,100350000,canonical-Green-E-C1-0,1
+Green-E-885-0,Green-E,0,Union Square - Heath Street,Early mornings only,3,100350040,77745105,2
+Green-E-86-0,Green-E,0,Medford/Tufts - North Station,,3,100350070,81107890,2
+Green-E-886-1,Green-E,1,Heath Street - Medford/Tufts,,1,100351000,canonical-Green-E-C1-1,1
+Green-E-86-1,Green-E,1,East Somerville - Medford/Tufts,,3,100351040,77744712,2
+Blue-6-0,Blue,0,Wonderland - Bowdoin,,1,100400000,canonical-Blue-C1-0,1
+Blue-8-0,Blue,0,Orient Heights - Bowdoin,Early mornings only,3,100400040,78878972,2
+Blue-0-0,Blue,0,Wonderland - Orient Heights,,3,100400070,81150635,2
+Blue-6-1,Blue,1,Bowdoin - Wonderland,,1,100401000,canonical-Blue-C1-1,1
+Blue-8-1,Blue,1,Bowdoin - Orient Heights,Weekday middays only,3,100401040,78879075,2
+Blue-0-1,Blue,1,Orient Heights - Wonderland,,3,100401060,81150780,2
+741-_-0,741,0,South Station - Logan Airport Terminals,,1,100510000,78591876,0
+741-_-1,741,1,Logan Airport Terminals - South Station,,1,100511000,78591878,0
+741-2-1,741,1,Logan Airport Terminals - South Station (Surface Route),Late nights only,3,100511040,78591937,0
+742-3-0,742,0,South Station - Design Center (PM Route),,1,100520000,78590690,0
+742-3-1,742,1,Design Center - South Station (PM - Omits 88 Black Falcon Ave),,1,100521000,78590691,0
+743-_-0,743,0,South Station - Chelsea Station,,1,100530000,78590911,0
+743-_-1,743,1,Chelsea Station - South Station,,1,100531000,78591166,0
+743-1-1,743,1,Chelsea Station - South Station (Surface Route),Late nights only,3,100531040,78591658,0
+751-_-0,751,0,South Station - Nubian Station,,1,100550000,78591167,0
+751-_-1,751,1,Nubian Station - South Station,,1,100551000,78591164,0
+749-_-0,749,0,Temple Place - Nubian Station,,1,100560000,78590912,0
+749-_-1,749,1,Nubian Station - Temple Place,,1,100561000,78590913,0
+746-_-0,746,0,South Station - Silver Line Way,,1,100570000,78590704,0
+746-_-1,746,1,Silver Line Way - South Station,,1,100571000,78590701,0
+CR-Fairmount-195ea3c8-0,CR-Fairmount,0,South Station - Readville via Fairmount,,1,200010000,canonical-CR-Fairmount-C1-0,1
+CR-Fairmount-3914aae7-0,CR-Fairmount,0,South Station - Fairmount,,2,200010030,FBTieJobPhase3A-886707-7229,2
+CR-Fairmount-ff9cd1ee-1,CR-Fairmount,1,Readville - South Station via Fairmount,,1,200011000,canonical-CR-Fairmount-C1-1,1
+CR-Fairmount-6ae938c4-1,CR-Fairmount,1,Fairmount - South Station,,2,200011030,FBTieJobPhase3A-886705-7236,2
+CR-NewBedford-54a95b41-0,CR-NewBedford,0,South Station - Fall River Depot,,1,200020000,FBTieJobPhase3A-886712-8109,2
+CR-NewBedford-b4734423-0,CR-NewBedford,0,South Station - New Bedford,,1,200020010,FBTieJobPhase3A-886672-8031,2
+CR-NewBedford-5b8e7ed3-0,CR-NewBedford,0,East Taunton - New Bedford,,2,200020040,FBTieJobPhase3A-886714-8061,2
+CR-NewBedford-165b7060-0,CR-NewBedford,0,South Station - New Bedford,,2,200020090,FBTieJobPhase3A-886690-8017,2
+CR-NewBedford-e455f611-0,CR-NewBedford,0,South Station - Fall River Depot,,3,200020120,FBTieJobPhase3A-886730-8125,2
+CR-NewBedford-9fc9851a-0,CR-NewBedford,0,East Taunton - Fall River Depot,,3,200020150,FBTieJobPhase3A-886692-8173,2
+CR-NewBedford-C1-0,CR-NewBedford,0,South Station - New Bedford,,5,200020991,canonical-CR-NewBedford-C1-0,1
+CR-NewBedford-C2-0,CR-NewBedford,0,South Station - Fall River,,5,200020993,canonical-CR-NewBedford-C2-0,1
+CR-NewBedford-13a8ca2f-1,CR-NewBedford,1,New Bedford - South Station,,1,200021000,FBTieJobPhase3A-886708-8020,2
+CR-NewBedford-5ff68651-1,CR-NewBedford,1,Fall River Depot - South Station,,1,200021010,FBTieJobPhase3A-886854-8130,2
+CR-NewBedford-b00adf4a-1,CR-NewBedford,1,Fall River Depot - East Taunton,,2,200021040,FBTieJobPhase3A-886711-8172,2
+CR-NewBedford-1cac316b-1,CR-NewBedford,1,New Bedford - South Station,,2,200021070,FBTieJobPhase3A-886748-8012,2
+CR-NewBedford-646c0880-1,CR-NewBedford,1,New Bedford - East Taunton,,3,200021110,FBTieJobPhase3A-886696-8080,2
+CR-NewBedford-e9976f77-1,CR-NewBedford,1,Fall River Depot - South Station,,3,200021140,FBTieJobPhase3A-886828-8108,2
+CR-NewBedford-3e804e27-1,CR-NewBedford,1,Fall River Depot - South Station,,3,200021170,FBTieJobPhase3A-886835-8126,2
+CR-NewBedford-abdd4731-1,CR-NewBedford,1,New Bedford - South Station,,3,200021190,FBTieJobPhase3A-886814-8002,2
+CR-NewBedford-C1-1,CR-NewBedford,1,New Bedford - South Station,,5,200021992,canonical-CR-NewBedford-C1-1,1
+CR-NewBedford-C2-1,CR-NewBedford,1,Fall River - South Station,,5,200021994,canonical-CR-NewBedford-C2-1,1
+CR-Fitchburg-2a5f6366-0,CR-Fitchburg,0,North Station - Wachusett,,1,200030000,NorthFall26WKDYBase-881942-4023,2
+CR-Fitchburg-acb28c6e-0,CR-Fitchburg,0,North Station - Littleton/Route 495,,2,200030030,NorthFall26WKDYBase-881952-4303,2
+CR-Fitchburg-13aa81f2-0,CR-Fitchburg,0,North Station - Wachusett,,3,200030060,canonical-CR-Fitchburg-C1-0,1
+CR-Fitchburg-8294748d-0,CR-Fitchburg,0,North Station - Wachusett,,3,200030090,NorthFall26WKDYBase-881997-4015,2
+CR-Fitchburg-d82ea33a-1,CR-Fitchburg,1,Wachusett - North Station,,1,200031000,NorthFall26WKDYBase-881943-4022,2
+CR-Fitchburg-6528076d-1,CR-Fitchburg,1,Littleton/Route 495 - North Station,,2,200031030,NorthFall26WKDYBase-881941-4304,2
+CR-Fitchburg-745cb51d-1,CR-Fitchburg,1,Wachusett - North Station,,3,200031050,canonical-CR-Fitchburg-C1-1,1
+CR-Fitchburg-94972bc9-1,CR-Fitchburg,1,Wachusett - North Station,,3,200031070,NorthFall26WKDYBase-881988-4006,2
+CR-Fitchburg-ee1f6ef3-1,CR-Fitchburg,1,Wachusett - North Station,,3,200031090,NorthFall26WKDYBase-881945-4028,2
+CR-Worcester-b5dda27b-0,CR-Worcester,0,South Station - Worcester,,1,200040000,canonical-CR-Worcester-C1-0,1
+CR-Worcester-75cbbcfd-0,CR-Worcester,0,Framingham - Worcester,,2,200040010,CP16Dec3-889055-5039,2
+CR-Worcester-6436caf7-0,CR-Worcester,0,South Station - Worcester,,2,200040060,FBTieJobPhase3A-886980-5017,2
+CR-Worcester-b7d1e6e8-0,CR-Worcester,0,South Station - Worcester,,3,200040090,FBTieJobPhase3A-886876-5027,2
+CR-Worcester-b7d67732-0,CR-Worcester,0,South Station - Framingham,,3,200040100,FBTieJobPhase3A-886904-5307,2
+CR-Worcester-15b1f0b8-0,CR-Worcester,0,South Station - Worcester,,3,200040130,FBTieJobPhase3A-886903-5035,2
+CR-Worcester-a512d591-0,CR-Worcester,0,South Station - Worcester,,3,200040160,FBTieJobPhase3A-886925-5005,2
+CR-Worcester-2fe54abd-0,CR-Worcester,0,South Station - Worcester,,3,200040170,FBTieJobPhase3A-886915-5007,2
+CR-Worcester-6fbe3217-0,CR-Worcester,0,South Station - Worcester,,3,200040180,FBTieJobPhase3A-887145-5009,2
+CR-Worcester-02498220-0,CR-Worcester,0,South Station - Worcester,,3,200040190,FBTieJobPhase3A-887190-5031,2
+CR-Worcester-b65b9e75-0,CR-Worcester,0,South Station - Framingham,,3,200040200,FBTieJobPhase3A-887046-5301,2
+CR-Worcester-bbf42cea-0,CR-Worcester,0,South Station - Framingham,,3,200040210,FBTieJobPhase3A-887162-5303,2
+CR-Worcester-d18892dd-0,CR-Worcester,0,South Station - Framingham,,3,200040220,FBTieJobPhase3A-887175-5309,2
+CR-Worcester-b463475c-0,CR-Worcester,0,South Station - Worcester,,3,200040230,FBTieJobPhase3A-887146-5025,2
+CR-Worcester-7552cedd-0,CR-Worcester,0,Framingham - Worcester,,3,200040320,CP16Dec3-889056-5041,2
+CR-Worcester-3c40051f-0,CR-Worcester,0,South Station - Worcester,,3,200040340,FBTieJobPhase3A-886872-5039,2
+CR-Worcester-32f56493-0,CR-Worcester,0,Framingham - Worcester,,3,200040360,CP16Dec4-889551-5007,2
+CR-Worcester-647db84d-1,CR-Worcester,1,Worcester - South Station,,1,200041000,FBTieJobPhase3A-886906-5040,2
+CR-Worcester-47260bd4-1,CR-Worcester,1,Worcester - Framingham,,2,200041010,CP16Dec3-889053-5038,2
+CR-Worcester-72c8dfb6-1,CR-Worcester,1,Worcester - South Station,,3,200041060,FBTieJobPhase3A-889509-5008,2
+CR-Worcester-6874ed14-1,CR-Worcester,1,Framingham - South Station,,3,200041070,FBTieJobPhase3A-889503-5304,2
+CR-Worcester-a814f00c-1,CR-Worcester,1,Worcester - South Station,,3,200041100,FBTieJobPhase3A-886867-5042,2
+CR-Worcester-16491f70-1,CR-Worcester,1,Worcester - South Station,,3,200041130,FBTieJobPhase3A-889519-5030,2
+CR-Worcester-257727ec-1,CR-Worcester,1,Worcester - South Station,,3,200041150,FBTieJobPhase3A-886878-5034,2
+CR-Worcester-8171c73d-1,CR-Worcester,1,Framingham - South Station,,3,200041170,FBTieJobPhase3A-886929-5312,2
+CR-Worcester-16e1833f-1,CR-Worcester,1,Worcester - South Station,,3,200041200,FBTieJobPhase3A-889521-5012,2
+CR-Worcester-38ca01ee-1,CR-Worcester,1,Worcester - South Station,,3,200041210,FBTieJobPhase3A-889520-5028,2
+CR-Worcester-8e925022-1,CR-Worcester,1,Framingham - South Station,,3,200041220,FBTieJobPhase3A-889524-5308,2
+CR-Worcester-6f1296d4-1,CR-Worcester,1,Worcester - South Station,,3,200041260,FBTieJobPhase3A-887073-5036,2
+CR-Worcester-e8cfd396-1,CR-Worcester,1,Worcester - Framingham,,3,200041290,CP16Dec4-889557-5012,2
+CR-Worcester-960ef61e-1,CR-Worcester,1,Worcester - Framingham,,3,200041300,CP16Dec3-889054-5040,2
+CR-Worcester-C1-1,CR-Worcester,1,Worcester - South Station,,5,200041991,canonical-CR-Worcester-C1-1,1
+CR-Franklin-36a30c21-0,CR-Franklin,0,South Station - Forge Park/495 via Back Bay,,1,200050000,FBTieJobPhase3A-886932-7037,2
+CR-Franklin-35c1126a-0,CR-Franklin,0,South Station - Foxboro via Fairmount,,1,200050010,FBTieJobPhase3A-886877-7139,2
+CR-Franklin-807421e2-0,CR-Franklin,0,South Station - Forge Park/495 via Fairmount,,2,200050020,FBTieJobPhase3A-887168-7043,2
+CR-Franklin-072595b7-0,CR-Franklin,0,South Station - Walpole via Back Bay,,2,200050070,FBTieJobPhase3A-887514-7009,2
+CR-Franklin-512734e4-0,CR-Franklin,0,South Station - Foxboro via Back Bay,,2,200050090,FBTieJobPhase3A-887072-7103,2
+CR-Franklin-8076e72e-0,CR-Franklin,0,South Station - Foxboro via Back Bay,,3,200050100,FBTieJobPhase3A-886722-7115,2
+CR-Franklin-78461397-0,CR-Franklin,0,South Station - Forge Park/495 via Back Bay,,3,200050130,FBTieJobPhase3A-886917-7033,2
+CR-Franklin-dc09eba3-0,CR-Franklin,0,South Station - Forge Park/495 via Back Bay,,3,200050160,FBTieJobPhase3A-886918-7021,2
+CR-Franklin-1af2beab-0,CR-Franklin,0,South Station - Foxboro via Back Bay,,3,200050170,FBTieJobPhase3A-886894-7119,2
+CR-Franklin-f3922b8c-0,CR-Franklin,0,South Station - Foxboro via Back Bay,,3,200050180,FBTieJobPhase3A-887009-7123,2
+CR-Franklin-2757d279-0,CR-Franklin,0,South Station - Foxboro via Back Bay,,3,200050190,FBTieJobPhase3A-887096-7129,2
+CR-Franklin-f904f75a-0,CR-Franklin,0,South Station - Walpole via Back Bay,,3,200050250,FBTieJobPhase3A-887510-7005,2
+Boat-F6-C1-1,Boat-F6,1,Boston - Winthrop Loop,,1,200050991,canonical-Boat-F6-C1-1,1
+CR-Franklin-C1-0,CR-Franklin,0,South Station - Forge Park/495 via Back Bay,,5,200050991,canonical-CR-Franklin-C1-0,1
+CR-Franklin-C2-0,CR-Franklin,0,South Station - Foxboro via Back Bay,,5,200050992,canonical-CR-Franklin-C2-0,1
+CR-Franklin-02118599-1,CR-Franklin,1,Forge Park/495 - South Station via Back Bay,,1,200051000,FBTieJobPhase3A-887590-7008,2
+CR-Franklin-cb37a682-1,CR-Franklin,1,Foxboro - South Station via Fairmount,,1,200051010,FBTieJobPhase3A-886879-7148,2
+CR-Franklin-47d24b90-1,CR-Franklin,1,Foxboro - South Station via Back Bay,,2,200051020,FBTieJobPhase3A-887788-7138,2
+CR-Franklin-901f1692-1,CR-Franklin,1,Forge Park/495 - South Station via Fairmount,,2,200051050,FBTieJobPhase3A-886930-7046,2
+CR-Franklin-efd9798e-1,CR-Franklin,1,Forge Park/495 - South Station via Back Bay,,3,200051100,FBTieJobPhase3A-887595-7006,2
+CR-Franklin-f221022d-1,CR-Franklin,1,Walpole - South Station via Back Bay,,3,200051130,FBTieJobPhase3A-887604-7030,2
+CR-Franklin-7c3247fa-1,CR-Franklin,1,Forge Park/495 - South Station via Back Bay,,3,200051170,FBTieJobPhase3A-887605-7034,2
+CR-Franklin-d7300846-1,CR-Franklin,1,Foxboro - South Station via Back Bay,,3,200051190,FBTieJobPhase3A-887842-7110,2
+CR-Franklin-6a65c6cc-1,CR-Franklin,1,Foxboro - South Station,,3,200051200,FBTieJobPhase3A-886893-7132,2
+CR-Franklin-be153239-1,CR-Franklin,1,Foxboro - South Station via Back Bay,,3,200051210,FBTieJobPhase3A-887841-7136,2
+CR-Franklin-bbec10ec-1,CR-Franklin,1,Walpole - South Station via Back Bay,,3,200051250,FBTieJobPhase3A-887594-7026,2
+CR-Franklin-58d78af4-1,CR-Franklin,1,Walpole - South Station via Back Bay,,3,200051260,FBTieJobPhase3A-887593-7018,2
+CR-Franklin-bd1cc5f0-1,CR-Franklin,1,Franklin - South Station via Back Bay,,3,200051280,CP16Dec3-888917-7006,2
+CR-Franklin-46a8d1ee-1,CR-Franklin,1,Forge Park/495 - Readville,,3,200051290,FBTieJobPhase3A-887058-7050,2
+CR-Franklin-541f8dad-1,CR-Franklin,1,Franklin - South Station via Fairmount,,3,200051310,FBTieJobPhase3A-887862-7040,2
+Boat-F6-C2-1,Boat-F6,1,Boston - Winthrop Loop,,1,200051991,canonical-Boat-F6-C2-1,1
+CR-Franklin-C1-1,CR-Franklin,1,Forge Park/495 - South Station via Back Bay,,5,200051991,canonical-CR-Franklin-C1-1,1
+CR-Franklin-C2-1,CR-Franklin,1,Foxboro - South Station via Back Bay,,5,200051992,canonical-CR-Franklin-C2-1,1
+Boat-F7-C1-1,Boat-F7,1,Boston - Quincy Loop,,1,200052991,canonical-Boat-F7-C1-1,1
+Boat-F7-C2-1,Boat-F7,1,Boston - Quincy Loop,,1,200053991,canonical-Boat-F7-C2-1,1
+CR-Greenbush-a9099211-0,CR-Greenbush,0,South Station - Greenbush,,1,200060000,FBTieJobPhase3A-886674-8421,2
+CR-Greenbush-6d652c57-0,CR-Greenbush,0,South Station - Greenbush,,2,200060030,canonical-CR-Greenbush-C1-0,1
+CR-Greenbush-24230de0-1,CR-Greenbush,1,Greenbush - South Station,,1,200061000,FBTieJobPhase3A-886673-8424,2
+CR-Greenbush-414eb5a9-1,CR-Greenbush,1,Greenbush - South Station,,2,200061030,canonical-CR-Greenbush-C1-1,1
+CR-Greenbush-e18c2c1d-1,CR-Greenbush,1,Greenbush - South Station,,3,200061060,FBTieJobPhase3A-886698-8418,2
+CR-Haverhill-779dede9-0,CR-Haverhill,0,North Station - Haverhill via Reading,,1,200070000,canonical-CR-Haverhill-C1-0,1
+CR-Haverhill-0afec960-0,CR-Haverhill,0,North Station - Reading,,2,200070030,NorthFall26WKDYBase-881960-2303,2
+CR-Haverhill-5b586e27-0,CR-Haverhill,0,North Station - Haverhill,,3,200070060,NorthFall26WKDYBase-882093-2017,2
+CR-Haverhill-ebc58735-1,CR-Haverhill,1,Haverhill - North Station via Reading,,1,200071000,canonical-CR-Haverhill-C1-1,1
+CR-Haverhill-0629a9bc-1,CR-Haverhill,1,Reading - North Station,,2,200071030,NorthFall26WKDYBase-881955-2304,2
+CR-Haverhill-6984317f-1,CR-Haverhill,1,Haverhill - North Station,,3,200071060,NorthFall26WKDYBase-882116-2008,2
+CR-Haverhill-dcfde8e9-1,CR-Haverhill,1,Lawrence - North Station via Reading,,3,200071080,NorthFall26WKDYBase-882145-2002,2
+CR-Kingston-515864bc-0,CR-Kingston,0,South Station - Kingston,,1,200080000,FBTieJobPhase3A-886702-8307,2
+CR-Kingston-5caee635-0,CR-Kingston,0,South Station - Kingston,,2,200080030,canonical-CR-Kingston-C1-0,1
+CR-Kingston-e76fd7be-0,CR-Kingston,0,South Station - Kingston,,3,200080060,FBTieJobPhase3A-886774-8301,2
+CR-Kingston-7014db43-0,CR-Kingston,0,Braintree - Kingston,,3,200080080,FBTieJobPhase3A-886861-8323,2
+CR-Kingston-1c296541-1,CR-Kingston,1,Kingston - South Station,,1,200081000,FBTieJobPhase3A-886678-8324,2
+CR-Kingston-6cec404d-1,CR-Kingston,1,Kingston - South Station,,2,200081030,canonical-CR-Kingston-C1-1,1
+CR-Kingston-35bb26b3-1,CR-Kingston,1,Kingston - Braintree,,3,200081060,FBTieJobPhase3A-886855-8326,2
+CR-Lowell-edb39c7b-0,CR-Lowell,0,North Station - Lowell,,1,200090000,canonical-CR-Lowell-C1-0,1
+CR-Lowell-305fef81-1,CR-Lowell,1,Lowell - North Station,,1,200091000,canonical-CR-Lowell-C1-1,1
+CR-Needham-a6552e0a-0,CR-Needham,0,South Station - Needham Heights,,1,200110000,FBTieJobPhase3A-886863-6407,2
+CR-Needham-69669b59-0,CR-Needham,0,South Station - Needham Heights,,2,200110030,FBTieJobPhase3A-886992-6417,2
+CR-Needham-7f6dbefb-0,CR-Needham,0,Forest Hills - Needham Heights,,3,200110050,FBTieJobPhase3A-886984-6433,2
+CR-Needham-C1-0,CR-Needham,0,South Station - Needham Heights,,5,200110991,canonical-CR-Needham-C1-0,1
+CR-Needham-d774fb34-1,CR-Needham,1,Needham Heights - South Station,,1,200111000,FBTieJobPhase3A-887790-6422,2
+CR-Needham-68a3e69b-1,CR-Needham,1,Needham Heights - Forest Hills,,3,200111030,FBTieJobPhase3A-887840-6434,2
+CR-Needham-C1-1,CR-Needham,1,Needham Heights - South Station,,5,200111991,canonical-CR-Needham-C1-1,1
+CR-Newburyport-79533330-0,CR-Newburyport,0,North Station - Newburyport,,1,200120000,NorthFall26WKDYBase-882056-1113,2
+CR-Newburyport-e54dc640-0,CR-Newburyport,0,North Station - Rockport,,1,200120010,NorthFall26WKDYBase-881961-1019,2
+CR-Newburyport-5967b204-0,CR-Newburyport,0,North Station - Rockport,,2,200120060,canonical-CR-Newburyport-C2-0,1
+CR-Newburyport-8a970322-0,CR-Newburyport,0,North Station - Newburyport,,2,200120090,canonical-CR-Newburyport-C1-0,1
+CR-Newburyport-9b0217f4-0,CR-Newburyport,0,North Station - Beverly,,3,200120120,NorthFall26WKDYBase-882029-1211,2
+CR-Newburyport-7e4857df-1,CR-Newburyport,1,Newburyport - North Station,,1,200121000,NorthFall26WKDYBase-882006-1118,2
+CR-Newburyport-d47c5647-1,CR-Newburyport,1,Rockport - North Station,,1,200121010,NorthFall26WKDYBase-881990-1020,2
+CR-Newburyport-05eb9eab-1,CR-Newburyport,1,Rockport - North Station,,2,200121060,canonical-CR-Newburyport-C2-1,1
+CR-Newburyport-e6060026-1,CR-Newburyport,1,Newburyport - North Station,,2,200121090,canonical-CR-Newburyport-C1-1,1
+CR-Newburyport-f5cebd1b-1,CR-Newburyport,1,Beverly - North Station,,3,200121120,NorthFall26WKDYBase-882077-1258,2
+CR-Newburyport-7bd69ec3-1,CR-Newburyport,1,Beverly - North Station,,3,200121150,NorthFall26WKDYBase-882030-1224,2
+CR-Providence-9cf54fb3-0,CR-Providence,0,South Station - Wickford Junction via Back Bay,,1,200130000,FBTieJobPhase3A-886958-6015,2
+CR-Providence-9515a09b-0,CR-Providence,0,South Station - Stoughton via Back Bay,,1,200130010,FBTieJobPhase3A-886899-6309,2
+CR-Providence-743ff41d-0,CR-Providence,0,South Station - Providence via Back Bay,,2,200130040,FBTieJobPhase3A-886962-6031,2
+CR-Providence-744cd707-0,CR-Providence,0,South Station - Providence via Back Bay,,2,200130070,FallWKNDBaseLstops-876296-6503,2
+CR-Providence-e7e93ca2-0,CR-Providence,0,South Station - Wickford Junction via Back Bay,,3,200130120,FBTieJobPhase3A-886889-6029,2
+CR-Providence-cd39e124-0,CR-Providence,0,South Station - Stoughton via Back Bay,,3,200130140,FBTieJobPhase3A-887132-6313,2
+CR-Providence-02353231-0,CR-Providence,0,South Station - Providence via Back Bay,,3,200130150,FBTieJobPhase3A-886995-6013,2
+CR-Providence-49a464e3-0,CR-Providence,0,South Station - Wickford Junction via Back Bay,,3,200130160,FBTieJobPhase3A-886693-6023,2
+CR-Providence-a9a49f44-0,CR-Providence,0,South Station - Wickford Junction via Back Bay,,3,200130170,FBTieJobPhase3A-886869-6027,2
+CR-Providence-c7d78e5d-0,CR-Providence,0,South Station - Providence via Back Bay,,3,200130210,FBTieJobPhase3A-886946-6033,2
+CR-Providence-410d3e77-0,CR-Providence,0,South Station - Providence via Back Bay,,3,200130220,FBTieJobPhase3A-886908-6039,2
+CR-Providence-a72810c2-0,CR-Providence,0,South Station - Providence via Back Bay,,3,200130230,FBTieJobPhase3A-886940-6041,2
+CR-Providence-1f955147-0,CR-Providence,0,South Station - Stoughton via Back Bay,,3,200130240,FBTieJobPhase3A-887013-6329,2
+CR-Providence-cf299c9f-0,CR-Providence,0,South Station - Stoughton via Back Bay,,3,200130250,FBTieJobPhase3A-887012-6325,2
+CR-Providence-8344b9b3-0,CR-Providence,0,South Station - Stoughton via Fairmount,,3,200130260,FBTieJobPhase3A-886777-6331,2
+CR-Providence-6d84b7a1-0,CR-Providence,0,South Station - Providence via Back Bay,,3,200130290,FBTieJobPhase3A-886922-6037,2
+CR-Providence-C1-0,CR-Providence,0,South Station - Wickford Junction via Back Bay,,5,200130991,canonical-CR-Providence-C1-0,1
+CR-Providence-C2-0,CR-Providence,0,South Station - Stoughton via Back Bay,,5,200130992,canonical-CR-Providence-C2-0,1
+CR-Providence-e9395acc-1,CR-Providence,1,Wickford Junction - South Station via Back Bay,,1,200131000,FBTieJobPhase3A-887811-6028,2
+CR-Providence-6cae46be-1,CR-Providence,1,Stoughton - South Station via Back Bay,,1,200131010,FBTieJobPhase3A-887795-6328,2
+CR-Providence-b26ac00b-1,CR-Providence,1,Providence - South Station via Back Bay,,2,200131040,FBTieJobPhase3A-887802-6042,2
+CR-Providence-c2a7e4dc-1,CR-Providence,1,Providence - South Station via Back Bay,,3,200131070,FBTieJobPhase3A-887817-6018,2
+CR-Providence-0465673f-1,CR-Providence,1,Providence - South Station via Back Bay,,3,200131090,FBTieJobPhase3A-887820-6020,2
+CR-Providence-b0c1468c-1,CR-Providence,1,Providence - South Station via Back Bay,,3,200131120,FBTieJobPhase3A-887803-6002,2
+CR-Providence-1b128040-1,CR-Providence,1,Wickford Junction - South Station via Back Bay,,3,200131160,FBTieJobPhase3A-887800-6012,2
+CR-Providence-dc0794ca-1,CR-Providence,1,Stoughton - South Station via Back Bay,,3,200131180,FBTieJobPhase3A-887789-6332,2
+CR-Providence-143c8a71-1,CR-Providence,1,Wickford Junction - South Station via Back Bay,,3,200131210,FBTieJobPhase3A-887816-6016,2
+CR-Providence-9cd412df-1,CR-Providence,1,Wickford Junction - South Station via Back Bay,,3,200131220,FBTieJobPhase3A-887819-6022,2
+CR-Providence-30afc537-1,CR-Providence,1,Providence - South Station via Back Bay,,3,200131230,FBTieJobPhase3A-887812-6026,2
+CR-Providence-e903b16a-1,CR-Providence,1,Providence - South Station via Back Bay,,3,200131240,FBTieJobPhase3A-887825-6030,2
+CR-Providence-8136f884-1,CR-Providence,1,Wickford Junction - South Station via Back Bay,,3,200131290,FBTieJobPhase3A-887851-6036,2
+CR-Providence-403369a9-1,CR-Providence,1,Stoughton - South Station via Back Bay,,3,200131300,FBTieJobPhase3A-887787-6330,2
+CR-Providence-C1-1,CR-Providence,1,Wickford Junction - South Station via Back Bay,,5,200131991,canonical-CR-Providence-C1-1,1
+CR-Providence-C2-1,CR-Providence,1,Stoughton - South Station via Back Bay,,5,200131992,canonical-CR-Providence-C2-1,1
+CR-Foxboro-71c5586e-0,CR-Foxboro,0,South Station - Foxboro,,1,200140000,Dec10PatsGame-889656-9063,2
+CR-Foxboro-C1-0,CR-Foxboro,0,South Station - Foxboro,,5,200140991,canonical-CR-Foxboro-C1-0,1
+CR-Foxboro-C2-0,CR-Foxboro,0,Foxboro - Providence,,1,200140992,canonical-CR-Foxboro-C2-0,1
+CR-Foxboro-84ac0fa9-1,CR-Foxboro,1,Providence - Foxboro,,1,200141000,Dec10PatsGame-889657-9168,2
+CR-Foxboro-C1-1,CR-Foxboro,1,Foxboro - South Station,,1,200141991,canonical-CR-Foxboro-C1-1,1
+CR-Foxboro-C2-1,CR-Foxboro,1,Providence - Foxboro,,5,200141992,canonical-CR-Foxboro-C2-1,1
+CapeFlyer-C1-0,CapeFlyer,0,South Station - Hyannis,,5,210000991,canonical-CapeFlyer-C1-0,1
+CapeFlyer-C1-1,CapeFlyer,1,Hyannis - South Station,,5,210001991,canonical-CapeFlyer-C1-1,1
+Boat-F4-0-0,Boat-F4,0,Long Wharf - Charlestown Navy Yard,,1,300010000,Boat-F4-0630-Long-F4-A-Weekday-Fall-26,0
+Boat-F4-0-1,Boat-F4,1,Charlestown Navy Yard - Long Wharf,,1,300011000,Boat-F4-0645-Charlestown-F4-A-Weekday-Fall-26,0
+Boat-F1-0-0,Boat-F1,0,Rowes Wharf - Hingham,Weekdays only,1,300020000,Boat-F1-0645-Rowes-F1-A-AM-Weekday-Fall-26,0
+Boat-F1-0-1,Boat-F1,1,Hingham - Rowes Wharf,Weekdays only,1,300021000,Boat-F1-0600-Hingham-F1-A-AM-Weekday-Fall-26,0
+Boat-F2H-0-0,Boat-F2H,0,Long Wharf - Hingham via Logan Airport & Hull,,1,300030000,Boat-F2H-1100-Long-F2H-B-PM-Weekday-Fall-26,0
+Boat-F2H-1-0,Boat-F2H,0,Long Wharf - Hingham via Hull,,2,300030010,Boat-F2H-1300-Long-F2H-B-PM-Weekday-Fall-26,0
+Boat-F2H-2-0,Boat-F2H,0,Long Wharf - Hull,,2,300030020,Boat-F2H-0800-Long-F2H-A-AM-Weekday-Fall-26,0
+Boat-F2H-3-0,Boat-F2H,0,Long Wharf - Hingham via Logan Airport,,2,300030030,Boat-F2H-0910-Long-F2H-A-AM-Weekday-Fall-26,0
+Boat-F2H-5-0,Boat-F2H,0,Long Wharf - Hingham,,2,300030050,Boat-F2H-1215-Long-F2H-A-PM-Weekday-Fall-26,0
+Boat-F2H-8-0,Boat-F2H,0,Long Wharf - Hull via Logan Airport,,2,300030080,Boat-F2H-0630-Long-F2H-A-AM-Weekday-Fall-26,0
+Boat-F2H-0-1,Boat-F2H,1,Hingham - Long Wharf via Hull & Logan Airport,,1,300031000,Boat-F2H-1300-Hingham-F2H-A-PM-Weekday-Fall-26,0
+Boat-F2H-1-1,Boat-F2H,1,Hingham - Long Wharf via Hull,,2,300031010,Boat-F2H-0540-Hingham-F2H-A-AM-Weekday-Fall-26,0
+Boat-F2H-2-1,Boat-F2H,1,Hull - Long Wharf,,2,300031020,Boat-F2H-0730-Hull-F2H-A-AM-Weekday-Fall-26,0
+Boat-F2H-3-1,Boat-F2H,1,Hingham - Long Wharf via Logan Airport,,2,300031030,Boat-F2H-1015-Hingham-F2H-A-AM-Weekday-Fall-26,0
+Boat-F2H-5-1,Boat-F2H,1,Hingham - Long Wharf,,2,300031050,Boat-F2H-1400-Hingham-F2H-B-PM-Weekday-Fall-26,0
+Boat-EastBoston-0-0,Boat-EastBoston,0,Long Wharf - East Boston,,1,300050000,Boat-EastBoston-0715-Long-North-5B-F3-AM-Weekday-Fall-26,0
+Boat-EastBoston-0-1,Boat-EastBoston,1,East Boston - Long Wharf,,1,300051000,Boat-EastBoston-0700-Lewis-F3-AM-Weekday-Fall-26,0
+Boat-Lynn-1-0,Boat-Lynn,0,Long Wharf - Lynn,,1,300070010,Boat-Lynn-0645-Long-North-5C-F5-A-AM-Weekday-Fall-26,0
+Boat-Lynn-1-1,Boat-Lynn,1,Lynn - Long Wharf,,1,300071010,Boat-Lynn-0600-Blossom-F5-A-AM-Weekday-Fall-26,0
+Boat-F6-0-1,Boat-F6,1,Boston - Winthrop Loop,,1,300081000,Boat-F6-0640-Winthrop-F6-A-Weekday-Fall-26,0
+Boat-F6-1-1,Boat-F6,1,Boston - Winthrop Loop,,1,300081010,Boat-F6-1145-Winthrop-F6-A-Weekday-Fall-26,0
+Boat-F6-2-1,Boat-F6,1,Boston - Winthrop Loop,,1,300081020,Boat-F6-1355-Aquarium-F6-A-Weekday-Fall-26,0
+Boat-F6-3-1,Boat-F6,1,Boston - Winthrop Loop,,1,300081030,Boat-F6-1445-Winthrop-F6-A-Weekday-Fall-26,0
+Boat-F6-4-1,Boat-F6,1,Boston - Winthrop Loop,,1,300081040,Boat-F6-1305-Winthrop-F6-A-Weekday-HolEve-Fall-26,0
+Boat-F7-0-1,Boat-F7,1,Boston - Quincy Loop,,1,300091000,Boat-F7-0615-Quincy-F7-A-Weekday-Fall-26,0
+Boat-F7-1-1,Boat-F7,1,Boston - Quincy Loop,,1,300091010,Boat-F7-1115-Quincy-F7-A-Weekday-Fall-26,0
+Boat-F7-2-1,Boat-F7,1,Boston - Quincy Loop,,1,300091020,Boat-F7-1350-Fan-F7-A-Weekday-Fall-26,0
+Boat-F7-3-1,Boat-F7,1,Boston - Quincy Loop,,1,300091030,Boat-F7-1440-Quincy-F7-A-Weekday-Fall-26,0
+Boat-F7-4-1,Boat-F7,1,Boston - Quincy Loop,,1,300091040,Boat-F7-1230-Quincy-F7-A-Weekday-HolEve-Fall-26,0
+Boat-F10-0-0,Boat-F10,0,Boston - Harbor Loop,,1,300110000,Boat-F10-0610-Lovejoy-F10-A-AM-Weekday-Fall-26,0
+Boat-F10-2-0,Boat-F10,0,Boston - Harbor Loop,,1,300110020,Boat-F10-1040-Lovejoy-F10-A-AM-Weekday-Fall-26,0
+Boat-F10-1-1,Boat-F10,1,Boston - Harbor Loop,,1,300111010,Boat-F10-1555-Commonwealth-F10-A-PM-Weekday-Fall-26,0
+Boat-F10-4-1,Boat-F10,1,Boston - Harbor Loop,,1,300111040,Boat-F10-1910-Commonwealth-F10-B-PM-Weekday-Fall-26,0
+708-1-0,708,0,Andrew Station - Ave Louis Pasteur,Weekdays only,1,400300000,78180642,0
+708-_-0,708,0,Andrew Station - Brookline Ave,Weekdays only,1,400300030,78180622,0
+708-1-1,708,1,Ave Louis Pasteur - Andrew Station,Weekdays only,1,400301000,78181230,0
+708-_-1,708,1,Brookline Ave - Andrew Station,Weekdays only,1,400301030,78180836,0
+1-_-0,1,0,Nubian Station - Harvard Square,,1,500100000,78181030,0
+1-_-1,1,1,Harvard Square - Nubian Station,,1,500101000,78181131,0
+4-1-0,4,0,Design Center - North Station,Weekdays only,1,500400000,78172954,0
+4-_-0,4,0,Design Center - North Station via South Station,Weekdays only,1,500400020,78172807,0
+4-_-1,4,1,North Station - Design Center,Weekdays only,1,500401000,78172805,0
+4-1-1,4,1,North Station - Design Center via South Station,Weekdays only,1,500401020,78172955,0
+7-1-0,7,0,Otis St & Summer St - City Point,,2,500700000,78182726,0
+7-3-0,7,0,Federal Street - City Point,Weekdays only,2,500700040,78182703,0
+7-2-0,7,0,Otis St & Summer St - City Point via East 1st St,Weekdays only,2,500700070,78182723,0
+7-1-1,7,1,City Point - Otis St & Summer St,,1,500701000,78182626,0
+7-4-1,7,1,City Point - Federal Street,Weekdays only,2,500701040,78182676,0
+7-5-1,7,1,City Point - South Station,Weekday mornings only,2,500701070,78182633,0
+8-9-0,8,0,Kenmore Station - Harbor Point via South Bay Center,,1,500800000,78181648,0
+8-1-0,8,0,Kenmore Station - Harbor Point,,2,500800040,78181645,0
+8-D-0,8,0,Kenmore Station - Ruggles Station,School days only,3,500800080,78181540_2,0
+8-9-1,8,1,Harbor Point - Kenmore Station via South Bay Center,,1,500801000,78181644,0
+8-1-1,8,1,Harbor Point - Kenmore Station,,2,500801040,78181640,0
+8-D-1,8,1,Ruggles Station - Kenmore Station,School days only,3,500801080,78171840_2,0
+9-_-0,9,0,Copley Station - City Point,,1,500900000,78180870,0
+9-1-0,9,0,Copley Station - City Point via L St,Weekdays only,2,500900040,78180857,0
+9-5-0,9,0,Ave Louis Pasteur - City Point,School days only,3,500900070,78181595,0
+9-_-1,9,1,City Point - Copley Station,,1,500901000,78180909,0
+9-4-1,9,1,City Point - Kenmore Station via Ave Louis Pasteur,School days only,3,500901040,78172089,0
+10-9-0,10,0,Arlington Station - City Point via South Bay Center,,1,501000000,78181513,0
+10-8-0,10,0,Townsend St & Warren St - City Point via Nubian Station,School days only,3,501000040,78181597,0
+10-5-0,10,0,Arlington Station - City Point,Late nights only,3,501000060,78181643,0
+10-9-1,10,1,City Point - Arlington Station,,1,501001000,78180910,0
+10-2-1,10,1,City Point - Franklin Park via Andrew,School days only,3,501001040,78180919,0
+11-3-0,11,0,Chauncy St & Summer St - City Point,,1,501100000,78180798,0
+11-3-1,11,1,City Point - Chauncy St & Summer St,,1,501101000,78180908,0
+14-_-0,14,0,Heath St - Roslindale Square,,1,501400000,78942566,0
+14-_-1,14,1,Roslindale Square - Heath St,,1,501401000,78942565,0
+15-1-0,15,0,Ruggles Station - Fields Corner Station,,1,501500000,78181288,0
+15-H-0,15,0,Haymarket Station - Mattapan Station,Early mornings only,3,501500040,78181132,0
+15-3-0,15,0,Nubian Station - Kane Square,School days only,3,501500070,78181672,0
+15-1-1,15,1,Fields Corner Station - Ruggles Station,,1,501501000,78181098,0
+15-4-1,15,1,Ashmont Station - Nubian Station,Early mornings only,3,501501040,78180665,0
+15-H-1,15,1,Mattapan Station - Haymarket Station,Early mornings only,3,501501070,78181246,0
+15-3-1,15,1,Kane Square - Nubian Station,School days only,3,501501100,78181682,0
+16-9-0,16,0,Andrew Station - Forest Hills Station via South Bay Center,,1,501600000,78941703,0
+16-8-0,16,0,Harbor Point - Forest Hills Station via South Bay Center,Weekdays only,2,501600040,78941764,0
+16-5-0,16,0,McCormack Housing - Forest Hills via South Bay Center,,2,501600060,78941720,0
+16-3-0,16,0,Andrew Station - Forest Hills Station,,2,501600090,78592143,0
+16-9-1,16,1,Forest Hills Station - Andrew Station via South Bay Center,,1,501601000,78941688,0
+16-8-1,16,1,Forest Hills Station - Harbor Point via South Bay Center,Weekdays only,2,501601040,78941708,0
+16-5-1,16,1,Forest Hills - McCormack Housing via South Bay Center,,2,501601070,78941689,0
+16-3-1,16,1,Forest Hills Station - Andrew Station,,2,501601100,78592165,0
+17-_-0,17,0,Andrew Station - Fields Corner Station,,1,501700000,78180620,0
+17-_-1,17,1,Fields Corner Station - Andrew Station,,1,501701000,78181077,0
+18-_-0,18,0,Andrew Station - Ashmont Station,,1,501800000,78181973,0
+18-_-1,18,1,Ashmont Station - Andrew Station,,1,501801000,78181972,0
+19-3-0,19,0,Kenmore Station - Fields Corner Station,,1,501900000,78181724,0
+19-_-0,19,0,Ruggles Station - Fields Corner Station,,2,501900040,78181765,0
+19-5-0,19,0,Warren St & Townsend St - Adams St & Gallivan Blvd,School days only,3,501900080,78181226,0
+19-4-0,19,0,Ave Louis Pasteur - Gallivan Blvd,School days only,3,501900100,78181231,0
+19-1-0,19,0,Malcolm X Blvd - Fields Corner Station,School days only,3,501900120,78181710,0
+19-3-1,19,1,Fields Corner Station - Kenmore Station,,1,501901000,78181723,0
+19-_-1,19,1,Fields Corner Station - Ruggles Station,,2,501901040,78181717,0
+19-E-1,19,1,Fields Corner Station - Ave Louis Pasteur,School days only,3,501901080,78180617_2,0
+21-_-0,21,0,Forest Hills Station - Ashmont Station,,1,502100000,78941448,0
+21-_-1,21,1,Ashmont Station - Forest Hills Station,,1,502101000,78941443,0
+21-B-1,21,1,Ashmont Station - Forest Hills Station,School days only,3,502101040,78941879_1,0
+22-_-0,22,0,Ruggles Station - Ashmont Station,,1,502200000,78181284,0
+22-2-0,22,0,Ave Louis Pasteur - Ashmont Station,School days only,3,502200040,78172451,0
+22-3-0,22,0,Warren St & Townsend St - Ashmont Station,School days only,3,502200050,78181223,0
+22-_-1,22,1,Ashmont Station - Ruggles Station,,1,502201000,78180669,0
+23-_-0,23,0,Ruggles Station - Ashmont Station,,1,502300000,78181287,0
+23-1-0,23,0,Townsend St & Warren St - Ashmont Station,School days only,3,502300040,78181229,0
+23-E-0,23,0,Nubian Station - Franklin Park,School days only,3,502300050,78181249_3,0
+23-3-0,23,0,Malcolm X Blvd - Ashmont Station,School days only,3,502300080,78181244,0
+23-_-1,23,1,Ashmont Station - Ruggles Station,,1,502301000,78180664,0
+23-G-1,23,1,Warren St & Quincy St - Nubian Station,School days only,3,502301040,78172447_1,0
+24-2-0,24,0,Ashmont Station - Wakefield Ave & Truman Pkwy,,1,502400000,78854070,0
+24-2-1,24,1,Wakefield Ave & Truman Pkwy - Ashmont Station,,1,502401000,78854069,0
+26-1-0,26,0,Gallivan Blvd - Ashmont Station via Washington St,,1,502600000,78854127,0
+26-1-1,26,1,Ashmont Station - Gallivan Blvd via Norfolk St,,1,502601000,78854126,0
+28-_-0,28,0,Ruggles Station - Mattapan Station,,1,502800000,78591165,0
+28-9-0,28,0,Ave Louis Pasteur - Mattapan Station,School days only,3,502800040,78591546,0
+28-_-1,28,1,Mattapan Station - Ruggles Station,,1,502801000,78591180,0
+28-2-1,28,1,Mattapan Station - Nubian Station,Early mornings only,3,502801040,78181242,0
+28-5-1,28,1,Townsend St & Warren St - Ruggles Station,School days only,3,502801070,78172453,0
+28-9-1,28,1,Mattapan Station - Avenue Louis Pasteur via Ruggles,School days only,3,502801090,78591432,0
+29-1-0,29,0,Jackson Square Station - Mattapan Station via Franklin Field,Weekdays only,1,502900000,78941604,0
+29-5-0,29,0,Jackson Square Station - Mattapan Station,,1,502900020,78941603,0
+29-1-1,29,1,Mattapan Station - Jackson Square Station via Franklin Field,Weekdays only,1,502901000,78941605,0
+29-5-1,29,1,Mattapan Station - Jackson Square Station,,1,502901020,78941602,0
+30-2-0,30,0,Forest Hills Station - Mattapan Station,,1,503000000,78941281,0
+30-2-1,30,1,Mattapan Station - Forest Hills Station,,1,503001000,78941304,0
+31-_-0,31,0,Forest Hills Station - Mattapan Station,,1,503100000,78941439,0
+31-_-1,31,1,Mattapan Station - Forest Hills Station,,1,503101000,78941445,0
+32-1-0,32,0,Forest Hills Station - Wolcott Square,,1,503200000,78941740_2,0
+32-_-0,32,0,Forest Hills Station - Cleary Square,School days only,3,503200040,78942245,0
+32-3-0,32,0,Forest Hills Station - Wolcott Square via Westinghouse Plaza,School days only,3,503200060,78942249,0
+32-9-0,32,0,Townsend St & Humboldt Ave - Wolcott Square,School days only,3,503200070,78942248,0
+32-1-1,32,1,Wolcott Square - Forest Hills Station,,1,503201000,78942247,0
+32-_-1,32,1,Cleary Square - Forest Hills Station,School days only,3,503201040,78942250,0
+32-3-1,32,1,Wolcott Square - Forest Hills Station via Westinghouse Plaza,School days only,3,503201060,78941749,0
+32-9-1,32,1,Wolcott Square - Townsend St & Humboldt Ave,School days only,3,503201080,78942253,0
+32-C-1,32,1,Wolcott Square - Forest Hills Station,School days only,3,503201090,78942252_1,0
+33-5-0,33,0,Mattapan Station - River St & Milton St via West Milton St (AM Route),,1,503300000,78854150,0
+33-6-0,33,0,Mattapan Station - River St & Milton St (PM Route),Weekdays only,1,503300040,78854132,0
+33-1-0,33,0,Mattapan Station - River St & Milton St via Westinghouse Plz,AM peak hours only,3,503300070,78854152,0
+33-5-1,33,1,River St & Milton St - Mattapan Station (AM Route),,1,503301000,78854149,0
+33-6-1,33,1,River St & Milton St - Mattapan Station via West Milton St (PM Route),Weekdays only,2,503301040,78854130,0
+33-1-1,33,1,River St & Milton St - Mattapan Station via Westinghouse Plz,Weekdays only,3,503301070,78854135,0
+34-3-0,34,0,Forest Hills Station - Dedham Mall,,1,503400000,78942068,0
+34-_-0,34,0,Forest Hills Station - Dedham Line,,3,503400040,78942057,0
+34-K-0,34,0,Townsend St & Humboldt Ave - Dedham Line via Forest Hills,School days only,3,503400080,78942563,0
+34-3-1,34,1,Dedham Mall - Forest Hills Station,,1,503401000,78941717,0
+34-_-1,34,1,Dedham Line - Forest Hills Station,,3,503401040,78941759,0
+34-K-1,34,1,Dedham Line - Townsend St & Humboldt Ave via Forest Hills,School days only,3,503401070,78942188,0
+34E-4-0,34E,0,Forest Hills Station - Walpole Center,,1,503410000,78941742,0
+34E-1-1,34E,1,Walpole Center - Forest Hills Station,,1,503411000,78941751,0
+35-1-0,35,0,Forest Hills Station - Dedham Mall,,1,503500000,78940893,0
+35-_-0,35,0,Forest Hills Station - Stimson St & Washington St,Mornings only,2,503500040,78940930,0
+35-3-0,35,0,Ave Louis Pasteur - Dedham Mall via Forest Hills Station,School days only,3,503500080,78941380,0
+35-1-1,35,1,Dedham Mall - Forest Hills Station,,1,503501000,78940907,0
+35-_-1,35,1,Stimson St & Washington St - Forest Hills Station,,2,503501040,78940934,0
+35-2-1,35,1,Stimson & Washington St - Ave Louis Pasteur via Forest Hills,School days only,3,503501080,78941373,0
+36-8-0,36,0,"Forest Hills Station - VA Hospital, West Roxbury",,1,503600000,78940914,0
+36-1-0,36,0,Forest Hills Station - Millennium Park,Weekdays only,2,503600040,78940980,0
+36-5-0,36,0,Forest Hills Station - Rivermoor Industrial Park,Weekdays only,3,503600070,78940883,0
+36-3-0,36,0,Ave Louis Pasteur @ Longwood Ave - Millennium Park,School days only,3,503600100,78942547,0
+36-9-0,36,0,Townsend & Humboldt - Charles River Loop via Forest Hills,School days only,3,503600110,78941371,0
+36-8-1,36,1,"VA Hospital, West Roxbury - Forest Hills Station",,1,503601000,78940921,0
+36-1-1,36,1,Millennium Park - Forest Hills Station,Weekdays only,2,503601040,78940918,0
+36-9-1,36,1,Charles River Loop - Townsend & Humboldt via Forest Hills,School days only,3,503601070,78941658,0
+36-5-1,36,1,Rivermoor Industrial Park - Forest Hills Station,Weekday evenings only,3,503601090,78940944,0
+36-C-1,36,1,Charles River Loop - Forest Hills Station,School days only,3,503601110,78941372_1,0
+37-_-0,37,0,Forest Hills Station - Baker St & Vermont St,,1,503700000,78941100,0
+37-D-0,37,0,Forest Hills Station - LaGrange St & Corey St,School days only,3,503700040,78941378_2,0
+37-_-1,37,1,Baker St & Vermont St - Forest Hills Station,,1,503701000,78940879,0
+37-B-1,37,1,LaGrange St & Corey St - Forest Hills Station,School days only,3,503701040,78941375_1,0
+38-_-0,38,0,Forest Hills Station - Wren St,,1,503800000,78941209,0
+38-1-0,38,0,Townsend St & Humboldt Ave - Wren St via Forest Hills,School days only,3,503800040,78941379,0
+38-_-1,38,1,Wren St - Forest Hills Station,,1,503801000,78941242,0
+38-C-1,38,1,Centre & W Roxbury Pkwy - Forest Hills Station,School days only,3,503801040,78941376_1,0
+38-D-1,38,1,Wren St - Forest Hills Station,School days only,3,503801050,78941374_1,0
+39-3-0,39,0,Back Bay Station - Forest Hills Station,,1,503900000,78590074,0
+39-7-0,39,0,Huntington Ave & Longwood Ave - Forest Hills Station,School days only,3,503900040,78590149,0
+39-Y-0,39,0,Ave Louis Pasteur - Forest Hills Station via Brigham Cir,School days only,3,503900060,78941740_1,0
+39-_-0,39,0,Haymarket Station - Cleary Square,Early mornings only,3,503900080,78940783,0
+39-3-1,39,1,Forest Hills Station - Back Bay Station,,1,503901000,78590075,0
+39-7-1,39,1,Forest Hills Station - Huntington Ave & Longwood Ave,School days only,3,503901040,78591427,0
+39-I-1,39,1,Forest Hills Station - Ave Louis Pasteur,School days only,3,503901060,78941374_2,0
+39-_-1,39,1,Cleary Square - Haymarket Station,Early mornings only,3,503901080,78940782,0
+40-_-0,40,0,Forest Hills Station - Georgetowne via Alwin St (PM Route),,1,504000000,78941029,0
+40-2-0,40,0,Forest Hills Station - Georgetowne (AM Route),,1,504000040,78941018,0
+40-_-1,40,1,Georgetowne - Forest Hills Station (PM Route),,1,504001000,78941015,0
+40-2-1,40,1,Georgetowne - Forest Hills Station via Alwin St (AM Route),,1,504001040,78941035,0
+41-_-0,41,0,JFK/UMass Station - Centre St & Eliot St,,1,504100000,78941386,0
+41-_-1,41,1,Centre St & Eliot St - JFK/UMass Station,,1,504101000,78941403,0
+42-1-0,42,0,Nubian Station - Forest Hills Station,,1,504200000,78940791,0
+42-1-1,42,1,Forest Hills Station - Nubian Station,,1,504201000,78940784,0
+43-_-0,43,0,Park St Station - Ruggles Station,,1,504300000,78181272,0
+43-_-1,43,1,Ruggles Station - Park St Station,,1,504301000,78181462,0
+44-1-0,44,0,Ruggles Station - Jackson Square Station,,1,504400000,78182467,0
+44-2-0,44,0,Humboldt Ave & Townsend St - Jackson Square Station,School days only,3,504400040,78181605,0
+44-1-1,44,1,Jackson Square Station - Ruggles Station,,1,504401000,78182465,0
+45-_-0,45,0,Ruggles Station - Franklin Park,Weekdays only,1,504500000,78181285,0
+45-3-0,45,0,Ruggles Station - Franklin Park via Eliot Square,,2,504500030,78181484,0
+45-_-1,45,1,Franklin Park - Ruggles Station via Eliot Square,,1,504501000,78181096,0
+45-2-1,45,1,Franklin Park - Nubian Station,School days only,3,504501040,78181107,0
+47-8-0,47,0,"Broadway Station - Central Square, Cambridge",,1,504700000,78181845,0
+47-8-1,47,1,"Central Square, Cambridge - Broadway Station",,1,504701000,78181844,0
+50-_-0,50,0,Forest Hills Station - Cleary Square,,1,505000000,78940882,0
+50-_-1,50,1,Cleary Square - Forest Hills Station,,1,505001000,78940889,0
+51-_-0,51,0,Forest Hills Station - Reservoir Station,,1,505100000,78941066,0
+51-_-1,51,1,Reservoir Station - Forest Hills Station,,1,505101000,78941070,0
+52-5-0,52,0,Watertown - Dedham Mall via Meadowbrook Rd,Weekdays only,1,505200000,78941659,0
+52-4-0,52,0,Watertown - Charles River Loop via Meadowbrook Rd,Weekdays only,2,505200030,78941656,0
+52-5-1,52,1,Dedham Mall - Watertown via Meadowbrook Rd,Weekdays only,1,505201000,78941654,0
+52-4-1,52,1,Charles River Loop - Watertown via Meadowbrook Rd,Weekdays only,2,505201020,78941657,0
+55-_-0,55,0,Arlington Station - West Fenway,,1,505500000,78173175,0
+55-_-1,55,1,West Fenway - Arlington Station,,1,505501000,78173199,0
+57-_-0,57,0,Kenmore Station - Watertown Yard,,1,505700000,78181967,0
+57-8-0,57,0,Ave Louis Pasteur - Watertown Yard,School days only,3,505700040,78172939,0
+57-A-0,57,0,Kenmore Station - Oak Square,School days only,3,505700050,78173664,0
+57-C-0,57,0,"Union Square, Boston - Watertown Yard",School days only,3,505700080,78172447_3,0
+57-H-0,57,0,Haymarket Station - Watertown Yard,Early mornings only,3,505700100,78172908,0
+57-_-1,57,1,Watertown Yard - Kenmore Station,,1,505701000,78181966,0
+57-A-1,57,1,Oak Square - Kenmore Station,School days only,3,505701040,78181540_1,0
+57-4-1,57,1,Cambridge St & Warren St - Kenmore Station,School days only,3,505701060,78181735,0
+57-M-1,57,1,Watertown Yard - Haymarket Station (Detour),Early mornings only,3,505701080,78172915,0
+57-E-1,57,1,"Oak Square - Union Square, Boston",School days only,3,505701110,78181249_1,0
+59-2-0,59,0,Watertown Square - Needham Junction,,1,505900000,78172833,0
+59-_-0,59,0,Watertown Square - Needham Junction via Eliot St,Weekdays only,3,505900040,78172935,0
+59-2-1,59,1,Needham Junction - Watertown Square,,1,505901000,78172832,0
+59-_-1,59,1,Needham Junction - Watertown Square via Eliot St,Weekdays only,3,505901040,78172831,0
+60-_-0,60,0,Kenmore Station - Chestnut Hill,,1,506000000,78181224,0
+60-2-0,60,0,Kenmore Station - Boylston St & Tully St via Chestnut Hill,Weekdays only,2,506000040,78172429,0
+60-4-0,60,0,Brookline Village - Boylston St & Tully St,Weekday early mornings only,3,506000070,78173369,0
+60-3-0,60,0,Brookline Village - Chestnut Hill,Early mornings only,3,506000080,78980063,0
+60-_-1,60,1,Chestnut Hill - Kenmore Station,,1,506001000,78180853,0
+60-2-1,60,1,Boylston St & Tully St - Kenmore Station,Weekdays only,2,506001040,78171995,0
+60-3-1,60,1,Chestnut Hill - Brookline Village,Late nights only,3,506001070,78180856,0
+61-_-0,61,0,Waltham Center - North Waltham,,1,506100000,78477475,0
+61-_-1,61,1,North Waltham - Waltham Center,,1,506101000,78477476,0
+62-3-0,62,0,Alewife Station - Bedford VA Hospital,,1,506200000,78476416,0
+62-3-1,62,1,Bedford VA Hospital - Alewife Station,,1,506201000,78476415,0
+64-6-0,64,0,Kendall/MIT Station - Oak Square,,1,506400000,78476602,0
+64-6-1,64,1,Oak Square - Kendall/MIT Station,,1,506401000,78476606,0
+65-_-0,65,0,Ruggles Station - Brighton Center,,1,506500000,78182572,0
+65-_-1,65,1,Brighton Center - Ruggles Station,,1,506501000,78182571,0
+66-9-0,66,0,Nubian Station - Harvard Station via Allston,,1,506600000,78182785,0
+66-5-0,66,0,Nubian Station - Brighton Center,School days only,3,506600040,78172213,0
+66-B-0,66,0,"Nubian Station - Union Square, Boston",School days only,3,506600070,78172447_2,0
+66-6-0,66,0,Nubian Station - Harvard Square,Late nights only,3,506600080,78182802,0
+66-6-1,66,1,Harvard Square - Nubian Station,,1,506601000,78182805,0
+66-7-1,66,1,Cambridge St & Warren St - Nubian Station,School days only,3,506601040,78180851,0
+66-C-1,66,1,"Union Square, Boston - Nubian Station",School days only,3,506601060,78181249_2,0
+67-4-0,67,0,Alewife Station - Turkey Hill,Weekdays only,1,506700000,78475904,0
+67-4-1,67,1,Turkey Hill - Alewife Station,Weekdays only,1,506701000,78475901,0
+68-_-0,68,0,Kendall/MIT Station - Harvard Square,Weekdays only,1,506800000,78405853,0
+68-_-1,68,1,Harvard Square - Kendall/MIT Station,Weekdays only,1,506801000,78405856,0
+69-_-0,69,0,Lechmere Station - Harvard Square,,1,506900000,78476522,0
+69-_-1,69,1,Harvard Square - Lechmere Station,,1,506901000,78476521,0
+69-1-1,69,1,Cambridge St & Felton St - Lechmere Station,School days only,3,506901040,78476630,0
+70-6-0,70,0,University Park - Market Place Dr,,1,507000000,78477452,0
+70-8-0,70,0,University Park - Waltham Center,,1,507000040,78477439,0
+70-5-0,70,0,University Park - Cedarwood,Weekdays only,3,507000080,78477462,0
+70-2-0,70,0,"Central Square, Cambridge - Watertown Square",Late nights only,3,507000110,78477591,0
+70-6-1,70,1,Market Place Dr - University Park,,1,507001000,78477443,0
+70-8-1,70,1,Waltham Center - University Park,,1,507001040,78477438,0
+70-5-1,70,1,Cedarwood - University Park,Weekdays only,3,507001080,78477458,0
+70-3-1,70,1,"Waltham Center - Central Square, Cambridge",Late nights only,3,507001110,78477592,0
+71-_-0,71,0,Harvard Station - Watertown Square,,1,507100000,80679522,0
+71-3-0,71,0,Harvard Square - Aberdeen Ave,AM peak hours only,3,507100040,78476158,0
+71-2-0,71,0,"Harvard Station, Upper Busway - Watertown Square",,3,507100060,78476715,0
+71-_-1,71,1,Watertown Square - Harvard Station,,1,507101000,78476713,0
+71-3-1,71,1,Aberdeen Ave - Harvard Square,Weekdays only,3,507101040,78476000,0
+73-_-0,73,0,Harvard Station - Waverley Square,,1,507300000,80679505,0
+73-2-0,73,0,"Harvard Station, Upper Busway - Waverley Square",,3,507300040,78476717,0
+73-_-1,73,1,Waverley Square - Harvard Station,,1,507301000,78476720,0
+74-1-0,74,0,Harvard Station - Belmont Center,,1,507400000,78475968,0
+74-1-1,74,1,Belmont Center - Harvard Station,,1,507401000,78475952,0
+75-1-0,75,0,Harvard Station - Belmont Center,,1,507500000,78475953,0
+75-2-0,75,0,Harvard Station - Aberdeen Ave,Weekdays only,2,507500040,78476001,0
+75-1-1,75,1,Belmont Center - Harvard Station,,1,507501000,78475971,0
+75-2-1,75,1,Aberdeen Ave - Harvard Station,AM peak hours only,2,507501040,78476153,0
+76-_-0,76,0,Alewife Station - Lincoln Lab via Hanscom Civil Air Terminal,Weekdays only,1,507600000,78476411,0
+76-3-0,76,0,Alewife Station - Lincoln Lab,Weekdays only,1,507600030,78476426,0
+76-_-1,76,1,Lincoln Lab - Alewife Station,Weekdays only,1,507601000,78476419,0
+76-3-1,76,1,Lincoln Lab - Alewife Station via Hanscom Civil Air Terminal,Weekdays only,1,507601030,78476427,0
+77-_-0,77,0,Harvard Station - Arlington Heights,,1,507700000,78477670,0
+77-_-1,77,1,Arlington Heights - Harvard Station,,1,507701000,78477671,0
+77-4-1,77,1,North Cambridge - Harvard Station,,2,507701040,80679875,0
+77-1-1,77,1,Appleton St & Massachusetts Ave - Harvard Station,School days only,3,507701080,78476084,0
+78-1-0,78,0,Harvard Station - Arlmont Village,,1,507800000,78475963,0
+78-1-1,78,1,Arlmont Village - Harvard Station,,1,507801000,78475964,0
+80-_-0,80,0,Lechmere Station - Arlington Center,,1,508000000,78405889,0
+80-_-1,80,1,Arlington Center - Lechmere Station,,1,508001000,78405891,0
+83-1-0,83,0,"Central Square, Cambridge - Rindge Ave",,1,508300000,78477881,0
+83-2-0,83,0,Broadway & Fayette St - Rindge Ave,School days only,3,508300040,78475878,0
+83-1-1,83,1,"Rindge Ave - Central Square, Cambridge",,1,508301000,78477882,0
+85-_-0,85,0,Ruggles Station - Assembly Row,Weekdays only,1,508500000,78174208,0
+85-_-1,85,1,Assembly Row - Ruggles Station,Weekdays only,1,508501000,78174183,0
+86-_-0,86,0,Reservoir Station - Harvard Station,,1,508600000,78476203,0
+86-_-1,86,1,Harvard Station - Reservoir Station,,1,508601000,78476201,0
+87-2-0,87,0,Lechmere Station - Arlington Center,,1,508700000,78477143,0
+87-2-1,87,1,Arlington Center - Lechmere Station,,1,508701000,78477137,0
+88-_-0,88,0,Lechmere Station - Clarendon Hill,,1,508800000,78477140,0
+88-1-0,88,0,Highland Ave & School St - Clarendon Hill,School days only,3,508800040,78476462,0
+88-_-1,88,1,Clarendon Hill - Lechmere Station,,1,508801000,78476604,0
+89-2-0,89,0,Sullivan Square Station - Davis Station,,1,508900000,78267056,0
+89-_-0,89,0,Sullivan Square Station - Clarendon Hill,Weekdays only,2,508900040,78267131,0
+89-2-1,89,1,Davis Station - Sullivan Square Station,,1,508901000,78267059,0
+89-_-1,89,1,Clarendon Hill - Sullivan Square Station,Weekdays only,2,508901040,78267133,0
+8993-_-1,8993,1,Clarendon Hill - Haymarket Station,Early mornings only,1,508911000,78265383,0
+90-_-0,90,0,Assembly Row - Davis Station,,1,509000000,78266549,0
+90-_-1,90,1,Davis Station - Assembly Row,,1,509001000,78266550,0
+91-_-0,91,0,"Central Square, Cambridge - Sullivan Square Station",,1,509100000,78265165,0
+91-_-1,91,1,"Sullivan Square Station - Central Square, Cambridge",,1,509101000,78265164,0
+92-3-0,92,0,Downtown - Sullivan Square Station (Detour),,1,509200000,78265462,0
+92-_-0,92,0,Haymarket Station - Sullivan Square Station,,3,509200040,78265474,0
+92-3-1,92,1,Sullivan Square Station - Downtown (Detour),,1,509201000,78265465,0
+92-_-1,92,1,Sullivan Square Station - Haymarket Station,,3,509201040,78265488,0
+93-2-0,93,0,Downtown - Sullivan Square Station via Navy Yard,Weekdays only,1,509300000,78265933,0
+93-1-0,93,0,Downtown - Sullivan Square Station,,1,509300030,78265921,0
+93-_-0,93,0,Haymarket Station - Sullivan Square Station,,2,509300070,78265918,0
+93-1-1,93,1,Sullivan Square Station - Downtown,,1,509301000,78265935,0
+93-2-1,93,1,Sullivan Square Station - Downtown via Navy Yard,Weekdays only,2,509301040,78265923,0
+93-_-1,93,1,Sullivan Square Station - Haymarket Station,,2,509301070,78265919,0
+94-1-0,94,0,Davis Station - Medford Square,,1,509400000,78266018,0
+94-2-0,94,0,Davis Station - Medford Square via Medford HS,School days only,3,509400040,78260928,0
+94-1-1,94,1,Medford Square - Davis Station,,1,509401000,78265187,0
+95-3-0,95,0,Sullivan Square Station - Arlington Center,,1,509500000,78265509,0
+95-_-0,95,0,Sullivan Square Station - West Medford,,1,509500040,78265506,0
+95-5-0,95,0,Fellsway Garage - West Medford via Winthrop St,School days only,3,509500080,78259070,0
+95-2-0,95,0,Fellsway Garage - West Medford,Weekday early mornings only,3,509500100,78259073,0
+95-_-1,95,1,West Medford - Sullivan Square Station,,1,509501000,78265518,0
+95-3-1,95,1,Arlington Center - Sullivan Square Station,,1,509501040,78265508,0
+95-5-1,95,1,West Medford - Fellsway Garage via Winthrop St,School days only,3,509501080,78259068,0
+96-_-0,96,0,Harvard Station - Medford Square,,1,509600000,78265275,0
+96-_-1,96,1,Medford Square - Harvard Station,,1,509601000,78265196,0
+97-5-0,97,0,Wellington Station - Malden Center Station,,1,509700000,78265420,0
+97-5-1,97,1,Malden Center Station - Wellington Station,,1,509701000,78265424,0
+99-7-0,99,0,Wellington Station - Woodland Rd,,1,509900000,78265204,0
+99-8-0,99,0,Wellington Station - Woodland Rd via Gateway Center,,3,509900040,80799700,0
+99-7-1,99,1,Woodland Rd - Wellington Station,,1,509901000,78265260,0
+99-8-1,99,1,Woodland Rd - Wellington Station via Gateway Center,,3,509901040,80799701,0
+100-3-0,100,0,Wellington Station - Elm St,,1,510000000,78265210,0
+100-3-1,100,1,Elm St - Wellington Station,,1,510001000,78265211,0
+101-3-0,101,0,Sullivan Square Station - Malden Center Station,,1,510100000,78267058,0
+101-2-0,101,0,Main St & Henry St - Winthrop St & Brooks St,School days only,3,510100040,78266000,0
+101-3-1,101,1,Malden Center Station - Sullivan Square Station,,1,510101000,78267057,0
+101-8-1,101,1,Winthrop St & Brooks St - Sullivan Square Station,School days only,3,510101040,78265998,0
+104-_-0,104,0,Airport Station - Malden Center Station,,1,510400000,78266551,0
+104-_-1,104,1,Malden Center Station - Airport Station,,1,510401000,78266562,0
+105-1-0,105,0,Sullivan Square Station - Malden Center Station,,1,510500000,78265510,0
+105-1-1,105,1,Malden Center Station - Sullivan Square Station,,1,510501000,78265511,0
+106-_-0,106,0,Wellington Station - Lebanon Loop,,1,510600000,78266008,0
+106-1-0,106,0,Malden Center Station - Lebanon Loop,Late nights only,3,510600040,78266304,0
+106-3-1,106,1,Lebanon Loop - Wellington Station via Sylvan St,,1,510601000,78266007,0
+106-1-1,106,1,Lebanon Loop - Malden Center Station,Late nights only,3,510601040,78064474,0
+108-6-0,108,0,Wellington Station - Linden Square,,1,510800000,78266009,0
+108-2-0,108,0,Salem St & Sprague St - Linden Square,School days only,3,510800040,78259582,0
+108-7-0,108,0,Malden Center Station - Linden Square,School days only,3,510800050,78259581,0
+108-6-1,108,1,Linden Square - Wellington Station,,1,510801000,78266011,0
+108-7-1,108,1,Linden Square - Malden Center Station,School days only,3,510801040,78259579,0
+109-_-0,109,0,Harvard Station - Linden Square via Sullivan Square,,1,510900000,78266088,0
+109-_-1,109,1,Linden Square - Harvard Station via Sullivan Square,,1,510901000,78266089,0
+110-_-0,110,0,Wellington Station - Wonderland Station,,1,511000000,78266100,0
+110-_-1,110,1,Wonderland Station - Wellington Station,,1,511001000,78266406,0
+111-5-0,111,0,Haymarket Station - Woodlawn,,1,511100000,78265539,0
+111-5-1,111,1,Woodlawn - Haymarket Station,,1,511101000,78265538,0
+112-_-0,112,0,Wood Island Station - Wellington Station via Mystic Mall,,1,511200000,78266937,0
+112-_-1,112,1,Wellington Station - Wood Island Station via Mystic Mall,,1,511201000,78266935,0
+114-1-0,114,0,Maverick Station - Mystic Mall,Weekdays only,1,511400000,78516792,0
+114-1-1,114,1,Mystic Mall - Maverick Station,Weekdays only,1,511401000,78516813,0
+116-_-0,116,0,Maverick Station - Wonderland Station,,1,511600000,78515455,0
+116-1-0,116,0,Haymarket Station - Logan Airport Terminal C,Early mornings only,3,511600040,78516458,0
+116-4-0,116,0,State Street Station - Wonderland Station via Maverick,Late nights only,3,511600070,78516520,0
+116-_-1,116,1,Wonderland Station - Maverick Station,,1,511601000,78515458,0
+116-3-1,116,1,Lynn Bus Garage - Haymarket via Maverick,Early mornings only,3,511601040,78516454,0
+116-4-1,116,1,Wonderland Station - Maverick Station,Late nights only,3,511601070,78516729,0
+116-8-1,116,1,Broadway & Central Ave - Haymarket Station via Maverick,Early mornings only,3,511601100,78516772,0
+119-1-0,119,0,Beachmont Station - Northgate Shopping Center,Weekdays only,1,511900000,78516728,0
+119-3-0,119,0,Beachmont Station - Northgate Shopping Ctr via Tomasello Way,,1,511900030,78516737,0
+119-1-1,119,1,Northgate Shopping Center - Beachmont Station,Weekdays only,1,511901000,78516751,0
+119-3-1,119,1,Northgate Shopping Ctr - Beachmont Station via Tomasello Way,,1,511901030,78516753,0
+120-2-0,120,0,Maverick Station - Orient Heights Station via Waldemar,,1,512000000,78515464,0
+120-3-0,120,0,Maverick - Orient Heights,Late nights only,3,512000040,78515527,0
+120-2-1,120,1,Orient Heights Station - Maverick Station via Jeffries Point,,1,512001000,78515460,0
+120-3-1,120,1,Orient Heights - Maverick,Late nights only,3,512001040,78515525,0
+121-2-0,121,0,Maverick Station - Eagle Square,Weekdays only,1,512100000,78515469,0
+121-_-0,121,0,Maverick Station - Wood Island Station,Weekday mornings only,1,512100030,78515457,0
+121-2-1,121,1,Eagle Square - Maverick Station,Weekdays only,1,512101000,78515456,0
+121-_-1,121,1,Wood Island Station - Maverick Station,Weekday mornings only,1,512101020,78515462,0
+131-1-0,131,0,Malden Center - Melrose Highlands Station via Oak Grove,,1,513100000,78258809,0
+131-1-1,131,1,Melrose Highlands - Malden Center Station via Oak Grove,,1,513101000,78258807,0
+132-_-0,132,0,Malden Center Station - Redstone Shopping Center,,1,513200000,78265207,0
+132-_-1,132,1,Redstone Shopping Center - Malden Center Station,,1,513201000,78265218,0
+134-3-0,134,0,Wellington Station - North Woburn via Trade Center,Weekdays only,1,513400000,78265299,0
+134-5-0,134,0,Wellington Station - North Woburn,,2,513400020,78265317,0
+134-9-0,134,0,Wellington Station - Woburn Square,,2,513400060,78265345,0
+134-2-0,134,0,Wellington - North Woburn via Trade Ctr & Veterans Ctr,Weekday middays only,2,513400090,78258834,0
+134-4-0,134,0,Middlesex Ave - Winthrop St & Brooks St,School days only,3,513400110,78265194,0
+134-3-1,134,1,North Woburn - Wellington Station via Trade Center,Weekdays only,1,513401000,78265300,0
+134-5-1,134,1,North Woburn - Wellington Station,,2,513401020,78265318,0
+134-9-1,134,1,Woburn Square - Wellington Station,,2,513401060,78265350,0
+134-4-1,134,1,Winthrop St & Brooks St - Middlesex Ave,School days only,3,513401090,78258792,0
+134-2-1,134,1,North Woburn - Wellington via Trade Ctr & Veterans Ctr,Weekday middays only,3,513401110,78258774,0
+137-7-0,137,0,Malden Center - Lincoln St @ Reading Depot,,1,513700000,78266125,0
+137-6-0,137,0,Oak Grove Busway - Lincoln St @ Reading Depot,Weekdays only,2,513700040,78266153,0
+137-7-1,137,1,Lincoln St @ Reading Depot - Malden Center,,1,513701000,78266154,0
+137-6-1,137,1,Lincoln St @ Reading Depot - Oak Grove Busway,Weekdays only,2,513701040,78259722,0
+137-4-1,137,1,Main St @ Water St - Malden Center,School days only,3,513701070,78259753,0
+171-_-0,171,0,Nubian Station - Logan Airport Terminals,Early mornings only,1,517100000,78181027,0
+201-_-0,201,0,Fields Corner - Adams St & Gallivan Blvd via Neponset Ave,,2,520100000,78853605,0
+201-9-0,201,0,Fields Corner - Keystone Apt via Puritan Mall & Neponset Ave,,2,520100040,78853676,0
+201-8-0,201,0,Fields Corner Station - Keystone Apts via Neponset Ave,Weekdays only,2,520100070,78853762,0
+201-8-1,201,1,Keystone Apts - Fields Corner Station via Adams St,,1,520101000,78853638,0
+201-_-1,201,1,Adams St & Gallivan Blvd - Fields Corner via Adams St,,1,520101030,78853588,0
+201-1-1,201,1,Adams St & Gallivan Blvd - Fields Corner via Adams St,School days only,3,520101070,78180617_1,0
+202-5-0,202,0,Fields Corner Station - Keystone Apts via Adams St,Weekdays only,1,520200000,78853594,0
+202-6-1,202,1,Keystone Apts - Fields Corner Station via Neponset Ave,Weekdays only,1,520201000,78853681,0
+210-3-0,210,0,Fields Corner Station - Quincy Center Station,Weekdays only,1,521000000,78853581,0
+210-_-0,210,0,North Quincy Station - Quincy Center Station,,3,521000030,80981661,0
+210-1-0,210,0,Fields Corner Station - Braintree Station,Late nights only,3,521000050,78853606,0
+210-3-1,210,1,Quincy Center Station - Fields Corner Station,Weekdays only,1,521001000,78853582,0
+210-_-1,210,1,Quincy Center Station - North Quincy Station,,3,521001030,80981642,0
+211-_-0,211,0,Squantum - Quincy Center Station,,1,521100000,78854253,0
+211-_-1,211,1,Quincy Center Station - Squantum,,1,521101000,78854252,0
+211-1-1,211,1,Hollis Ave & Newbury Ave - Squantum,School days only,3,521101040,78854294,0
+215-1-0,215,0,Ashmont Station - Quincy Center Station,,1,521500000,78853579,0
+215-2-0,215,0,Adams St & Robertson St - Quincy Center Station,School days only,3,521500040,78853912,0
+215-_-0,215,0,North Quincy Station - Quincy Center Station,Early mornings only,3,521500060,78853705,0
+215-1-1,215,1,Quincy Center Station - Ashmont Station,,1,521501000,78853576,0
+215-7-1,215,1,Quincy Center Station - East Milton Square,School days only,3,521501040,78853631,0
+215-_-1,215,1,Quincy Center Station - North Quincy Station,Early mornings only,3,521501060,78853785,0
+216-2-0,216,0,Quincy Center Station - Houghs Neck via Germantown,,1,521600000,78854301,0
+216-4-0,216,0,Quincy Center - Houghs Neck via McGrath Hwy & Germantown,,2,521600040,78854410,0
+216-5-0,216,0,Coddington St & Newcomb St - Houghs Neck via Germantown,School days only,3,521600070,78854443,0
+216-6-0,216,0,Calvin Rd & Moffat Rd - Germantown,School days only,3,521600080,78854299,0
+216-1-0,216,0,Calvin Rd & Moffat Rd - Houghs Neck,School days only,3,521600110,78854298,0
+216-_-1,216,1,Houghs Neck - Quincy Center Station,,1,521601000,78854302,0
+216-4-1,216,1,Houghs Neck - Quincy Center Station via McGrath Hwy,,2,521601040,78854409,0
+217-8-0,217,0,Ashmont Station - Quincy Center Station via North Quincy,Weekdays only,1,521700000,78853979,0
+217-1-0,217,0,Ashmont - Quincy Center via North Quincy & Hollis Ave,AM peak hours only,2,521700020,78853980,0
+217-8-1,217,1,Quincy Center Station - Ashmont Station via North Quincy,Weekdays only,1,521701000,78853981,0
+217-2-1,217,1,Hollis Ave & Newbury Ave - Bryant Ave & Upton St,School days only,2,521701030,78853978,0
+220-3-0,220,0,Quincy Center Station - Hingham Depot,,1,522000000,80959632,0
+220-5-0,220,0,Quincy Center - Station St - Hingham Depot,,3,522000040,78854526,0
+220-3-1,220,1,Hingham Depot - Quincy Center Station,,1,522001000,80959550,0
+220-5-1,220,1,Hingham Depot - Quincy Center Station via Hingham Shipyard,,3,522001040,78854445,0
+222-9-0,222,0,Quincy Center Station - Lovell Corners,,1,522200000,78854525,0
+222-9-1,222,1,Lovell Corners - Quincy Center Station,,1,522201000,78854485,0
+225-_-0,225,0,Quincy Center Station - Weymouth Landing via Quincy Ave,,1,522500000,78853553,0
+225-1-0,225,0,Quincy Center Station - Weymouth Landing via Southern Artery,,1,522500040,78853563,0
+225-1-1,225,1,Weymouth Landing - Quincy Center Station via Southern Artery,,1,522501000,78853608,0
+225-_-1,225,1,Weymouth Landing - Quincy Center Station via Quincy Ave,,1,522501040,78853614,0
+226-_-0,226,0,Braintree Station - Columbian Square,,1,522600000,78853462,0
+226-_-1,226,1,Columbian Square - Braintree Station,,1,522601000,78853463,0
+230-3-0,230,0,Quincy Center Station - Montello Station,,1,523000000,78853597,0
+230-5-0,230,0,Quincy Center Station - Montello Station via Holbrook Ct,Weekday middays only,3,523000040,78853858,0
+230-3-1,230,1,Montello Station - Quincy Center Station,,1,523001000,78853544,0
+230-5-1,230,1,Montello Station - Quincy Center Station via Holbrook Ct,Weekday middays only,2,523001040,78853538,0
+236-2-0,236,0,Quincy Center Station - South Shore Plaza,,1,523600000,78853534,0
+236-3-0,236,0,Quincy Center Station - Braintree Station,Mornings only,2,523600040,78853549,0
+236-2-1,236,1,South Shore Plaza - Quincy Center Station,,1,523601000,78853536,0
+236-3-1,236,1,Braintree Station - Quincy Center Station,Mornings only,2,523601040,78853557,0
+238-9-0,238,0,Quincy Center Station - Holbrook/Randolph Station,Weekdays only,1,523800000,78853619,0
+238-7-0,238,0,Quincy Center Station - Crawford Square,,2,523800030,78853724,0
+238-3-0,238,0,Quincy Center Station - Avon Square,Weekday early mornings only,3,523800060,78853757,0
+238-9-1,238,1,Holbrook/Randolph Station - Quincy Center Station,Weekdays only,1,523801000,78853592,0
+238-7-1,238,1,Crawford Square - Quincy Center Station,,2,523801030,78853832,0
+240-1-0,240,0,Ashmont Station - Avon Square,,1,524000000,78853989,0
+240-9-0,240,0,Ashmont Station - Holbrook/Randolph Station,Weekdays only,1,524000040,78853987,0
+240-_-0,240,0,Ashmont Station - Crawford Square,,3,524000070,78854026,0
+240-1-1,240,1,Avon Square - Ashmont Station,,1,524001000,78854027,0
+240-9-1,240,1,Holbrook/Randolph Station - Ashmont Station,Weekdays only,1,524001040,78854051,0
+240-_-1,240,1,Memorial Pkwy - Ashmont Station,,3,524001070,78854050,0
+245-_-0,245,0,Mattapan Station - Quincy Center Station via Edge Hill Rd,Weekdays only,1,524500000,78853460,0
+245-8-0,245,0,Mattapan - Quincy Center via Alleyne St & Edge Hill Rd,School days only,3,524500030,78853459,0
+245-_-1,245,1,Quincy Center Station - Mattapan Station via Edge Hill Rd,Weekdays only,1,524501000,78853458,0
+245-5-1,245,1,Hancock St & St Anns Rd - Newport Ave & Beale St,School days only,3,524501030,78853461,0
+350-5-0,350,0,Alewife Station - North Burlington via Burlington Mall,,1,535000000,78477351,0
+350-8-0,350,0,Alewife Station - Northwest Park,Weekday early mornings only,3,535000040,78475894,0
+350-5-1,350,1,North Burlington - Alewife Station via Burlington Mall,,1,535001000,78477352,0
+351-_-0,351,0,Third Ave - Bedford Woods Dr,Weekdays only,1,535100000,78475882,0
+351-1-0,351,0,Third Ave - Bedford Woods Dr via EMD Serono,Weekday mornings only,1,535100020,78475887,0
+351-1-1,351,1,Bedford Woods Dr - Third Ave via EMD Serono,Weekdays only,1,535101000,78475880,0
+351-_-1,351,1,Bedford Woods Dr - Third Ave,Weekday mornings only,1,535101020,78475891,0
+354-4-0,354,0,"State St, Boston - North Burlington via Woburn",,1,535400000,78258739,0
+354-6-0,354,0,"State St, Boston - North Burlington via Medford Sq, West Cummings Park & Woburn",,1,535400040,78258744,0
+354-4-1,354,1,"North Burlington - State St, Boston via Woburn",,1,535401000,78258743,0
+354-6-1,354,1,"North Burlington - State St, Boston via Woburn, West Cummings Park & Medford Sq",,2,535401040,78258747,0
+411-1-0,411,0,Malden Center Station - Kennedy Dr,Weekdays only,1,541100000,78266041,0
+411-9-0,411,0,Malden Center Station - Jack Satter House via Kennedy Dr,,1,541100030,78266037,0
+411-9-1,411,1,Jack Satter House - Malden Center Station via Kennedy Dr,,1,541101000,78266051,0
+411-1-1,411,1,Kennedy Dr - Malden Center Station,Weekdays only,1,541101030,78266020,0
+424-6-0,424,0,Wonderland Station - Eastern Ave & Essex St,Weekdays only,1,542400000,78516649,0
+424-6-1,424,1,Eastern Ave & Essex St - Wonderland Station,Weekday mornings only,1,542401000,78516614,0
+426-_-0,426,0,"Haymarket Station - Central Square, Lynn",Weekdays only,1,542600000,78516514,0
+426-7-0,426,0,"Wonderland Station - Central Square, Lynn via Silsbee St",,2,542600030,80756400,0
+426-2-0,426,0,"O'Callaghan Way & Holyoke St - Central Square, Lynn",School days only,3,542600050,78516680,0
+426-3-0,426,0,"O'Callaghan Way & Fecteau Way - Central Square, Lynn",School days only,3,542600060,78516677,0
+426-_-1,426,1,"Central Square, Lynn - Haymarket Station",Weekdays only,1,542601000,78516517,0
+426-7-1,426,1,"Central Square, Lynn - Wonderland Station",,2,542601030,80756382,0
+428-_-0,428,0,Haymarket Station - Oaklandvale,Weekdays only,1,542800000,78515463,0
+428-_-1,428,1,Oaklandvale - Haymarket Station,Weekday mornings only,1,542801000,78515481,0
+429-_-0,429,0,Central Sq - Northgate Ctr via Square One & Garfield Ave,,1,542900000,78517030,0
+429-3-0,429,0,"Central Square, Lynn - O'Callaghan Way & Fecteau Way",School days only,2,542900040,78517024,0
+429-1-0,429,0,"Central Sq, Lynn - Northgate Shopping Ctr via Garfield Ave",Weekday mornings only,3,542900070,78517023,0
+429-2-0,429,0,"Central Sq, Lynn - Northgate Shopping Ctr via Square One",Evenings only,3,542900100,78517338,0
+429-5-0,429,0,Neptune Towers - O'Callaghan Way & Osborne St,School days only,3,542900130,78517050,0
+429-_-1,429,1,Northgate Ctr - Central Sq via Square One & Garfield Ave,,1,542901000,78517052,0
+429-1-1,429,1,"Northgate Shopping Ctr - Central Sq, Lynn via Garfield Ave",Weekday mornings only,2,542901040,78517049,0
+429-3-1,429,1,"O'Callaghan Way & Fecteau Way - Central Square, Lynn",School days only,3,542901070,78517066,0
+429-4-1,429,1,"O'Callaghan Way & Holyoke St - Central Square, Lynn",School days only,3,542901090,78517047,0
+429-2-1,429,1,"Northgate Shopping Ctr - Central Sq, Lynn via Square One",Evenings only,3,542901110,78517339,0
+430-1-0,430,0,Malden Center Station - Saugus Center,,1,543000000,78266057,0
+430-6-0,430,0,Malden Center Station - Saugus Center (Omits Square One),Weekdays only,2,543000040,78259620,0
+430-2-0,430,0,Malden Center Station - Saugus Center via Kennedy Dr,Weekday evenings only,3,543000070,78266068,0
+430-7-0,430,0,Salem St & Sprague St - Square One Mall,School days only,3,543000090,78259636,0
+430-1-1,430,1,Saugus Center - Malden Center Station,,1,543001000,78266076,0
+430-6-1,430,1,Saugus Center - Malden Center Station (Omits Square One),Weekdays only,2,543001040,78259637,0
+430-2-1,430,1,Saugus Center - Malden Center Station via Kennedy Dr,Weekday evenings only,3,543001060,78266086,0
+435-6-0,435,0,Neptune Towers - Liberty Tree Mall,,1,543500000,78517323,0
+435-_-0,435,0,"Central Square, Lynn - Liberty Tree Mall",,2,543500040,78517356,0
+435-6-1,435,1,Liberty Tree Mall - Neptune Towers,,1,543501000,78517324,0
+435-_-1,435,1,"Liberty Tree Mall - Central Square, Lynn via Danvers Square",,2,543501030,78517315,0
+436-_-0,436,0,"Central Square, Lynn - Liberty Tree Mall",,1,543600000,78517320,0
+436-1-0,436,0,"Central Square, Lynn - North Shore Mall",Weekday mornings only,2,543600030,78517349,0
+436-2-0,436,0,"Central Square, Lynn - Goodwins Circle",Weekday evenings only,3,543600060,78517318,0
+436-_-1,436,1,"Liberty Tree Mall - Central Square, Lynn",,1,543601000,78517316,0
+436-1-1,436,1,"North Shore Mall - Central Square, Lynn",Weekday mornings only,2,543601040,78517333,0
+436-3-1,436,1,Goodwins Circle - Neptune Towers,Weekday mornings only,3,543601060,78517347,0
+436-9-1,436,1,Goodridge St & Memorial Park Ave - Lynn Bus Garage,School days only,3,543601080,78517312,0
+436-2-1,436,1,"Goodwins Circle - Central Square, Lynn",Mornings only,3,543601100,80755219,0
+439-_-0,439,0,"Central Square, Lynn - Nahant",Weekdays only,1,543900000,78516507,0
+439-3-0,439,0,Wonderland Station - Nahant,Weekdays only,1,543900030,78516498,0
+439-3-1,439,1,Nahant - Wonderland Station,Weekdays only,1,543901000,78516496,0
+439-_-1,439,1,"Nahant - Central Square, Lynn",PM peak hours only,2,543901030,78516495,0
+441-7-0,441,0,Wonderland Station - Marblehead via Paradise Rd,,1,544100000,78516481,0
+441-9-0,441,0,Lynn Bus Garage - Marblehead via Paradise Rd,Early mornings only,3,544100040,78516524,0
+441-7-1,441,1,Marblehead - Wonderland Station via Paradise Rd,,1,544101000,78516492,0
+441442-1-0,441442,0,"Wonderland Station - Ocean St, Lynn",,1,544110000,78516690,0
+441442-1-1,441442,1,"Ocean St, Lynn - Wonderland Station",,1,544111000,78516487,0
+442-7-0,442,0,Wonderland Station - Marblehead via Humphrey St,,1,544200000,78516488,0
+442-9-0,442,0,Lynn Bus Garage - Marblehead via Humphrey St,Mornings only,3,544200040,78516518,0
+442-7-1,442,1,Marblehead - Wonderland Station via Humphrey St,,1,544201000,78516503,0
+442-9-1,442,1,Marblehead - Lynn Bus Garage via Humphrey St,Sunday late nights only,3,544201040,80756700,0
+450-8-0,450,0,Haymarket Station - Salem Depot,Weekdays only,1,545000000,78516584,0
+450-7-0,450,0,Wonderland Station - Salem Depot,,2,545000030,80756399,0
+450-9-0,450,0,Lynn Bus Garage - Salem Depot,Mornings only,3,545000050,78516554,0
+450-2-1,450,1,Salem Depot - Haymarket Station (Haunted Happenings),Weekdays only,1,545001000,78516486,0
+450-1-1,450,1,Salem Depot - Wonderland Station (Haunted Happenings),,2,545001030,80756604,0
+450-3-1,450,1,Salem Depot - Lynn Bus Garage (Haunted Happenings),Late nights only,3,545001050,78516489,0
+451-1-0,451,0,Salem Depot - North Beverly Station via Tozer Rd,Weekdays only,1,545100000,78517081,0
+451-_-0,451,0,Salem Depot - North Beverly Station via Cabot St,Weekdays only,1,545100010,78517084,0
+451-_-1,451,1,North Beverly Station - Salem Depot via Cabot St,Weekdays only,1,545101000,78517075,0
+451-1-1,451,1,North Beverly Station - Salem Depot via Tozer Rd & Cummings,Weekdays only,1,545101020,78517077,0
+455-7-0,455,0,Wonderland Station - Salem Depot (Omits Shetland Park),,1,545500000,78516827,0
+455-8-0,455,0,Lynn Bus Garage - Salem Depot (Omits Shetland Park),Early mornings only,3,545500040,78517096,0
+455-7-1,455,1,Salem Depot - Wonderland Station (Omits Shetland Park),,1,545501000,78516789,0
+455-5-1,455,1,"Central Square, Lynn - Wonderland Station",Early mornings only,3,545501040,78516804,0
+455-3-1,455,1,Brookline St & Empire St - Lynn Bus Garage,School days only,3,545501070,78517098,0
+455-8-1,455,1,Salem Depot - Lynn Bus Garage (Omits Shetland Park),Sunday late nights only,3,545501090,80756359,0
+456-_-0,456,0,"Central Square, Lynn - Salem Depot",Weekdays only,1,545600000,78515447,0
+456-_-1,456,1,"Salem Depot - Central Square, Lynn",Weekday middays only,1,545601000,78515445,0
+465-1-0,465,0,Salem Depot - Danvers Square via Liberty Tree Mall,,1,546500000,78517291,0
+465-1-1,465,1,Danvers Square - Salem Depot,,1,546501000,78517293,0
+501-5-0,501,0,Federal St & Franklin St - Brighton Center via Copley Sq,,1,550100000,78172263,0
+501-4-0,501,0,Federal St & Franklin St - Brighton Center via Copley Sq & Cambridge St,,2,550100040,78172259,0
+501-3-0,501,0,Federal St & Franklin St - Brighton Center via Newton Corner,School days only,3,550100070,80398894,0
+501-4-1,501,1,Brighton Center - Federal St & Franklin St via Copley Sq,,1,550101000,78172778,0
+501-5-1,501,1,Brighton Center - Federal St & Franklin St via Cambridge St & Copley Sq,,1,550101040,78172782,0
+501-3-1,501,1,Brighton Center - Federal St & Franklin St via Cambridge St,School days only,3,550101080,80398942,0
+504-2-0,504,0,Federal & Franklin - Watertown via Copley Sq and Newton Crnr,,1,550400000,78173121,0
+504-_-0,504,0,Federal St & Franklin St - Watertown Yard via Newton Corner,School days only,3,550400040,80399184,0
+504-2-1,504,1,Watertown Yard - Federal St & Franklin St via Copley Square,,1,550401000,78173093,0
+504-_-1,504,1,Watertown Yard - Federal St & Franklin St,School days only,3,550401040,80399157,0
+505-6-0,505,0,Federal St & Franklin St - Waltham Center via School St,Weekdays only,1,550500000,78172264,0
+505-5-0,505,0,Federal St & Franklin St - Waltham Center,Weekdays only,2,550500030,78172257,0
+505-5-1,505,1,Waltham Center - Federal St & Franklin St via School St,Weekdays only,1,550501000,78172471,0
+505-6-1,505,1,Waltham Center - Federal St & Franklin St,Weekdays only,1,550501030,78172473,0
+553-6-0,553,0,Newton Corner - Roberts,,1,555300000,78172801,0
+553-6-1,553,1,Roberts - Newton Corner,,1,555301000,78172800,0
+554-6-0,554,0,Newton Corner - Waverly Square,Weekdays only,1,555400000,78172901,0
+554-6-1,554,1,Waverly Square - Newton Corner,Weekdays only,1,555401000,78172896,0
+556-6-0,556,0,Newton Corner - Waltham Highlands,Weekdays only,1,555600000,78172906,0
+556-6-1,556,1,Waltham Highlands - Newton Corner,Weekdays only,1,555601000,78172902,0
+558-7-0,558,0,Newton Corner - Riverside Station,Weekdays only,1,555800000,78172480,0
+558-7-1,558,1,Riverside Station - Newton Corner,Weekdays only,1,555801000,78172512,0
+712-_-0,712,0,"Orient Heights Station, South Busway - Point Shirley",,1,571200000,78985436,0
+712-1-0,712,0,"Orient Heights Station, South Busway - Winthrop Beach",,3,571200001,78985427,0
+712-_-1,712,1,"Point Shirley - Orient Heights Station, South Busway",,1,571201000,78985423,0
+712-1-1,712,1,"Winthrop Beach - Orient Heights Station, South Busway",,3,571201001,78985426,0
+713-_-0,713,0,Orient Heights Station  - Point Shirley (South Busway),,1,571300000,78985430,0
+713-1-0,713,0,"Orient Heights Station, South Busway - Winthrop Beach",,3,571300001,78985422,0
+713-_-1,713,1,Point Shirley - Orient Heights Station  (South Busway),,1,571301000,78985429,0
+713-1-1,713,1,"Winthrop Beach - Orient Heights Station, South Busway",,3,571301001,78985428,0
+714-3-0,714,0,Hingham Depot - Hull Ferry,,1,571400000,78953800,0
+714-4-0,714,0,Hingham Depot - Hull Ferry via Nantasket Junction,,2,571400040,78953802,0
+714-3-1,714,1,Hull Ferry - Hingham Depot,,1,571401000,78953799,0
+714-4-1,714,1,Hull Ferry - Hingham Depot via Nantasket Junction,,2,571401040,78953801,0
+716-1-0,716,0,Mattapan Station - Canton Village Shoppes (Omits Royall St),,1,571600000,78035392,0
+716-4-0,716,0,Mattapan Station - Canton Village Shoppes via Canton Junction,,2,571600040,78035399,0
+716-1-1,716,1,Canton Village Shoppes - Mattapan Station (Omits Royall St),,1,571601000,78035388,0
+716-4-1,716,1,Canton Village Shoppes - Mattapan Station via Canton Junction,,2,571601040,78035387,0
+Shuttle-AirportGovernmentCenterExpress-0-0,Shuttle-AirportGovernmentCenterExpress,0,Airport - Government Center (Express),,5,602050990,AirportBowdoinExpress-0-sample,1
+Shuttle-AirportGovernmentCenterExpress-0-1,Shuttle-AirportGovernmentCenterExpress,1,Government Center - Airport (Express),,5,602051990,AirportBowdoinExpress-1-sample,1
+Shuttle-AirportGovernmentCenterLocal-0-0,Shuttle-AirportGovernmentCenterLocal,0,Airport - Government Center via Maverick,,5,602080990,AirportBowdoinLocal-0-sample,1
+Shuttle-AirportGovernmentCenterLocal-0-1,Shuttle-AirportGovernmentCenterLocal,1,Government Center - Airport via Maverick,,5,602081990,AirportBowdoinLocal-1-sample,1
+Shuttle-AirportGovernmentCenterLocalViaGate-0-0,Shuttle-AirportGovernmentCenterLocalViaGate,0,Airport - Government Center via Maverick,,5,602090990,AirportBowdoinLocalViaGate-0-sample,1
+Shuttle-AirportGovernmentCenterLocalViaGate-0-1,Shuttle-AirportGovernmentCenterLocalViaGate,1,Government Center - Airport via Maverick,,5,602091990,AirportBowdoinLocalViaGate-1-sample,1
+Shuttle-AirportMaverick-0-0,Shuttle-AirportMaverick,0,Airport - Maverick,,5,602140990,AirportMaverick-0-sample,1
+Shuttle-AirportMaverick-0-1,Shuttle-AirportMaverick,1,Maverick - Airport,,5,602141990,AirportMaverick-1-sample,1
+Shuttle-AlewifeDavis-0-0,Shuttle-AlewifeDavis,0,Alewife - Davis,,5,602160990,AlewifeDavis-0-sample,1
+Shuttle-AlewifeDavis-0-1,Shuttle-AlewifeDavis,1,Davis - Alewife,,5,602161990,AlewifeDavis-1-sample,1
+Shuttle-AlewifeHarvardViaBrattle-0-0,Shuttle-AlewifeHarvardViaBrattle,0,Alewife - Harvard,,5,602180990,AlewifeHarvardViaBrattle-0-sample,1
+Shuttle-AlewifeHarvardViaBrattle-0-1,Shuttle-AlewifeHarvardViaBrattle,1,Harvard - Alewife,,5,602181990,AlewifeHarvardViaBrattle-1-sample,1
+Shuttle-AlewifeHarvardViaHolyoke-0-0,Shuttle-AlewifeHarvardViaHolyoke,0,Harvard - Alewife,,5,602190990,AlewifeHarvardViaHolyoke-Weekday-46ae0-0-00:00:00,1
+Shuttle-AlewifeHarvardViaHolyoke-0-1,Shuttle-AlewifeHarvardViaHolyoke,1,Alewife - Harvard,,5,602191990,AlewifeHarvardViaHolyoke-Weekday-46ae0-1-00:00:00,1
+Shuttle-AlewifeKendall-0-0,Shuttle-AlewifeKendall,0,Alewife - Kendall/MIT,,5,602200990,AlewifeKendall-Weekday-46ae0-0-00:00:00,1
+Shuttle-AlewifeKendall-0-1,Shuttle-AlewifeKendall,1,Kendall/MIT - Alewife,,5,602201990,AlewifeKendall-Weekday-46ae0-1-00:00:00,1
+Shuttle-AlewifeKendallExpress-0-0,Shuttle-AlewifeKendallExpress,0,Alewife - Kendall/MIT,,5,602210990,AlewifeKendallExpress-Weekday-46ae0-0-00:00:00,1
+Shuttle-AlewifeKendallExpress-0-1,Shuttle-AlewifeKendallExpress,1,Kendall/MIT - Alewife,,5,602211990,AlewifeKendallExpress-Weekday-46ae0-1-00:00:00,1
+Shuttle-AlewifeLittletonExpress-0-0,Shuttle-AlewifeLittletonExpress,0,Alewife - Littleton/Route 495 (Express),,5,602220990,AlewifeLittletonExpress-0-sample,1
+Shuttle-AlewifeLittletonExpress-0-1,Shuttle-AlewifeLittletonExpress,1,Littleton/Route 495 - Alewife (Express),,5,602221990,AlewifeLittletonExpress-1-sample,1
+Shuttle-AlewifeLittletonLocal-0-0,Shuttle-AlewifeLittletonLocal,0,Alewife - Littleton/Route 495 (Local),,5,602230990,AlewifeLittletonLocal-0-sample,1
+Shuttle-AlewifeLittletonLocal-0-1,Shuttle-AlewifeLittletonLocal,1,Littleton/Route 495 - Alewife (Local),,5,602231990,AlewifeLittletonLocal-1-sample,1
+Shuttle-AlewifeParkSt-0-0,Shuttle-AlewifeParkSt,0,Alewife - Park Street,,5,602240990,AlewifeParkSt-Weekday-46ae0-0-00:00:00,1
+Shuttle-AlewifeParkSt-0-1,Shuttle-AlewifeParkSt,1,Park Street - Alewife,,5,602241990,AlewifeParkSt-Weekday-46ae0-1-00:00:00,1
+Shuttle-AndersonWoburnLowell-0-0,Shuttle-AndersonWoburnLowell,0,Anderson/Woburn - Lowell,,5,602250990,AndersonWoburnLowell-0-sample,1
+Shuttle-AndersonWoburnLowell-0-1,Shuttle-AndersonWoburnLowell,1,Lowell - Anderson/Woburn,,5,602251990,AndersonWoburnLowell-1-sample,1
+Shuttle-AndersonWoburnNorthStationExpress-0-0,Shuttle-AndersonWoburnNorthStationExpress,0,North Station - Anderson/Woburn (Express),,5,602270990,AndersonWoburnNorthStationExpress-0-sample,1
+Shuttle-AndersonWoburnNorthStationExpress-0-1,Shuttle-AndersonWoburnNorthStationExpress,1,Anderson/Woburn - North Station (Express),,5,602271990,AndersonWoburnNorthStationExpress-1-sample,1
+Shuttle-AndersonWoburnReading-0-0,Shuttle-AndersonWoburnReading,0,Anderson/Woburn - Reading,,5,602310990,HaverhillAndersonWoburnReading-0-sample,1
+Shuttle-AndersonWoburnReading-0-1,Shuttle-AndersonWoburnReading,1,Reading - Anderson/Woburn,,5,602311990,HaverhillAndersonWoburnReading-1-sample,1
+Shuttle-AndoverHaverhill-0-0,Shuttle-AndoverHaverhill,0,Andover - Haverhill,,5,602320990,AndoverHaverhill-0-sample,1
+Shuttle-AndoverHaverhill-0-1,Shuttle-AndoverHaverhill,1,Haverhill - Andover,,5,602321990,AndoverHaverhill-1-sample,1
+Shuttle-AshlandFramingham-0-0,Shuttle-AshlandFramingham,0,Framingham - Ashland,,5,602380990,AshlandClosedFraminghamShuttle-0-sample,1
+Shuttle-AshlandFramingham-0-1,Shuttle-AshlandFramingham,1,Ashland - Framingham,,5,602381990,AshlandClosedFraminghamShuttle-1-sample,1
+Shuttle-AshmontJFK-0-0,Shuttle-AshmontJFK,0,JFK - Ashmont,,5,602500990,AshmontJFK-Weekday-46ae0-0-00:00:00,1
+Shuttle-AshmontJFK-0-1,Shuttle-AshmontJFK,1,Ashmont - JFK,,5,602501990,AshmontJFK-Weekday-46ae0-1-00:00:00,1
+Shuttle-AshmontBraintree-0-0,Shuttle-AshmontBraintree,0,Ashmont - Braintree,,5,602700990,AshmontBraintree-Weekday-46ae0-0-00:00:00,1
+Shuttle-AshmontBraintree-0-1,Shuttle-AshmontBraintree,1,Braintree - Ashmont,,5,602701990,AshmontBraintree-Weekday-46ae0-1-00:00:00,1
+Shuttle-AshmontParkStreetViaPostOffice-0-0,Shuttle-AshmontParkStreetViaPostOffice,0,Park Street - Ashmont,,5,603550990,AshmontParkStreetViaPostOffice-Weekday-46ae0-0-00:00:00,1
+Shuttle-AshmontParkStreetViaPostOffice-0-1,Shuttle-AshmontParkStreetViaPostOffice,1,Ashmont - Park Street,,5,603551990,AshmontParkStreetViaPostOffice-Weekday-46ae0-1-00:00:00,1
+Shuttle-AttleboroProvidenceExpress-0-0,Shuttle-AttleboroProvidenceExpress,0,Attleboro - Providence (Express),,5,603750990,AttleboroProvidenceExpress-0-sample,1
+Shuttle-AttleboroProvidenceExpress-0-1,Shuttle-AttleboroProvidenceExpress,1,Providence - Attleboro (Express),,5,603751990,AttleboroProvidenceExpress-1-sample,1
+Shuttle-AttleboroProvidenceLocal-0-0,Shuttle-AttleboroProvidenceLocal,0,Attleboro - Providence (Local),,5,603760990,AttleboroProvidenceLocal-0-sample,1
+Shuttle-AttleboroProvidenceLocal-0-1,Shuttle-AttleboroProvidenceLocal,1,Providence - Attleboro (Local),,5,603761990,AttleboroProvidenceLocal-1-sample,1
+Shuttle-BabcockBackBay-0-0,Shuttle-BabcockBackBay,0,Back Bay - Babcock Street,,5,603900990,BabcockBackBay-Weekday-46ae0-0-00:00:00,1
+Shuttle-BabcockBackBay-0-1,Shuttle-BabcockBackBay,1,Babcock Street - Back Bay,,5,603901990,BabcockBackBay-Weekday-46ae0-1-00:00:00,1
+Shuttle-BabcockBlandford-0-0,Shuttle-BabcockBlandford,0,Blandford Street - Babcock Street,,5,604000990,BabcockStreetBlandfordStreet-0-sample,1
+Shuttle-BabcockBlandford-0-1,Shuttle-BabcockBlandford,1,Babcock Street - Blandford Street,,5,604001990,BabcockStreetBlandfordStreet-1-sample,1
+Shuttle-BabcockBostonCollege-0-0,Shuttle-BabcockBostonCollege,0,Babcock Street - Boston College,,5,604500990,BabcockBostonCollege-Weekday-46ae0-0-00:00:00,1
+Shuttle-BabcockBostonCollege-0-1,Shuttle-BabcockBostonCollege,1,Boston College - Babcock Street,,5,604501990,BabcockBostonCollege-Weekday-46ae0-1-00:00:00,1
+Shuttle-BabcockCopley-0-0,Shuttle-BabcockCopley,0,Copley - Babcock Street,,5,604550990,BabcockGovernmentCenter-0-sample,1
+Shuttle-BabcockCopley-0-1,Shuttle-BabcockCopley,1,Babcock Street - Copley,,5,604551990,BabcockGovernmentCenter-1-sample,1
+Shuttle-BabcockKenmore-0-0,Shuttle-BabcockKenmore,0,Kenmore - Babcock Street,,5,604600990,BabcockStreetKenmore-0-sample,1
+Shuttle-BabcockKenmore-0-1,Shuttle-BabcockKenmore,1,Babcock Street - Kenmore,,5,604601990,BabcockStreetKenmore-1-sample,1
+Shuttle-BackBayBostonLanding-0-0,Shuttle-BackBayBostonLanding,0,Back Bay - Boston Landing,,5,604700990,BackBayBostonLandingOmitSouthStation-0-sample,1
+Shuttle-BackBayBostonLanding-0-1,Shuttle-BackBayBostonLanding,1,Boston Landing - Back Bay,,5,604701990,BackBayBostonLandingOmitSouthStation-1-sample,1
+Shuttle-BackBayBostonUniversityEast-0-0,Shuttle-BackBayBostonUniversityEast,0,Back Bay - Boston University East,,5,604900990,BostonUniversityEastGovernmentCenterBackBay-0-sample,1
+Shuttle-BackBayBostonUniversityEast-0-1,Shuttle-BackBayBostonUniversityEast,1,Boston University East - Back Bay,,5,604901990,BostonUniversityEastGovernmentCenterBackBay-1-sample,1
+Shuttle-BackBayJackson-0-0,Shuttle-BackBayJackson,0,Back Bay - Jackson Square,,5,605000990,BackBayJacksonSquare-0-sample,1
+Shuttle-BackBayJackson-0-1,Shuttle-BackBayJackson,1,Jackson Square - Back Bay,,5,605001990,BackBayJacksonSquare-1-sample,1
+Shuttle-CopleyJacksonSquare-0-0,Shuttle-CopleyJacksonSquare,0,Copley - Jackson Square,,5,605010990,CopleyJacksonSquare-Weekday-46ae0-0-00:00:00,1
+Shuttle-CopleyJacksonSquare-0-1,Shuttle-CopleyJacksonSquare,1,Jackson Square - Copley,,5,605011990,CopleyJacksonSquare-Weekday-46ae0-1-00:00:00,1
+Shuttle-BackBayFraminghamExpress-0-0,Shuttle-BackBayFraminghamExpress,0,Back Bay - Framingham,,4,605330990,CR-FraminghamSouthStation-Dec-EA-BackBayExpress-0-20:50:00,0
+Shuttle-BackBayFraminghamExpress-0-1,Shuttle-BackBayFraminghamExpress,1,Framingham - Back Bay,,4,605331990,CR-FraminghamSouthStation-Dec-EA-BackBayExpress-1-20:44:00,0
+Shuttle-BackBayRuggles-0-0,Shuttle-BackBayRuggles,0,Back Bay - Ruggles,,5,606000990,BackBayRuggles-0-sample,1
+Shuttle-BackBayRuggles-0-1,Shuttle-BackBayRuggles,1,Ruggles - Back Bay,,5,606001990,BackBayRuggles-1-sample,1
+Shuttle-BackBayStMarys-0-0,Shuttle-BackBayStMarys,0,Back Bay - Saint Mary's Street,,5,606200990,GovernmentCenterSaintMarysStreetBackBay-0-sample,1
+Shuttle-BackBayStMarys-0-1,Shuttle-BackBayStMarys,1,Saint Mary's Street - Back Bay,,5,606201990,GovernmentCenterSaintMarysStreetBackBay-1-sample,1
+Shuttle-BackBayWellesleyHillsLocalViaRiverside-0-0,Shuttle-BackBayWellesleyHillsLocalViaRiverside,0,Back Bay - Wellesley Hills,,4,606400990,CR-FraminghamSouthStation-Dec-EA-BackBayLocal-0-20:09:00,0
+Shuttle-BackBayWellesleyHillsLocalViaRiverside-0-1,Shuttle-BackBayWellesleyHillsLocalViaRiverside,1,Wellesley Hills - Back Bay,,4,606401990,CR-FraminghamSouthStation-Dec-EA-BackBayLocal-1-21:14:00,0
+Shuttle-BallardvaleMaldenCenter-0-0,Shuttle-BallardvaleMaldenCenter,0,Malden Center - Ballardvale,,5,606500990,BallardvaleMaldenCenter-0-sample,1
+Shuttle-BallardvaleMaldenCenter-0-1,Shuttle-BallardvaleMaldenCenter,1,Ballardvale - Malden Center,,5,606501990,BallardvaleMaldenCenter-1-sample,1
+Shuttle-BallardvaleNorthStation-0-1,Shuttle-BallardvaleNorthStation,1,Haverhill - North Station,,5,606601990,HaverhillBallardvaleNorthStation-1-sample,1
+Shuttle-BeverlyNewburyportExpress-0-0,Shuttle-BeverlyNewburyportExpress,0,Beverly - Newburyport (Express),,5,606900990,NewburyportBeverlyExpressExtended-0-sample,1
+Shuttle-BeverlyNewburyportExpress-0-1,Shuttle-BeverlyNewburyportExpress,1,Newburyport - Beverly (Express),,5,606901990,NewburyportBeverlyExpressExtended-1-sample,1
+Shuttle-BeverlyNewburyportLocal-0-0,Shuttle-BeverlyNewburyportLocal,0,Beverly - Newburyport (Local),,5,606910990,NewburyportBeverlyLocalExtended-0-sample,1
+Shuttle-BeverlyNewburyportLocal-0-1,Shuttle-BeverlyNewburyportLocal,1,Newburyport - Beverly (Local),,5,606911990,NewburyportBeverlyLocalExtended-1-sample,1
+Shuttle-BeverlyNorthStationLimited-0-0,Shuttle-BeverlyNorthStationLimited,0,North Station - Beverly,,5,606930990,BeverlyNorthStationLocalExtended-0-sample,1
+Shuttle-BeverlyNorthStationLimited-0-1,Shuttle-BeverlyNorthStationLimited,1,Beverly - North Station,,5,606931990,BeverlyNorthStationLocalExtended-1-sample,1
+Shuttle-BeverlyRockportExpress-0-0,Shuttle-BeverlyRockportExpress,0,Beverly - Rockport (Express),,5,607000990,BeverlyRockportExpress-0-sample,1
+Shuttle-BeverlyRockportExpress-0-1,Shuttle-BeverlyRockportExpress,1,Rockport - Beverly (Express),,5,607001990,BeverlyRockportExpress-1-sample,1
+Shuttle-BeverlyRockportLocal-0-0,Shuttle-BeverlyRockportLocal,0,Beverly - Rockport (Local),,5,607050990,BeverlyRockport-0-sample,1
+Shuttle-BeverlyRockportLocal-0-1,Shuttle-BeverlyRockportLocal,1,Rockport - Beverly (Local),,5,607051990,BeverlyRockport-1-sample,1
+Shuttle-BlandfordBostonCollege-0-0,Shuttle-BlandfordBostonCollege,0,Blandford Street - Boston College,,5,607500990,BlandfordStreetBostonCollege-0-sample,1
+Shuttle-BlandfordBostonCollege-0-1,Shuttle-BlandfordBostonCollege,1,Boston College - Blandford Street,,5,607501990,BlandfordStreetBostonCollege-1-sample,1
+Shuttle-BlandfordWashington-0-0,Shuttle-BlandfordWashington,0,Blandford Street - Washington Street,,5,607750990,BlandfordStreetWashingtonStreet-0-sample,1
+Shuttle-BlandfordWashington-0-1,Shuttle-BlandfordWashington,1,Washington Street - Blandford Street,,5,607751990,BlandfordStreetWashingtonStreet-1-sample,1
+Shuttle-BostonCollegePackardsCorner-0-0,Shuttle-BostonCollegePackardsCorner,0,Packard's Corner - Boston College,,5,608000990,BostonCollegePackardsCorner-0-sample,1
+Shuttle-BostonCollegePackardsCorner-0-1,Shuttle-BostonCollegePackardsCorner,1,Boston College - Packard's Corner,,5,608001990,BostonCollegePackardsCorner-1-sample,1
+Shuttle-BostonCollegeWashington-0-0,Shuttle-BostonCollegeWashington,0,Washington Street - Boston College,,5,609000990,BostonCollegeWashingtonStreet-0-sample,1
+Shuttle-BostonCollegeWashington-0-1,Shuttle-BostonCollegeWashington,1,Boston College - Washington Street,,5,609001990,BostonCollegeWashingtonStreet-1-sample,1
+Shuttle-BostonLandingSouthStationExpress-0-0,Shuttle-BostonLandingSouthStationExpress,0,South Station - Boston Landing (Express),,5,609100990,BostonLandingSouthStationExpress-0-sample,1
+Shuttle-BostonLandingSouthStationExpress-0-1,Shuttle-BostonLandingSouthStationExpress,1,Boston Landing - South Station (Express),,5,609101990,BostonLandingSouthStationExpress-1-sample,1
+Shuttle-BostonUniversityEastPark-0-0,Shuttle-BostonUniversityEastPark,0,Park Street - Blandford Street,,5,609250990,GreenBBostonUniversityEastParkStreet-0-sample,1
+Shuttle-BostonUniversityEastPark-0-1,Shuttle-BostonUniversityEastPark,1,Blandford Street - Park Street,,5,609251990,GreenBBostonUniversityEastParkStreet-1-sample,1
+Shuttle-BradfordHaverhill-0-0,Shuttle-BradfordHaverhill,0,Bradford - Haverhill,,5,609300990,BradfordHaverhillExtendedSpring-0-sample,1
+Shuttle-BradfordHaverhill-0-1,Shuttle-BradfordHaverhill,1,Haverhill - Bradford,,5,609301990,BradfordHaverhillExtendedSpring-1-sample,1
+Shuttle-BraintreeQuincyCenter-0-0,Shuttle-BraintreeQuincyCenter,0,Quincy Center - Braintree,,5,610000990,BraintreeQuincyCenter-0-sample,1
+Shuttle-BraintreeQuincyCenter-0-1,Shuttle-BraintreeQuincyCenter,1,Braintree - Quincy Center,,5,610001990,BraintreeQuincyCenter-1-sample,1
+Shuttle-BraintreeSouthStationExpress-0-0,Shuttle-BraintreeSouthStationExpress,0,South Station - Braintree (Express),,5,610100990,GreenbushBraintreeSouthStationExtended-0-sample,1
+Shuttle-BraintreeSouthStationExpress-0-1,Shuttle-BraintreeSouthStationExpress,1,Braintree - South Station (Express),,5,610101990,GreenbushBraintreeSouthStationExtended-1-sample,1
+Shuttle-BraintreeSouthWeymouth-0-0,Shuttle-BraintreeSouthWeymouth,0,Braintree - South Weymouth,,5,610250990,BraintreeSouthWeymouth-0-sample,1
+Shuttle-BraintreeSouthWeymouth-0-1,Shuttle-BraintreeSouthWeymouth,1,South Weymouth - Braintree,,5,610251990,BraintreeSouthWeymouth-1-sample,1
+Shuttle-BroadwayHarvard-0-0,Shuttle-BroadwayHarvard,0,Harvard - Broadway,,5,610310990,BroadwayHarvard-Weekday-46ae0-0-00:00:00,1
+Shuttle-BroadwayHarvard-0-1,Shuttle-BroadwayHarvard,1,Broadway - Harvard,,5,610311990,BroadwayHarvard-Weekday-46ae0-1-00:00:00,1
+Shuttle-BraintreeBroadway-0-0,Shuttle-BraintreeBroadway,0,Broadway - Braintree,,5,610350990,BraintreeBroadway-Weekday-46ae0-0-00:00:00,1
+Shuttle-BraintreeBroadway-0-1,Shuttle-BraintreeBroadway,1,Braintree - Broadway,,5,610351990,BraintreeBroadway-Weekday-46ae0-1-00:00:00,1
+Shuttle-BroadwayJFK-0-0,Shuttle-BroadwayJFK,0,Broadway - JFK/UMass,,5,610400990,BroadwayJFKAshmontPlatform-0-sample,1
+Shuttle-BroadwayJFK-0-1,Shuttle-BroadwayJFK,1,JFK/UMass - Broadway,,5,610401990,BroadwayJFKAshmontPlatform-1-sample,1
+Shuttle-BroadwayKendall-0-0,Shuttle-BroadwayKendall,0,Kendall/MIT - Broadway,,5,610500990,BroadwayKendall-0-sample,1
+Shuttle-BroadwayKendall-0-1,Shuttle-BroadwayKendall,1,Broadway - Kendall/MIT,,5,610501990,BroadwayKendall-1-sample,1
+Shuttle-BroadwayKendallOmitDTX-0-0,Shuttle-BroadwayKendallOmitDTX,0,Kendall/MIT - Broadway,,5,610750990,BroadwayKendallOmitDTX-0-sample,1
+Shuttle-BroadwayKendallOmitDTX-0-1,Shuttle-BroadwayKendallOmitDTX,1,Broadway - Kendall/MIT,,5,610751990,BroadwayKendallOmitDTX-1-sample,1
+Shuttle-BroadwayQuincyCenterExpress-0-0,Shuttle-BroadwayQuincyCenterExpress,0,Broadway - Quincy Center (Express),,5,610900990,BroadwayQuincyCenterExpressExtended-0-sample,1
+Shuttle-BroadwayQuincyCenterExpress-0-1,Shuttle-BroadwayQuincyCenterExpress,1,Quincy Center - Broadway (Express),,5,610901990,BroadwayQuincyCenterExpressExtended-1-sample,1
+Shuttle-BrooklineHillsKenmore-0-0,Shuttle-BrooklineHillsKenmore,0,Kenmore - Brookline Hills,,5,611000990,BrooklineHillsKenmore-0-sample,1
+Shuttle-BrooklineHillsKenmore-0-1,Shuttle-BrooklineHillsKenmore,1,Brookline Hills - Kenmore,,5,611001990,BrooklineHillsKenmore-1-sample,1
+Shuttle-BrooklineHillsNewtonHighlands-0-0,Shuttle-BrooklineHillsNewtonHighlands,0,Brookline Hills - Newton Highlands,,5,611500990,BrooklineHillsNewtonHighlands-0-sample,1
+Shuttle-BrooklineHillsNewtonHighlands-0-1,Shuttle-BrooklineHillsNewtonHighlands,1,Newton Highlands - Brookline Hills,,5,611501990,BrooklineHillsNewtonHighlands-1-sample,1
+Shuttle-BrooklineHillsReservoir-0-0,Shuttle-BrooklineHillsReservoir,0,Brookline Hills - Reservoir,,5,612000990,BrooklineHillsReservoir-0-sample,1
+Shuttle-BrooklineHillsReservoir-0-1,Shuttle-BrooklineHillsReservoir,1,Reservoir - Brookline Hills,,5,612001990,BrooklineHillsReservoir-1-sample,1
+Shuttle-BrooklineHillsRiverside-0-0,Shuttle-BrooklineHillsRiverside,0,Brookline Hills - Riverside,,5,612500990,BrooklineHillsRiverside-Weekday-46ae0-0-00:00:00,1
+Shuttle-BrooklineHillsRiverside-0-1,Shuttle-BrooklineHillsRiverside,1,Riverside - Brookline Hills,,5,612501990,BrooklineHillsRiverside-Weekday-46ae0-1-00:00:00,1
+Shuttle-BrooklineVillageRiverside-0-0,Shuttle-BrooklineVillageRiverside,0,Brookline Village - Riverside,,5,612750990,BrooklineVillageRiversidePartial-0-sample,1
+Shuttle-BrooklineVillageRiverside-0-1,Shuttle-BrooklineVillageRiverside,1,Riverside - Brookline Village,,5,612751990,BrooklineVillageRiversidePartial-1-sample,1
+Shuttle-ChelseaLynn-0-0,Shuttle-ChelseaLynn,0,Chelsea - Lynn,,5,612900990,ChelseaLynnOmitNorthStation-0-sample,1
+Shuttle-ChelseaLynn-0-1,Shuttle-ChelseaLynn,1,Lynn - Chelsea,,5,612901990,ChelseaLynnOmitNorthStation-1-sample,1
+Shuttle-ClevelandCircleCoolidgeCorner-0-0,Shuttle-ClevelandCircleCoolidgeCorner,0,Coolidge Corner - Cleveland Circle,,5,613000990,ClevelandCircleCoolidgeCorner-0-sample,1
+Shuttle-ClevelandCircleCoolidgeCorner-0-1,Shuttle-ClevelandCircleCoolidgeCorner,1,Cleveland Circle - Coolidge Corner,,5,613001990,ClevelandCircleCoolidgeCorner-1-sample,1
+Shuttle-ClevelandCircleStMarys-0-0,Shuttle-ClevelandCircleStMarys,0,Saint Mary's Street - Cleveland Circle,,5,614100990,ClevelandCircleSaintMarys-0-sample,1
+Shuttle-ClevelandCircleStMarys-0-1,Shuttle-ClevelandCircleStMarys,1,Cleveland Circle - Saint Mary's Street,,5,614101990,ClevelandCircleSaintMarys-1-sample,1
+Shuttle-CopleyForestHills-0-0,Shuttle-CopleyForestHills,0,Copley - Forest Hills,,5,614200990,CopleyForestHills-Weekday-46ae0-0-00:00:00,1
+Shuttle-CopleyForestHills-0-1,Shuttle-CopleyForestHills,1,Forest Hills - Copley,,5,614201990,CopleyForestHills-Weekday-46ae0-1-00:00:00,1
+Shuttle-CopleyKenmore-0-0,Shuttle-CopleyKenmore,0,Back Bay - Kenmore,,5,614250990,GreenCGovernmentCenterKenmore-0-sample,1
+Shuttle-CopleyKenmore-0-1,Shuttle-CopleyKenmore,1,Kenmore - Back Bay,,5,614251990,GreenCGovernmentCenterKenmore-1-sample,1
+Shuttle-CopleyRiversideExpress-0-0,Shuttle-CopleyRiversideExpress,0,Copley - Riverside (Express),,5,614300990,CopleyRiversideExpress-0-sample,1
+Shuttle-CopleyRiversideExpress-0-1,Shuttle-CopleyRiversideExpress,1,Riverside - Copley (Express),,5,614301990,CopleyRiversideExpress-1-sample,1
+Shuttle-CopleyRiversideLimited-0-0,Shuttle-CopleyRiversideLimited,0,Copley - Riverside via Woodland (Express),,5,614500990,CopleyRiversideViaWoodlandExpress-0-sample,1
+Shuttle-CopleyRiversideLimited-0-1,Shuttle-CopleyRiversideLimited,1,Riverside - Copley (Express),,5,614501990,CopleyRiversideViaWoodlandExpress-1-sample,1
+Shuttle-CopleyRuggles-0-0,Shuttle-CopleyRuggles,0,Copley - Ruggles,,5,614550990,CopleyRuggles-Weekday-46ae0-0-00:00:00,1
+Shuttle-CopleyRuggles-0-1,Shuttle-CopleyRuggles,1,Ruggles - Copley,,5,614551990,CopleyRuggles-Weekday-46ae0-1-00:00:00,1
+Shuttle-CopleyWoodlandLimited-0-0,Shuttle-CopleyWoodlandLimited,0,Copley - Woodland via Riverside (Express),,5,614600990,CopleyWoodlandViaRiversideExpressCR-0-sample,1
+Shuttle-CopleyWoodlandLimited-0-1,Shuttle-CopleyWoodlandLimited,1,Woodland - Copley (Express),,5,614601990,CopleyWoodlandViaRiversideExpressCR-1-sample,1
+Shuttle-EastSomervilleMedford-0-0,Shuttle-EastSomervilleMedford,0,Medford/Tufts - East Somerville,,5,614720990,GreenEEastSomervilleMedford-0-sample,1
+Shuttle-EastSomervilleMedford-0-1,Shuttle-EastSomervilleMedford,1,East Somerville - Medford/Tufts,,5,614721990,GreenEEastSomervilleMedford-1-sample,1
+Shuttle-FenwayKenmore-0-0,Shuttle-FenwayKenmore,0,Kenmore - Fenway,,5,614750990,FenwayKenmore-0-sample,1
+Shuttle-FenwayKenmore-0-1,Shuttle-FenwayKenmore,1,Fenway - Kenmore,,5,614751990,FenwayKenmore-1-sample,1
+Shuttle-FenwayNewtonHighlands-0-0,Shuttle-FenwayNewtonHighlands,0,Fenway - Newton Highlands,,5,614900990,FenwayNewtonHighlands-0-sample,1
+Shuttle-FenwayNewtonHighlands-0-1,Shuttle-FenwayNewtonHighlands,1,Newton Highlands - Fenway,,5,614901990,FenwayNewtonHighlands-1-sample,1
+Shuttle-FenwayReservoir-0-0,Shuttle-FenwayReservoir,0,Fenway - Reservoir,,5,615000990,FenwayReservoir-0-sample,1
+Shuttle-FenwayReservoir-0-1,Shuttle-FenwayReservoir,1,Reservoir - Fenway,,5,615001990,FenwayReservoir-1-sample,1
+Shuttle-FenwayRiverside-0-0,Shuttle-FenwayRiverside,0,Fenway - Riverside,,5,615100990,FenwayRiversidePartial-0-sample,1
+Shuttle-FenwayRiverside-0-1,Shuttle-FenwayRiverside,1,Riverside - Fenway,,5,615101990,FenwayRiversidePartial-1-sample,1
+Shuttle-ForestHillsJackson-0-0,Shuttle-ForestHillsJackson,0,Jackson Square - Forest Hills,,5,616000990,ForestHillsJacksonSquare-0-sample,1
+Shuttle-ForestHillsJackson-0-1,Shuttle-ForestHillsJackson,1,Forest Hills - Jackson Square,,5,616001990,ForestHillsJacksonSquare-1-sample,1
+Shuttle-ForestHillsNeedhamHeights-0-0,Shuttle-ForestHillsNeedhamHeights,0,Forest Hills - Needham Heights,,5,616500990,ForestHillsNeedhamHeights-0-sample,1
+Shuttle-ForestHillsNeedhamHeights-0-1,Shuttle-ForestHillsNeedhamHeights,1,Needham Heights - Forest Hills,,5,616501990,ForestHillsNeedhamHeights-1-sample,1
+Shuttle-ForestHillsNewtonHighlands-0-0,Shuttle-ForestHillsNewtonHighlands,0,Forest Hills - Newton Highlands,,5,616750990,ForestHillsNewtonHighlands-Weekday-46ae0-0-00:00:00,1
+Shuttle-ForestHillsNewtonHighlands-0-1,Shuttle-ForestHillsNewtonHighlands,1,Newton Highlands - Forest Hills,,5,616751990,ForestHillsNewtonHighlands-Weekday-46ae0-1-00:00:00,1
+Shuttle-ForestHillsRuggles-0-0,Shuttle-ForestHillsRuggles,0,Ruggles - Forest Hills,,5,617000990,ForestHillsRuggles-0-sample,1
+Shuttle-ForestHillsRuggles-0-1,Shuttle-ForestHillsRuggles,1,Forest Hills - Ruggles,,5,617001990,ForestHillsRuggles-1-sample,1
+Shuttle-ForgeParkWalpole-0-0,Shuttle-ForgeParkWalpole,0,Norwood Central - Forge Park,,4,617700990,CR-ForgeParkWalpole-FallWinterWeekday-Shuttle-ForgeParkWalpole-0-08:28:00,0
+Shuttle-ForgeParkWalpole-0-1,Shuttle-ForgeParkWalpole,1,Forge Park - Norwood Central,,4,617701990,CR-ForgeParkWalpole-FallWinterWeekday-Shuttle-ForgeParkWalpole-1-09:00:00,0
+Shuttle-FraminghamSouthStationExpress-0-0,Shuttle-FraminghamSouthStationExpress,0,South Station - Framingham,,4,618100990,CR-FraminghamSouthStation-Dec-EA-SouthStationExpress-0-20:50:00,0
+Shuttle-FraminghamSouthStationExpress-0-1,Shuttle-FraminghamSouthStationExpress,1,Framingham - South Station,,4,618101990,CR-FraminghamSouthStation-Dec-EA-SouthStationExpress-1-20:44:00,0
+Shuttle-GovernmentCenterMedfordViaUnionSq-0-0,Shuttle-GovernmentCenterMedfordViaUnionSq,0,Medford/Tufts - Government Center via Union Square,,5,619450990,GreenEGovernmentCenterMedfordViaUnionSq-0-sample,1
+Shuttle-GovernmentCenterMedfordViaUnionSq-0-1,Shuttle-GovernmentCenterMedfordViaUnionSq,1,Government Center - Medford/Tufts via Union Square,,5,619451990,GreenEGovernmentCenterMedfordViaUnionSq-1-sample,1
+Shuttle-GovernmentCenterNorthStation-0-0,Shuttle-GovernmentCenterNorthStation,0,North Station - Government Center,,5,619460990,GreenDGovernmentCenterNorthStationViaGLShuttles-0-sample,1
+Shuttle-GovernmentCenterNorthStation-0-1,Shuttle-GovernmentCenterNorthStation,1,Government Center - North Station,,5,619461990,GreenDGovernmentCenterNorthStationViaGLShuttles-1-sample,1
+Shuttle-GovernmentCenterUnionSquare-0-0,Shuttle-GovernmentCenterUnionSquare,0,Union Square - Government Center,,5,619520990,GreenDGovernmentCenterUnionSquare-0-sample,1
+Shuttle-GovernmentCenterUnionSquare-0-1,Shuttle-GovernmentCenterUnionSquare,1,Government Center - Union Square,,5,619521990,GreenDGovernmentCenterUnionSquare-1-sample,1
+Shuttle-GovernmentCenterWonderland-0-0,Shuttle-GovernmentCenterWonderland,0,Wonderland - Government Center,,5,619550990,GovernmentCenterWonderland-0-sample,1
+Shuttle-GovernmentCenterWonderland-0-1,Shuttle-GovernmentCenterWonderland,1,Government Center - Wonderland,,5,619551990,GovernmentCenterWonderland-1-sample,1
+Shuttle-GreenbushNorthScituate-0-0,Shuttle-GreenbushNorthScituate,0,North Scituate - Greenbush,,5,619570990,GreenbushNorthScituate-0-sample,1
+Shuttle-GreenbushNorthScituate-0-1,Shuttle-GreenbushNorthScituate,1,Greenbush - North Scituate,,5,619571990,GreenbushNorthScituate-1-sample,1
+Shuttle-HalifaxKingston-0-0,Shuttle-HalifaxKingston,0,Halifax - Kingston,,5,619590990,HalifaxKingston-0-sample,1
+Shuttle-HalifaxKingston-0-1,Shuttle-HalifaxKingston,1,Kingston - Halifax,,5,619591990,HalifaxKingston-1-sample,1
+Shuttle-HarvardJFK-0-0,Shuttle-HarvardJFK,0,Harvard - JFK/UMass,,5,619600990,HarvardJFK-Weekday-46ae0-0-00:00:00,1
+Shuttle-HarvardJFK-0-1,Shuttle-HarvardJFK,1,JFK/UMass - Harvard,,5,619601990,HarvardJFK-Weekday-46ae0-1-00:00:00,1
+Shuttle-HarvardJFKOmitCongress-0-0,Shuttle-HarvardJFKOmitCongress,0,Harvard - JFK/UMass,,5,619610990,HarvardJFKOmitCongressAshmontPlatform-0-sample,1
+Shuttle-HarvardJFKOmitCongress-0-1,Shuttle-HarvardJFKOmitCongress,1,JFK/UMass - Harvard,,5,619611990,HarvardJFKOmitCongressAshmontPlatform-1-sample,1
+Shuttle-HarvardKendall-0-0,Shuttle-HarvardKendall,0,Harvard - Kendall/MIT (Loop shuttle),,5,619620990,HarvardKendall-0-sample,1
+Shuttle-HarvardKendall-0-1,Shuttle-HarvardKendall,1,Kendall/MIT - Harvard (Loop shuttle),,5,619621990,HarvardKendall-1-sample,1
+Shuttle-HarvardPark-0-0,Shuttle-HarvardPark,0,Harvard - Park Street,,5,619630990,HarvardParkStreet-0-sample,1
+Shuttle-HarvardPark-0-1,Shuttle-HarvardPark,1,Park Street - Harvard,,5,619631990,HarvardParkStreet-1-sample,1
+Shuttle-HarvardSouthStation-0-0,Shuttle-HarvardSouthStation,0,Harvard - South Station,,5,619640990,HarvardSouthStation-0-sample,1
+Shuttle-HarvardSouthStation-0-1,Shuttle-HarvardSouthStation,1,South Station - Harvard,,5,619641990,HarvardSouthStation-1-sample,1
+Shuttle-HaverhillMaldenCenter-0-0,Shuttle-HaverhillMaldenCenter,0,Malden Center - Haverhill,,5,619700990,HaverhillBallardvaleMaldenCenter-0-sample,1
+Shuttle-HaverhillNorthStation-0-0,Shuttle-HaverhillNorthStation,0,North Station - Haverhill,,5,619720990,HaverhillBallardvaleNorthStation-0-sample,1
+Shuttle-HaverhillReadingExpress-0-0,Shuttle-HaverhillReadingExpress,0,Reading - Haverhill (Express),,5,619730990,HaverhillReadingExpressExtended-0-sample,1
+Shuttle-HaverhillReadingExpress-0-1,Shuttle-HaverhillReadingExpress,1,Haverhill - Reading (Express),,5,619731990,HaverhillReadingExpressExtended-1-sample,1
+Shuttle-HaverhillReadingLocal-0-0,Shuttle-HaverhillReadingLocal,0,Reading - Haverhill (Local),,5,619740990,HaverhillReadingLocalExtended-0-sample,1
+Shuttle-HaverhillReadingLocal-0-1,Shuttle-HaverhillReadingLocal,1,Haverhill - Reading (Local),,5,619741990,HaverhillReadingLocalExtended-1-sample,1
+Shuttle-HeathPark-0-0,Shuttle-HeathPark,0,Park Street - Heath Street,,5,619800990,HeathStreetParkStreet-0-sample,1
+Shuttle-HeathPark-0-1,Shuttle-HeathPark,1,Heath Street - Park Street,,5,619801990,HeathStreetParkStreet-1-sample,1
+Shuttle-HeathPrudential-0-0,Shuttle-HeathPrudential,0,Prudential - Heath Street,,5,619850990,HeathStreetPrudential-0-sample,1
+Shuttle-HeathPrudential-0-1,Shuttle-HeathPrudential,1,Heath Street - Prudential,,5,619851990,HeathStreetPrudential-1-sample,1
+Shuttle-JFKKendall-0-0,Shuttle-JFKKendall,0,Kendall/MIT - JFK/UMass,,5,619870990,JFKKendall-Weekday-46ae0-0-00:00:00,1
+Shuttle-JFKKendall-0-1,Shuttle-JFKKendall,1,JFK/UMass - Kendall/MIT,,5,619871990,JFKKendall-Weekday-46ae0-1-00:00:00,1
+Shuttle-JFKMattapan-0-0,Shuttle-JFKMattapan,0,JFK - Mattapan,,5,619900990,JFKMattapan-Weekday-46ae0-0-00:00:00,1
+Shuttle-JFKMattapan-0-1,Shuttle-JFKMattapan,1,Mattapan - JFK,,5,619901990,JFKMattapan-Weekday-46ae0-1-00:00:00,1
+Shuttle-JFKNorthQuincy-0-0,Shuttle-JFKNorthQuincy,0,JFK/UMass - North Quincy,,5,619950990,JFKNorthQuincy-0-sample,1
+Shuttle-JFKNorthQuincy-0-1,Shuttle-JFKNorthQuincy,1,North Quincy - JFK/UMass,,5,619951990,JFKNorthQuincy-1-sample,1
+Shuttle-JFKPark-0-0,Shuttle-JFKPark,0,Park Street - JFK/UMass,,5,619970990,JFKPark-Weekday-46ae0-0-00:00:00,1
+Shuttle-JFKPark-0-1,Shuttle-JFKPark,1,JFK/UMass - Park Street,,5,619971990,JFKPark-Weekday-46ae0-1-00:00:00,1
+Shuttle-JFKParkStreetViaPostOffice-0-0,Shuttle-JFKParkStreetViaPostOffice,0,Park Street - JFK/UMass,,5,619980990,JFKParkStreetViaPostOffice-Weekday-46ae0-0-00:00:00,1
+Shuttle-JFKParkStreetViaPostOffice-0-1,Shuttle-JFKParkStreetViaPostOffice,1,JFK/UMass - Park Street,,5,619981990,JFKParkStreetViaPostOffice-Weekday-46ae0-1-00:00:00,1
+Shuttle-KendallPark-0-0,Shuttle-KendallPark,0,Kendall/MIT - Park Street,,5,620000990,KendallParkStreet-0-sample,1
+Shuttle-KendallPark-0-1,Shuttle-KendallPark,1,Park Street - Kendall/MIT,,5,620001990,KendallParkStreet-1-sample,1
+Shuttle-KenmoreReservoir-0-0,Shuttle-KenmoreReservoir,0,Kenmore - Reservoir,,5,620100990,KenmoreReservoir-0-sample,1
+Shuttle-KenmoreReservoir-0-1,Shuttle-KenmoreReservoir,1,Reservoir - Kenmore,,5,620101990,KenmoreReservoir-1-sample,1
+Shuttle-KenmoreStMarysRiverside-0-0,Shuttle-KenmoreStMarysRiverside,0,Kenmore - Riverside via Saint Mary's Street,,5,620150990,KenmoreStMarysRiversideD-0-sample,1
+Shuttle-KenmoreStMarysRiverside-0-1,Shuttle-KenmoreStMarysRiverside,1,Riverside - Kenmore via Saint Mary's Street,,5,620151990,KenmoreStMarysRiversideD-1-sample,1
+Shuttle-KenmoreStMarysNotFenway-0-0,Shuttle-KenmoreStMarysNotFenway,0,Kenmore - Saint Mary's Street,,5,620170990,KenmoreStMarysNotFenway-0-sample,1
+Shuttle-KenmoreStMarysNotFenway-0-1,Shuttle-KenmoreStMarysNotFenway,1,Saint Mary's Street - Kenmore,,5,620171990,KenmoreStMarysNotFenway-1-sample,1
+Shuttle-KenmoreWashington-0-0,Shuttle-KenmoreWashington,0,Kenmore - Washington Street,,5,620180990,KenmoreWashingtonStreet-0-sample,1
+Shuttle-KenmoreWashington-0-1,Shuttle-KenmoreWashington,1,Washington Street - Kenmore,,5,620181990,KenmoreWashingtonStreet-1-sample,1
+Shuttle-LechmereNorthStation-0-0,Shuttle-LechmereNorthStation,0,Lechmere - North Station,,5,620200990,GreenBLechmereNorthStation-0-sample,1
+Shuttle-LechmereNorthStation-0-1,Shuttle-LechmereNorthStation,1,North Station - Lechmere,,5,620201990,GreenBLechmereNorthStation-1-sample,1
+Shuttle-LittletonWachusett-0-0,Shuttle-LittletonWachusett,0,Littleton/Route 495 - Wachusett,,5,620250990,LittletonWachusett-0-sample,1
+Shuttle-LittletonWachusett-0-1,Shuttle-LittletonWachusett,1,Wachusett - Littleton/Route 495,,5,620251990,LittletonWachusett-1-sample,1
+Shuttle-LowellWilmington-0-0,Shuttle-LowellWilmington,0,Wilmington - Lowell,,5,620410990,LowellWilmingtonExtended-0-sample,1
+Shuttle-LowellWilmington-0-1,Shuttle-LowellWilmington,1,Lowell - Wilmington,,5,620411990,LowellWilmingtonExtended-1-sample,1
+Shuttle-LynnNorthStationExpress-0-0,Shuttle-LynnNorthStationExpress,0,North Station - Lynn (Express),,5,620520990,LynnNorthStationExpress-0-sample,1
+Shuttle-LynnNorthStationExpress-0-1,Shuttle-LynnNorthStationExpress,1,Lynn - North Station (Express),,5,620521990,LynnNorthStationExpress-1-sample,1
+Shuttle-LynnSwampscott-0-0,Shuttle-LynnSwampscott,0,Lynn - Swampscott,,5,620530990,LynnSwampscott-0-sample,1
+Shuttle-LynnSwampscott-0-1,Shuttle-LynnSwampscott,1,Swampscott - Lynn,,5,620531990,LynnSwampscott-1-sample,1
+Shuttle-ManchesterGloucester-0-0,Shuttle-ManchesterGloucester,0,Rockport Line Shuttle - Gloucester,,5,620550990,ManchesterGloucester-0-sample,1
+Shuttle-ManchesterRockport-0-0,Shuttle-ManchesterRockport,0,Rockport Line Shuttle - Rockport,,5,620600990,ManchesterRockport-0-sample,1
+Shuttle-MaverickWonderland-0-0,Shuttle-MaverickWonderland,0,Wonderland - Maverick,,5,620620990,MaverickWonderland-Weekday-46ae0-0-00:00:00,1
+Shuttle-MaverickWonderland-0-1,Shuttle-MaverickWonderland,1,Maverick - Wonderland,,5,620621990,MaverickWonderland-Weekday-46ae0-1-00:00:00,1
+Shuttle-MedfordNorthStation-0-0,Shuttle-MedfordNorthStation,0,Medford/Tufts - North Station,,5,620650990,MedfordNorthStation-Weekday-46ae0-0-00:00:00,1
+Shuttle-MedfordNorthStation-0-1,Shuttle-MedfordNorthStation,1,North Station - Medford/Tufts,,5,620651990,MedfordNorthStation-Weekday-46ae0-1-00:00:00,1
+Shuttle-NewburyportOakGroveExpress-0-0,Shuttle-NewburyportOakGroveExpress,0,Oak Grove - Newburyport (Express),,5,620700990,NewburyportOakGroveExpress-0-sample,1
+Shuttle-NewburyportOakGroveExpress-0-1,Shuttle-NewburyportOakGroveExpress,1,Newburyport - Oak Grove (Express),,5,620701990,NewburyportOakGroveExpress-1-sample,1
+Shuttle-NewburyportOakGroveLimited-0-0,Shuttle-NewburyportOakGroveLimited,0,Oak Grove - Newburyport (Limited),,5,620710990,NewburyportOakGroveLimited-0-sample,1
+Shuttle-NewburyportOakGroveLimited-0-1,Shuttle-NewburyportOakGroveLimited,1,Newburyport - Oak Grove (Limited),,5,620711990,NewburyportOakGroveLimited-1-sample,1
+Shuttle-NewburyportSalemExpress-0-0,Shuttle-NewburyportSalemExpress,0,Salem - Newburyport (Express),,5,620750990,NewburyportSalemExpressBeverly-0-sample,1
+Shuttle-NewburyportSalemExpress-0-1,Shuttle-NewburyportSalemExpress,1,Newburyport - Salem (Express),,5,620751990,NewburyportSalemExpressBeverly-1-sample,1
+Shuttle-NewburyportSalemLocal-0-0,Shuttle-NewburyportSalemLocal,0,Salem - Newburyport,,5,620760990,NewburyportSalem-0-sample,1
+Shuttle-NewburyportSalemLocal-0-1,Shuttle-NewburyportSalemLocal,1,Newburyport - Salem,,5,620761990,NewburyportSalem-1-sample,1
+Shuttle-NewtonHighlandsKenmore-0-0,Shuttle-NewtonHighlandsKenmore,0,Kenmore - Newton Highlands,,5,620900990,NewtonHighlandsKenmore-Weekday-46ae0-0-00:00:00,1
+Shuttle-NewtonHighlandsKenmore-0-1,Shuttle-NewtonHighlandsKenmore,1,Newton Highlands - Kenmore,,5,620901990,NewtonHighlandsKenmore-Weekday-46ae0-1-00:00:00,1
+Shuttle-NewtonHighlandsReservoir-0-0,Shuttle-NewtonHighlandsReservoir,0,Reservoir - Newton Highlands,,5,620950990,NewtonHighlandsReservoir-0-sample,1
+Shuttle-NewtonHighlandsReservoir-0-1,Shuttle-NewtonHighlandsReservoir,1,Newton Highlands - Reservoir,,5,620951990,NewtonHighlandsReservoir-1-sample,1
+Shuttle-NewtonHighlandsRiverside-0-0,Shuttle-NewtonHighlandsRiverside,0,Newton Highlands - Riverside,,5,621000990,NewtonHighlandsRiverside-0-sample,1
+Shuttle-NewtonHighlandsRiverside-0-1,Shuttle-NewtonHighlandsRiverside,1,Riverside - Newton Highlands,,5,621001990,NewtonHighlandsRiverside-1-sample,1
+Shuttle-NewtonHighlandsStMarysKenmore-0-0,Shuttle-NewtonHighlandsStMarysKenmore,0,Kenmore - Newton Highlands via Saint Mary's Street,,5,621100990,NewtonHighlandsStMarysKenmoreC-0-sample,1
+Shuttle-NewtonHighlandsStMarysKenmore-0-1,Shuttle-NewtonHighlandsStMarysKenmore,1,Newton Highlands - Kenmore via Saint Mary's Street,,5,621101990,NewtonHighlandsStMarysKenmoreC-1-sample,1
+Shuttle-NorthBillericaLowell-0-0,Shuttle-NorthBillericaLowell,0,North Billerica - Lowell,,5,621210990,NorthBillericaLowell-0-sample,1
+Shuttle-NorthBillericaLowell-0-1,Shuttle-NorthBillericaLowell,1,Lowell - North Billerica,,5,621211990,NorthBillericaLowell-1-sample,1
+Shuttle-NorthLeominsterWachusett-0-0,Shuttle-NorthLeominsterWachusett,0,North Leominster - Wachusett,,5,621220990,NorthLeominsterWachusett-0-sample,1
+Shuttle-NorthLeominsterWachusett-0-1,Shuttle-NorthLeominsterWachusett,1,Wachusett - North Leominster,,5,621221990,NorthLeominsterWachusett-1-sample,1
+Shuttle-NorthStationSwampscottLimited-0-0,Shuttle-NorthStationSwampscottLimited,0,North Station - Swampscott,,5,621280990,NorthStationSwampscott-0-sample,1
+Shuttle-NorthStationSwampscottLimited-0-1,Shuttle-NorthStationSwampscottLimited,1,Swampscott - North Station,,5,621281990,NorthStationSwampscott-1-sample,1
+Shuttle-NorthStationSullivanSquare-0-0,Shuttle-NorthStationSullivanSquare,0,Sullivan Square - North Station,,5,621310990,NorthStationSullivanSquare-Weekday-46ae0-0-00:00:00,1
+Shuttle-NorthStationSullivanSquare-0-1,Shuttle-NorthStationSullivanSquare,1,North Station - Sullivan Square,,5,621311990,NorthStationSullivanSquare-Weekday-46ae0-1-00:00:00,1
+Shuttle-NorthStationUnionSquare-0-0,Shuttle-NorthStationUnionSquare,0,Union Square - North Station,,5,621350990,GreenDUnionSquareNorthStation-0-sample,1
+Shuttle-NorthStationUnionSquare-0-1,Shuttle-NorthStationUnionSquare,1,North Station - Union Square,,5,621351990,GreenDUnionSquareNorthStation-1-sample,1
+Shuttle-OakGroveReading-0-0,Shuttle-OakGroveReading,0,Oak Grove - Reading,,5,621700990,OakGroveReading-0-sample,1
+Shuttle-OakGroveReading-0-1,Shuttle-OakGroveReading,1,Reading - Oak Grove,,5,621701990,OakGroveReading-1-sample,1
+Shuttle-OakGroveRockportExpress-0-0,Shuttle-OakGroveRockportExpress,0,Oak Grove - Rockport (Express),,5,621850990,OakGroveRockportExpress-0-sample,1
+Shuttle-OakGroveRockportExpress-0-1,Shuttle-OakGroveRockportExpress,1,Rockport - Oak Grove (Express),,5,621851990,OakGroveRockportExpress-1-sample,1
+Shuttle-OakGroveRockportLimited-0-0,Shuttle-OakGroveRockportLimited,0,Oak Grove - Rockport (Limited),,5,621860990,OakGroveRockportLimited-0-sample,1
+Shuttle-OakGroveRockportLimited-0-1,Shuttle-OakGroveRockportLimited,1,Rockport - Oak Grove (Limited),,5,621861990,OakGroveRockportLimited-1-sample,1
+Shuttle-OakGroveSalemLocal-0-0,Shuttle-OakGroveSalemLocal,0,Oak Grove - Salem (Local),,5,621900990,OakGroveSalemLocalNewburyport-0-sample,1
+Shuttle-OakGroveSalemLocal-0-1,Shuttle-OakGroveSalemLocal,1,Salem - Oak Grove (Local),,5,621901990,OakGroveSalemLocalNewburyport-1-sample,1
+Shuttle-AndersonWoburnNorthStationLocal-0-0,Shuttle-AndersonWoburnNorthStationLocal,0,North Station - Anderson/Woburn (Local),,5,622300990,AndersonWoburnNorthStationLocal-0-sample,1
+Shuttle-AndersonWoburnNorthStationLocal-0-1,Shuttle-AndersonWoburnNorthStationLocal,1,Anderson/Woburn - North Station (Local),,5,622301990,AndersonWoburnNorthStationLocal-1-sample,1
+Shuttle-OrientHeightsWonderland-0-0,Shuttle-OrientHeightsWonderland,0,Wonderland - Orient Heights,,5,623500990,OrientHeightsWonderland-0-sample,1
+Shuttle-OrientHeightsWonderland-0-1,Shuttle-OrientHeightsWonderland,1,Orient Heights - Wonderland,,5,623501990,OrientHeightsWonderland-1-sample,1
+Shuttle-PawtucketProvidence-0-0,Shuttle-PawtucketProvidence,0,Pawtucket/Central Falls - Providence,,5,623600990,PawtucketProvidence-0-sample,1
+Shuttle-PawtucketProvidence-0-1,Shuttle-PawtucketProvidence,1,Providence - Pawtucket/Central Falls,,5,623601990,PawtucketProvidence-1-sample,1
+Shuttle-ReadvilleSouthStation-0-0,Shuttle-ReadvilleSouthStation,0,South Station - Readville,,5,623750990,ReadvilleSouthStationFMT-0-sample,1
+Shuttle-ReadvilleSouthStation-0-1,Shuttle-ReadvilleSouthStation,1,Readville - South Station,,5,623751990,ReadvilleSouthStationFMT-1-sample,1
+Shuttle-ReservoirRiverside-0-0,Shuttle-ReservoirRiverside,0,Reservoir - Riverside,,5,624000990,ReservoirRiverside-0-sample,1
+Shuttle-ReservoirRiverside-0-1,Shuttle-ReservoirRiverside,1,Riverside - Reservoir,,5,624001990,ReservoirRiverside-1-sample,1
+Shuttle-RockportSalemExpress-0-0,Shuttle-RockportSalemExpress,0,Salem - Rockport (Express),,5,624050990,RockportSalemExpressExtended-0-sample,1
+Shuttle-RockportSalemExpress-0-1,Shuttle-RockportSalemExpress,1,Rockport - Salem (Express),,5,624051990,RockportSalemExpressExtended-1-sample,1
+Shuttle-RockportSalemLocal-0-0,Shuttle-RockportSalemLocal,0,Salem - Rockport (Local),,5,624060990,RockportSalemForBeverly-0-sample,1
+Shuttle-RockportSalemLocal-0-1,Shuttle-RockportSalemLocal,1,Rockport - Salem (Local),,5,624061990,RockportSalemForBeverly-1-sample,1
+Shuttle-RockportWestGloucester-0-0,Shuttle-RockportWestGloucester,0,West Gloucester - Rockport,,5,624100990,RockportWestGloucester-0-sample,1
+Shuttle-RockportWestGloucester-0-1,Shuttle-RockportWestGloucester,1,Rockport - West Gloucester,,5,624101990,RockportWestGloucester-1-sample,1
+Shuttle-ShirleyWachusett-0-0,Shuttle-ShirleyWachusett,0,Shirley - Wachusett,,5,624600990,ShirleyWachusett-0-sample,1
+Shuttle-ShirleyWachusett-0-1,Shuttle-ShirleyWachusett,1,Wachusett - Shirley,,5,624601990,ShirleyWachusett-1-sample,1
+Shuttle-SouthStationSouthWeymouth-0-0,Shuttle-SouthStationSouthWeymouth,0,South Station - South Weymouth,,5,624750990,SouthStationSouthWeymouth-0-sample,1
+Shuttle-SouthStationSouthWeymouth-0-1,Shuttle-SouthStationSouthWeymouth,1,South Weymouth - South Station,,5,624751990,SouthStationSouthWeymouth-1-sample,1
+Shuttle-SouthStationWellesleyHillsLocalViaRiverside-0-0,Shuttle-SouthStationWellesleyHillsLocalViaRiverside,0,South Station - Wellesley Hills,,4,624820990,CR-FraminghamSouthStation-Dec-EA-SouthStationLocal-0-20:09:00,0
+Shuttle-SouthStationWellesleyHillsLocalViaRiverside-0-1,Shuttle-SouthStationWellesleyHillsLocalViaRiverside,1,Wellesley Hills - South Station,,4,624821990,CR-FraminghamSouthStation-Dec-EA-SouthStationLocal-1-21:14:00,0
+Shuttle-StateSullivan-0-0,Shuttle-StateSullivan,0,Sullivan - State,,5,624850990,StateSullivan-0-sample,1
+Shuttle-StateSullivan-0-1,Shuttle-StateSullivan,1,State - Sullivan,,5,624851990,StateSullivan-1-sample,1
+Shuttle-SuffolkDownsWonderland-0-0,Shuttle-SuffolkDownsWonderland,0,Wonderland - Suffolk Downs,,5,625000990,SuffolkDownsWonderland-0-sample,1
+Shuttle-SuffolkDownsWonderland-0-1,Shuttle-SuffolkDownsWonderland,1,Suffolk Downs - Wonderland,,5,625001990,SuffolkDownsWonderland-1-sample,1
+Shuttle-TFGreenWickfordJunction-0-0,Shuttle-TFGreenWickfordJunction,0,TF Green Airport - Wickford Junction,,5,625500990,TFGreenWickfordJunction-0-sample,1
+Shuttle-TFGreenWickfordJunction-0-1,Shuttle-TFGreenWickfordJunction,1,Wickford Junction - TF Green Airport,,5,625501990,TFGreenWickfordJunction-1-sample,1
+Shuttle-BabcockStreetBackBay-0-0,Shuttle-BabcockStreetBackBay,0,Back Bay - Babcock Street,,4,626010990,Green-B-9-Weekday-949cf-0-05:52:00,0
+Shuttle-BabcockStreetBackBay-0-1,Shuttle-BabcockStreetBackBay,1,Babcock Street - Back Bay,,4,626011990,Green-B-9-Weekday-949cf-1-05:20:00,0
+Shuttle-BackBayBrooklineHills-0-0,Shuttle-BackBayBrooklineHills,0,Back Bay - Brookline Hills,,4,626020990,Green-D-32-Weekday-949cf-0-05:35:00,0
+Shuttle-BackBayBrooklineHills-0-1,Shuttle-BackBayBrooklineHills,1,Brookline Hills - Back Bay,,4,626021990,Green-D-32-Weekday-949cf-1-04:50:00,0
+Shuttle-HaymarketOrientHeights-0-0,Shuttle-HaymarketOrientHeights,0,Orient Heights - Haymarket,,4,626030990,Blue-44-Weekday-0004c-0-05:08:00,0
+Shuttle-HaymarketOrientHeights-0-1,Shuttle-HaymarketOrientHeights,1,Haymarket - Orient Heights,,4,626031990,Blue-44-Weekday-0004c-1-05:08:00,0
+Shuttle-GovernmentCenterMedfordTufts-0-0,Shuttle-GovernmentCenterMedfordTufts,0,Medford/Tufts - Government Center,,4,626040990,Shuttle-GovernmentCenterMedfordTufts-0-00:00:00,0
+Shuttle-GovernmentCenterMedfordTufts-0-1,Shuttle-GovernmentCenterMedfordTufts,1,Government Center - Medford/Tufts,,4,626041990,Shuttle-GovernmentCenterMedfordTufts-1-00:00:00,0
+Shuttle-AshmontJFKUMass-0-0,Shuttle-AshmontJFKUMass,0,JFK/UMass - Ashmont,,4,626050990,Shuttle-AshmontJFKUMass-0-00:00:00,0
+Shuttle-AshmontJFKUMass-0-1,Shuttle-AshmontJFKUMass,1,Ashmont - JFK/UMass,,4,626051990,Shuttle-AshmontJFKUMass-1-00:00:00,0
+Shuttle-NorthStationOakGroveLocal-0-0,Shuttle-NorthStationOakGroveLocal,0,Oak Grove - North Station (Local),,4,626060990,Shuttle-NorthStationOakGroveLocal-0-00:00:00,0
+Shuttle-NorthStationOakGroveLocal-0-1,Shuttle-NorthStationOakGroveLocal,1,North Station - Oak Grove (Local),,4,626061990,Shuttle-NorthStationOakGroveLocal-1-00:00:00,0
+Shuttle-NorthStationOakGroveExpress-0-0,Shuttle-NorthStationOakGroveExpress,0,Oak Grove - North Station (Express),,4,626070990,Shuttle-NorthStationOakGroveExpress-0-00:00:00,0
+Shuttle-NorthStationOakGroveExpress-0-1,Shuttle-NorthStationOakGroveExpress,1,North Station - Oak Grove (Express),,4,626071990,Shuttle-NorthStationOakGroveExpress-1-00:00:00,0
+Shuttle-BraintreeJFKUMass-0-0,Shuttle-BraintreeJFKUMass,0,JFK/UMass - Braintree,,4,626080990,Shuttle-BraintreeJFKUMass-0-00:00:00,0
+Shuttle-BraintreeJFKUMass-0-1,Shuttle-BraintreeJFKUMass,1,Braintree - JFK/UMass,,4,626081990,Shuttle-BraintreeJFKUMass-1-00:00:00,0
+Shuttle-JFKUMassKendallMIT-0-0,Shuttle-JFKUMassKendallMIT,0,Kendall/MIT - JFK/UMass,,4,626090990,Shuttle-JFKUMassKendallMIT-0-00:00:00,0
+Shuttle-JFKUMassKendallMIT-0-1,Shuttle-JFKUMassKendallMIT,1,JFK/UMass - Kendall/MIT,,4,626091990,Shuttle-JFKUMassKendallMIT-1-00:00:00,0
+Shuttle-NorthStationWellingtonLocal-0-0,Shuttle-NorthStationWellingtonLocal,0,Wellington - North Station (Local),,4,626100990,Shuttle-NorthStationWellingtonLocal-0-00:00:00,0
+Shuttle-NorthStationWellingtonLocal-0-1,Shuttle-NorthStationWellingtonLocal,1,North Station - Wellington (Local),,4,626101990,Shuttle-NorthStationWellingtonLocal-1-00:00:00,0
+Shuttle-BackBayKenmore-0-0,Shuttle-BackBayKenmore,0,Back Bay - Kenmore,,4,626110990,Shuttle-BackBayKenmore-0-00:00:00,0
+Shuttle-BackBayKenmore-0-1,Shuttle-BackBayKenmore,1,Kenmore - Back Bay,,4,626111990,Shuttle-BackBayKenmore-1-00:00:00,0
+Shuttle-NorthStationOakGroveViaWellingtonExpress-0-0,Shuttle-NorthStationOakGroveViaWellingtonExpress,0,North Station - Oak Grove via Wellington (Express),,4,626120990,Shuttle-NorthStationOakGroveViaWellingtonExpress-0-00:00:00,0
+Shuttle-NorthStationOakGroveViaWellingtonExpress-0-1,Shuttle-NorthStationOakGroveViaWellingtonExpress,1,Oak Grove - North Station via Wellington (Express),,4,626121990,Shuttle-NorthStationOakGroveViaWellingtonExpress-1-00:00:00,0
+Shuttle-GovernmentCenterOrientHeightsExpress-0-0,Shuttle-GovernmentCenterOrientHeightsExpress,0,Government Center - Orient Heights (Express),,4,626130990,Shuttle-GovernmentCenterOrientHeightsExpress-0-00:00:00,0
+Shuttle-GovernmentCenterOrientHeightsExpress-0-1,Shuttle-GovernmentCenterOrientHeightsExpress,1,Orient Heights - Government Center (Express),,4,626131990,Shuttle-GovernmentCenterOrientHeightsExpress-1-00:00:00,0
+Shuttle-AirportWonderland-0-0,Shuttle-AirportWonderland,0,Wonderland - Airport,,4,626140990,Shuttle-AirportWonderland-0-00:00:00,0
+Shuttle-AirportWonderland-0-1,Shuttle-AirportWonderland,1,Airport - Wonderland,,4,626141990,Shuttle-AirportWonderland-1-00:00:00,0
+Shuttle-GovernmentCenterOrientHeightsLocal-0-0,Shuttle-GovernmentCenterOrientHeightsLocal,0,Government Center - Orient Heights (Local),,4,626150990,Shuttle-GovernmentCenterOrientHeightsLocal-0-00:00:00,0
+Shuttle-GovernmentCenterOrientHeightsLocal-0-1,Shuttle-GovernmentCenterOrientHeightsLocal,1,Orient Heights - Government Center (Local),,4,626151990,Shuttle-GovernmentCenterOrientHeightsLocal-1-00:00:00,0
+Shuttle-CopleyRiverside-0-0,Shuttle-CopleyRiverside,0,Copley - Riverside,,4,626160990,Shuttle-CopleyRiverside-0-00:00:00,0
+Shuttle-CopleyRiverside-0-1,Shuttle-CopleyRiverside,1,Riverside - Copley,,4,626161990,Shuttle-CopleyRiverside-1-00:00:00,0
+Shuttle-BackBayForestHillsViaCopley-0-0,Shuttle-BackBayForestHillsViaCopley,0,Back Bay - Forest Hills via Copley,,4,626170990,Shuttle-BackBayForestHillsViaCopley-0-00:00:00,0
+Shuttle-BackBayForestHillsViaCopley-0-1,Shuttle-BackBayForestHillsViaCopley,1,Forest Hills - Back Bay via Copley,,4,626171990,Shuttle-BackBayForestHillsViaCopley-1-00:00:00,0
+Shuttle-NorthStationWellingtonExpress-0-0,Shuttle-NorthStationWellingtonExpress,0,Wellington - North Station (Express),,4,626180990,Shuttle-NorthStationWellingtonExpress-0-00:00:00,0
+Shuttle-NorthStationWellingtonExpress-0-1,Shuttle-NorthStationWellingtonExpress,1,North Station - Wellington (Express),,4,626181990,Shuttle-NorthStationWellingtonExpress-1-00:00:00,0
+Shuttle-KenmoreRiverside-0-0,Shuttle-KenmoreRiverside,0,Kenmore - Riverside,,5,626190990,Shuttle-KenmoreRiverside-0-00:00:00,1
+Shuttle-KenmoreRiverside-0-1,Shuttle-KenmoreRiverside,1,Riverside - Kenmore,,5,626191990,Shuttle-KenmoreRiverside-1-00:00:00,1
+Shuttle-AirportHaymarketLocal-0-0,Shuttle-AirportHaymarketLocal,0,Airport - Haymarket (Local),,4,626200990,Shuttle-AirportHaymarketLocal-0-00:00:00,0
+Shuttle-AirportHaymarketLocal-0-1,Shuttle-AirportHaymarketLocal,1,Haymarket - Airport (Local),,4,626201990,Shuttle-AirportHaymarketLocal-1-00:00:00,0
+Shuttle-AirportHaymarketExpress-0-0,Shuttle-AirportHaymarketExpress,0,Airport - Haymarket (Express),,4,626210990,Shuttle-AirportHaymarketExpress-0-00:00:00,0
+Shuttle-AirportHaymarketExpress-0-1,Shuttle-AirportHaymarketExpress,1,Haymarket - Airport (Express),,4,626211990,Shuttle-AirportHaymarketExpress-1-00:00:00,0
+Shuttle-MedfordTuftsNorthStation-0-0,Shuttle-MedfordTuftsNorthStation,0,Medford/Tufts - North Station,,4,626220990,Shuttle-MedfordTuftsNorthStation-0-00:00:00,0
+Shuttle-MedfordTuftsNorthStation-0-1,Shuttle-MedfordTuftsNorthStation,1,North Station - Medford/Tufts,,4,626221990,Shuttle-MedfordTuftsNorthStation-1-00:00:00,0
+Shuttle-BroadwayNorthQuincy-0-0,Shuttle-BroadwayNorthQuincy,0,Broadway - North Quincy,,5,626230990,Shuttle-BroadwayNorthQuincy-0-00:00:00,1
+Shuttle-BroadwayNorthQuincy-0-1,Shuttle-BroadwayNorthQuincy,1,North Quincy - Broadway,,5,626231990,Shuttle-BroadwayNorthQuincy-1-00:00:00,1
+Shuttle-BraintreeNorthQuincy-0-0,Shuttle-BraintreeNorthQuincy,0,North Quincy - Braintree,,5,626240990,Shuttle-BraintreeNorthQuincy-0-00:00:00,1
+Shuttle-BraintreeNorthQuincy-0-1,Shuttle-BraintreeNorthQuincy,1,Braintree - North Quincy,,5,626241990,Shuttle-BraintreeNorthQuincy-1-00:00:00,1
+Shuttle-BackBayForestHillsViaRugglesBusway-0-0,Shuttle-BackBayForestHillsViaRugglesBusway,0,Back Bay - Forest Hills (ViaRugglesBusway),,4,626250990,Shuttle-BackBayForestHillsViaRugglesBusway-0-00:00:00,0
+Shuttle-BackBayForestHillsViaRugglesBusway-0-1,Shuttle-BackBayForestHillsViaRugglesBusway,1,Forest Hills - Back Bay (ViaRugglesBusway),,4,626251990,Shuttle-BackBayForestHillsViaRugglesBusway-1-00:00:00,0
+Shuttle-AshmontBroadway-0-0,Shuttle-AshmontBroadway,0,Broadway - Ashmont,,5,626260990,Shuttle-AshmontBroadway-0-00:00:00,1
+Shuttle-AshmontBroadway-0-1,Shuttle-AshmontBroadway,1,Ashmont - Broadway,,5,626261990,Shuttle-AshmontBroadway-1-00:00:00,1
+Shuttle-ForestHillsJacksonSquare-0-0,Shuttle-ForestHillsJacksonSquare,0,Jackson Square - Forest Hills,,4,626270990,Shuttle-ForestHillsJacksonSquare-0-00:00:00,0
+Shuttle-ForestHillsJacksonSquare-0-1,Shuttle-ForestHillsJacksonSquare,1,Forest Hills - Jackson Square,,4,626271990,Shuttle-ForestHillsJacksonSquare-1-00:00:00,0
+Shuttle-BroadwayJFKUMass-0-0,Shuttle-BroadwayJFKUMass,0,Broadway - JFK/UMass,,4,626280990,Shuttle-BroadwayJFKUMass-0-00:00:00,0
+Shuttle-BroadwayJFKUMass-0-1,Shuttle-BroadwayJFKUMass,1,JFK/UMass - Broadway,,4,626281990,Shuttle-BroadwayJFKUMass-1-00:00:00,0
+Shuttle-BostonCollegeKenmore-0-0,Shuttle-BostonCollegeKenmore,0,Kenmore - Boston College,,5,626290990,Shuttle-BostonCollegeKenmore-0-00:00:00,1
+Shuttle-BostonCollegeKenmore-0-1,Shuttle-BostonCollegeKenmore,1,Boston College - Kenmore,,5,626291990,Shuttle-BostonCollegeKenmore-1-00:00:00,1
+Shuttle-BackBayBostonCollege-0-0,Shuttle-BackBayBostonCollege,0,Back Bay - Boston College,,4,626300990,Shuttle-BackBayBostonCollege-0-00:00:00,0
+Shuttle-BackBayBostonCollege-0-1,Shuttle-BackBayBostonCollege,1,Boston College - Back Bay,,4,626301990,Shuttle-BackBayBostonCollege-1-00:00:00,0
+Shuttle-AirportHaymarket-0-0,Shuttle-AirportHaymarket,0,Airport - Haymarket,,4,626310990,Shuttle-AirportHaymarket-0-00:00:00,0
+Shuttle-AirportHaymarket-0-1,Shuttle-AirportHaymarket,1,Haymarket - Airport,,4,626311990,Shuttle-AirportHaymarket-1-00:00:00,0
+Shuttle-AshmontJFKUMassNoFCBusway-0-0,Shuttle-AshmontJFKUMassNoFCBusway,0,JFK/UMass - Ashmont (NoFCBusway),,4,626320990,Shuttle-AshmontJFKUMassNoFCBusway-0-00:00:00,0
+Shuttle-AshmontJFKUMassNoFCBusway-0-1,Shuttle-AshmontJFKUMassNoFCBusway,1,Ashmont - JFK/UMass (NoFCBusway),,4,626321990,Shuttle-AshmontJFKUMassNoFCBusway-1-00:00:00,0
+Shuttle-ClevelandCircleKenmore-0-0,Shuttle-ClevelandCircleKenmore,0,Kenmore - Cleveland Circle,,5,626330990,Shuttle-ClevelandCircleKenmore-0-00:00:00,1
+Shuttle-ClevelandCircleKenmore-0-1,Shuttle-ClevelandCircleKenmore,1,Cleveland Circle - Kenmore,,5,626331990,Shuttle-ClevelandCircleKenmore-1-00:00:00,1
+Shuttle-BroadwayQuincyCenter-0-0,Shuttle-BroadwayQuincyCenter,0,Broadway - Quincy Center,,4,626340990,Shuttle-BroadwayQuincyCenter-0-00:00:00,0
+Shuttle-BroadwayQuincyCenter-0-1,Shuttle-BroadwayQuincyCenter,1,Quincy Center - Broadway,,4,626341990,Shuttle-BroadwayQuincyCenter-1-00:00:00,0
+Shuttle-AshmontMattapan-0-0,Shuttle-AshmontMattapan,0,Ashmont - Mattapan,,5,626350990,Shuttle-AshmontMattapan-0-00:00:00,1
+Shuttle-AshmontMattapan-0-1,Shuttle-AshmontMattapan,1,Mattapan - Ashmont,,5,626351990,Shuttle-AshmontMattapan-1-00:00:00,1
+Shuttle-AlewifeParkStreet-0-0,Shuttle-AlewifeParkStreet,0,Alewife - Park Street,,4,626360990,Shuttle-AlewifeParkStreet-0-00:00:00,0
+Shuttle-AlewifeParkStreet-0-1,Shuttle-AlewifeParkStreet,1,Park Street - Alewife,,4,626361990,Shuttle-AlewifeParkStreet-1-00:00:00,0
+Shuttle-HarvardSouthStationExpress-0-0,Shuttle-HarvardSouthStationExpress,0,Harvard - South Station (Express),,4,626370990,Shuttle-HarvardSouthStationExpress-0-00:00:00,0
+Shuttle-HarvardSouthStationExpress-0-1,Shuttle-HarvardSouthStationExpress,1,South Station - Harvard (Express),,4,626371990,Shuttle-HarvardSouthStationExpress-1-00:00:00,0
+Shuttle-BackBayClevelandCircle-0-0,Shuttle-BackBayClevelandCircle,0,Back Bay - Cleveland Circle,,4,626380990,Shuttle-BackBayClevelandCircle-0-00:00:00,0
+Shuttle-BackBayClevelandCircle-0-1,Shuttle-BackBayClevelandCircle,1,Cleveland Circle - Back Bay,,4,626381990,Shuttle-BackBayClevelandCircle-1-00:00:00,0

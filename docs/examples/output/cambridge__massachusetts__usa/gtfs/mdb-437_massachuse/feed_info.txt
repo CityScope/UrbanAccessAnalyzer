@@ -1,0 +1,2 @@
+feed_publisher_name,feed_publisher_url,feed_lang,feed_start_date,feed_end_date,feed_version,feed_contact_email,feed_id
+MBTA,http://www.mbta.com,EN,20261130,20270403,"Winter 2027, 2026-12-07T17:30:48+00:00, version D",developer@mbta.com,mbta-ma-us

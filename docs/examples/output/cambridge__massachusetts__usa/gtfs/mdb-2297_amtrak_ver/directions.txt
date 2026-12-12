@@ -1,0 +1,7 @@
+route_id,direction_id,direction
+16753,1,Southbound
+16753,0,Northbound
+16685,1,Southbound
+16685,0,Northbound
+13509,1,Southbound
+13509,0,Northbound

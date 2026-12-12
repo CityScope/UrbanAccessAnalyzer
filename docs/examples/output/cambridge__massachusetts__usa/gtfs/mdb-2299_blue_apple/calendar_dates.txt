@@ -1,0 +1,23 @@
+service_id,date,exception_type
+All days of week / Standard 06/29/2025,20270103,2
+All days of week / Standard 06/29/2025,20270110,2
+All days of week / Standard 06/29/2025,20270117,2
+All days of week / Standard 06/29/2025,20270124,2
+All days of week / Standard 06/29/2025,20270131,2
+All days of week / Standard 06/29/2025,20270207,2
+All days of week / Standard 06/29/2025,20270214,2
+All days of week / Standard 06/29/2025,20270221,2
+All days of week / Standard 06/29/2025,20270228,2
+All days of week / Standard 06/29/2025,20270307,2
+All days of week / Standard 06/29/2025,20270314,2
+All days of week / Standard 06/29/2025,20270321,2
+All days of week / Standard 06/29/2025,20270328,2
+All days of week / Standard 06/29/2025,20270404,2
+All days of week / Standard 06/29/2025,20270411,2
+All days of week / Standard 06/29/2025,20270418,2
+All days of week / Standard 06/29/2025,20270425,2
+All days of week / Standard 06/29/2025,20270502,2
+All days of week / Standard 06/29/2025,20270509,2
+All days of week / Standard 06/29/2025,20270516,2
+All days of week / Standard 06/29/2025,20270523,2
+All days of week / Standard 06/29/2025,20270530,2

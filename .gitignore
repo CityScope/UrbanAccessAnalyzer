@@ -129,3 +129,25 @@ api_keys.json
 # coding-agent session files
 .claude/
 CLAUDE.local.md
+
+# --- auto-added: caches / build artifacts ---
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.cache/
+*cache/
+.venv/
+venv/
+*.egg-info/
+build/
+dist/
+.DS_Store
+Thumbs.db
+/docs/examples/output/cambridge__massachusetts__usa/gtfs/mdb-11_amtrak/shapes.txt
+/docs/examples/output/cambridge__massachusetts__usa/gtfs/mdb-437_massachuse/shapes.txt
+/docs/examples/output/cambridge__massachusetts__usa/gtfs/mdb-437_massachuse/stop_times.txt
+/docs/examples/output/cambridge__massachusetts__usa/gtfs/mdb-437_massachuse/trips.txt
+/docs/examples/output/cambridge__massachusetts__usa/gtfs/mdb-496_peter_pan/shapes.txt

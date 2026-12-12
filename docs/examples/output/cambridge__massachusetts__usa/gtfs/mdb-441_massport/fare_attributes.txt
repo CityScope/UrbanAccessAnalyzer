@@ -1,0 +1,6 @@
+agency_id,fare_id,price,currency_type,payment_method,transfers,transfer_duration
+2272,4936,0.00,USD,0,,0
+2272,5331,3.00,USD,0,0,0
+2274,4933,9.00,USD,0,0,0
+2274,4934,9.00,USD,0,0,0
+2274,4935,9.00,USD,0,0,0

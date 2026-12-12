@@ -1,0 +1,9 @@
+route_id,route_short_name,route_long_name,route_desc,route_type,route_color,route_sort_order
+3,,Blue Route,,3,5a3dff,3
+4,,Valley Route,,3,e0730d,4
+5,,Valley Route (Weekends & Holidays),,3,e0730d,5
+6,,Bronze Route,,3,a8612b,10
+7,,Gold Route,,3,f7d83b,20
+9,,Silver Route,,3,88878a,6
+10,,Red Route,,3,f00c1f,7
+11,,Hailey Route,,3,8509eb,1

@@ -1,0 +1,1874 @@
+trip_id,trip_property_id,value
+77713985,note,Waits at Ashmont for last Red Line train
+77713985,trip_type,wait
+77714186,note,Waits at Ashmont for last Red Line train
+77714186,trip_type,wait
+77752625,note,Waits at Ashmont for last Red Line train
+77752625,trip_type,wait
+77752635,note,Waits at Ashmont for last Red Line train
+77752635,trip_type,wait
+78063773,note,Waits at Surface Rd @ Hanover St for last Orange Line and Green Line trains
+78063773,trip_type,wait
+78063816,note,Waits at Wellington for last Orange Line train
+78063816,trip_type,wait
+78067435,note,Waits at Sullivan Square for last Orange Line train
+78067435,trip_type,wait
+78067805,note,Waits at Malden Center for last Orange Line train
+78067805,trip_type,wait
+78067813,note,Waits at Airport for last Blue Line train
+78067813,trip_type,wait
+78068200,note,Waits at Wellington for last Orange Line train
+78068200,trip_type,wait
+78068433,note,Waits at Wellington for last Orange Line train
+78068433,trip_type,wait
+78068463,note,Waits at Harvard for last Red Line train
+78068463,trip_type,wait
+78172011,note,Does not run during school vacation
+78172011,trip_type,supplemental
+78172089,note,Does not run during school vacation
+78172089,trip_type,supplemental
+78172213,note,Does not run during school vacation
+78172213,trip_type,supplemental
+78172214,note,Does not run during school vacation
+78172214,trip_type,supplemental
+78172217,note,Does not run during school vacation
+78172217,trip_type,supplemental
+78172219,note,Does not run during school vacation
+78172219,trip_type,supplemental
+78172220,note,Does not run during school vacation
+78172220,trip_type,supplemental
+78172221,note,Does not run during school vacation
+78172221,trip_type,supplemental
+78172222,note,Does not run during school vacation
+78172222,trip_type,supplemental
+78172223,note,Does not run during school vacation
+78172223,trip_type,supplemental
+78172224,note,Does not run during school vacation
+78172224,trip_type,supplemental
+78172267,note,Does not run during school vacation
+78172267,trip_type,supplemental
+78172451,note,Does not run during school vacation
+78172451,trip_type,supplemental
+78172453,note,Does not run during school vacation
+78172453,trip_type,supplemental
+78172785,note,Does not run during school vacation
+78172785,trip_type,supplemental
+78172939,note,Does not run during school vacation
+78172939,trip_type,supplemental
+78172989,note,Does not run during school vacation
+78172989,trip_type,supplemental
+78173393,note,Does not run during school vacation
+78173393,trip_type,supplemental
+78173395,note,Does not run during school vacation
+78173395,trip_type,supplemental
+78173509,note,Does not run during school vacation
+78173509,trip_type,supplemental
+78173663,note,Does not run during school vacation
+78173663,trip_type,supplemental
+78173664,note,Does not run during school vacation
+78173664,trip_type,supplemental
+78174182,note,Does not run during school vacation
+78174182,trip_type,supplemental
+78175097,note,Does not run during school vacation
+78175097,trip_type,supplemental
+78180851,note,Does not run during school vacation
+78180851,trip_type,supplemental
+78180919,note,Does not run during school vacation
+78180919,trip_type,supplemental
+78181076,note,Waits at Nubian for last Silver Line bus
+78181076,trip_type,wait
+78181107,note,Does not run during school vacation
+78181107,trip_type,supplemental
+78181189,note,Does not run during school vacation
+78181189,trip_type,supplemental
+78181190,note,Does not run during school vacation
+78181190,trip_type,supplemental
+78181223,note,Does not run during school vacation
+78181223,trip_type,supplemental
+78181226,note,Does not run during school vacation
+78181226,trip_type,supplemental
+78181229,note,Does not run during school vacation
+78181229,trip_type,supplemental
+78181231,note,Does not run during school vacation
+78181231,trip_type,supplemental
+78181244,note,Does not run during school vacation
+78181244,trip_type,supplemental
+78181432,note,Does not run during school vacation
+78181432,trip_type,supplemental
+78181546,note,Does not run during school vacation
+78181546,trip_type,supplemental
+78181595,note,Does not run during school vacation
+78181595,trip_type,supplemental
+78181597,note,Does not run during school vacation
+78181597,trip_type,supplemental
+78181605,note,Does not run during school vacation
+78181605,trip_type,supplemental
+78181668,note,Does not run during school vacation
+78181668,trip_type,supplemental
+78181672,note,Does not run during school vacation
+78181672,trip_type,supplemental
+78181676,note,Does not run during school vacation
+78181676,trip_type,supplemental
+78181682,note,Does not run during school vacation
+78181682,trip_type,supplemental
+78181710,note,Does not run during school vacation
+78181710,trip_type,supplemental
+78181735,note,Does not run during school vacation
+78181735,trip_type,supplemental
+78181828,note,Does not run during school vacation
+78181828,trip_type,supplemental
+78181965,note,Does not run during school vacation
+78181965,trip_type,supplemental
+78182226,note,Does not run during school vacation
+78182226,trip_type,supplemental
+78182328,note,Waits at Ashmont for last Red Line train
+78182328,trip_type,wait
+78182822,note,Waits at Harvard Sq @ Garden St - Dawes Island for last Red Line train
+78182822,trip_type,wait
+78182855,note,Does not run during school vacation
+78182855,trip_type,supplemental
+78204710,note,Waits at Temple Pl @ Washington St for last Red Line and Orange Line trains
+78204710,trip_type,wait
+78204920,note,Waits at Ruggles for last Orange Line train
+78204920,trip_type,wait
+78205276,note,Waits at South Station for last Red Line train
+78205276,trip_type,wait
+78205488,note,Waits at Back Bay for last Orange Line train
+78205488,trip_type,wait
+78205998,note,Waits at South Station for last Red Line train
+78205998,trip_type,wait
+78209967,note,Waits at Temple Pl @ Washington St for last Red Line and Orange Line trains
+78209967,trip_type,wait
+78210270,note,Waits at South Station for last Red Line train
+78210270,trip_type,wait
+78210524,note,Waits at Back Bay for last Orange Line train
+78210524,trip_type,wait
+78210990,note,Waits at South Station for last Red Line train
+78210990,trip_type,wait
+78258791,note,Does not run during school vacation
+78258791,trip_type,supplemental
+78258792,note,Does not run during school vacation
+78258792,trip_type,supplemental
+78258804,note,Does not run during school vacation
+78258804,trip_type,supplemental
+78258820,note,Does not run during school vacation
+78258820,trip_type,supplemental
+78258841,note,Does not run during school vacation
+78258841,trip_type,supplemental
+78258985,note,Does not run during school vacation
+78258985,trip_type,supplemental
+78259068,note,Does not run during school vacation
+78259068,trip_type,supplemental
+78259069,note,Does not run during school vacation
+78259069,trip_type,supplemental
+78259070,note,Does not run during school vacation
+78259070,trip_type,supplemental
+78259071,note,Does not run during school vacation
+78259071,trip_type,supplemental
+78259561,note,Does not run during school vacation
+78259561,trip_type,supplemental
+78259562,note,Does not run during school vacation
+78259562,trip_type,supplemental
+78259563,note,Does not run during school vacation
+78259563,trip_type,supplemental
+78259565,note,Does not run during school vacation
+78259565,trip_type,supplemental
+78259567,note,Does not run during school vacation
+78259567,trip_type,supplemental
+78259579,note,Does not run during school vacation
+78259579,trip_type,supplemental
+78259580,note,Does not run during school vacation
+78259580,trip_type,supplemental
+78259581,note,Does not run during school vacation
+78259581,trip_type,supplemental
+78259582,note,Does not run during school vacation
+78259582,trip_type,supplemental
+78259636,note,Does not run during school vacation
+78259636,trip_type,supplemental
+78259753,note,Does not run during school vacation
+78259753,trip_type,supplemental
+78259784,note,Does not run during school vacation
+78259784,trip_type,supplemental
+78260928,note,Does not run during school vacation
+78260928,trip_type,supplemental
+78261977,note,Does not run during school vacation
+78261977,trip_type,supplemental
+78262781,note,Does not run during school vacation
+78262781,trip_type,supplemental
+78262783,note,Does not run during school vacation
+78262783,trip_type,supplemental
+78263710,note,Waits at Wellington for last Orange Line train
+78263710,trip_type,wait
+78265194,note,Does not run during school vacation
+78265194,trip_type,supplemental
+78265345,note,Waits at one or more stops for connections
+78265345,trip_type,wait
+78265998,note,Does not run during school vacation
+78265998,trip_type,supplemental
+78266000,note,Does not run during school vacation
+78266000,trip_type,supplemental
+78266556,note,Waits at one or more stops for connections
+78266556,trip_type,wait
+78266568,note,Waits at one or more stops for connections
+78266568,trip_type,wait
+78266759,note,Waits at one or more stops for connections
+78266759,trip_type,wait
+78266946,note,Waits at one or more stops for connections
+78266946,trip_type,wait
+78475844,note,Waits at Lechmere for last Green Line train
+78475844,trip_type,wait
+78475878,note,Does not run during school vacation
+78475878,trip_type,supplemental
+78476077,note,Waits at Harvard for last Red Line train
+78476077,trip_type,wait
+78476084,note,Does not run during school vacation
+78476084,trip_type,supplemental
+78476233,note,Does not run during school vacation
+78476233,trip_type,supplemental
+78476462,note,Does not run during school vacation
+78476462,trip_type,supplemental
+78476520,note,Does not run during school vacation
+78476520,trip_type,supplemental
+78476568,note,Waits at Lechmere for last Green Line train
+78476568,trip_type,wait
+78476630,note,Does not run during school vacation
+78476630,trip_type,supplemental
+78476644,note,Waits at Main St @ Kendall Station - Red Line for last Red Line train
+78476644,trip_type,wait
+78476772,note,Waits at Harvard for last Red Line train
+78476772,trip_type,wait
+78477064,note,Waits at Harvard for last Red Line train
+78477064,trip_type,wait
+78477187,note,Waits at Lechmere for last Green Line train
+78477187,trip_type,wait
+78477295,note,Waits at Lechmere for last Green Line train
+78477295,trip_type,wait
+78477400,note,Does not run during school vacation
+78477400,trip_type,supplemental
+78477591,note,Waits at Green St @ Magazine St for last Red Line train
+78477591,trip_type,wait
+78477672,note,Waits at Harvard for last Red Line train
+78477672,trip_type,wait
+78477959,note,Waits at Carl Barron Plaza - Central Square for last Red Line train
+78477959,trip_type,wait
+78481245,note,Waits at Harvard for last Red Line train
+78481245,trip_type,wait
+78481375,note,Waits at Western Ave @ Green St for last Red Line train
+78481375,trip_type,wait
+78481440,note,Waits at Lechmere for last Green Line train
+78481440,trip_type,wait
+78481601,note,Waits at Harvard for last Red Line train
+78481601,trip_type,wait
+78481641,note,Waits at Harvard for last Red Line train
+78481641,trip_type,wait
+78481832,note,Waits at Lechmere for last Green Line train
+78481832,trip_type,wait
+78481881,note,Waits at Lechmere for last Green Line train
+78481881,trip_type,wait
+78482030,note,Waits at Green St @ Magazine St for last Red Line train
+78482030,trip_type,wait
+78482228,note,Waits at Carl Barron Plaza - Central Square for last Red Line train
+78482228,trip_type,wait
+78512829,note,Does not run during school vacation
+78512829,trip_type,supplemental
+78513035,note,Does not run during school vacation
+78513035,trip_type,supplemental
+78513184,note,Does not run during school vacation
+78513184,trip_type,supplemental
+78513413,note,Does not run during school vacation
+78513413,trip_type,supplemental
+78513471,note,Does not run during school vacation
+78513471,trip_type,supplemental
+78513581,note,Does not run during school vacation
+78513581,trip_type,supplemental
+78514351,note,Does not run during school vacation
+78514351,trip_type,supplemental
+78515527,note,Waits at Maverick for last Blue Line train
+78515527,trip_type,wait
+78516677,note,Does not run during school vacation
+78516677,trip_type,supplemental
+78516680,note,Does not run during school vacation
+78516680,trip_type,supplemental
+78516690,note,Waits at Wonderland for last Blue Line train
+78516690,trip_type,wait
+78516698,note,Waits at Congress St @ Haymarket Sta for last Orange Line and Green Line trains
+78516698,trip_type,wait
+78516715,note,Does not run during school vacation
+78516715,trip_type,supplemental
+78516718,note,Does not run during school vacation
+78516718,trip_type,supplemental
+78517024,note,Does not run during school vacation
+78517024,trip_type,supplemental
+78517025,note,Does not run during school vacation
+78517025,trip_type,supplemental
+78517027,note,Does not run during school vacation
+78517027,trip_type,supplemental
+78517028,note,Does not run during school vacation
+78517028,trip_type,supplemental
+78517029,note,Does not run during school vacation
+78517029,trip_type,supplemental
+78517047,note,Does not run during school vacation
+78517047,trip_type,supplemental
+78517050,note,Does not run during school vacation
+78517050,trip_type,supplemental
+78517066,note,Does not run during school vacation
+78517066,trip_type,supplemental
+78517070,note,Does not run during school vacation
+78517070,trip_type,supplemental
+78517074,note,Does not run during school vacation
+78517074,trip_type,supplemental
+78517098,note,Does not run during school vacation
+78517098,trip_type,supplemental
+78517312,note,Does not run during school vacation
+78517312,trip_type,supplemental
+78517335,note,Does not run during school vacation
+78517335,trip_type,supplemental
+78517400,note,Does not run during school vacation
+78517400,trip_type,supplemental
+78534143,note,Waits at Maverick for last Blue Line train
+78534143,trip_type,wait
+78534206,note,Waits at Wonderland for last Blue Line train
+78534206,trip_type,wait
+78540205,note,Does not run during school vacation
+78540205,trip_type,supplemental
+78540208,note,Does not run during school vacation
+78540208,trip_type,supplemental
+78540243,note,Does not run during school vacation
+78540243,trip_type,supplemental
+78540246,note,Does not run during school vacation
+78540246,trip_type,supplemental
+78540552,note,Does not run during school vacation
+78540552,trip_type,supplemental
+78540553,note,Does not run during school vacation
+78540553,trip_type,supplemental
+78540555,note,Does not run during school vacation
+78540555,trip_type,supplemental
+78540556,note,Does not run during school vacation
+78540556,trip_type,supplemental
+78540557,note,Does not run during school vacation
+78540557,trip_type,supplemental
+78540575,note,Does not run during school vacation
+78540575,trip_type,supplemental
+78540578,note,Does not run during school vacation
+78540578,trip_type,supplemental
+78540594,note,Does not run during school vacation
+78540594,trip_type,supplemental
+78540598,note,Does not run during school vacation
+78540598,trip_type,supplemental
+78540602,note,Does not run during school vacation
+78540602,trip_type,supplemental
+78540626,note,Does not run during school vacation
+78540626,trip_type,supplemental
+78540840,note,Does not run during school vacation
+78540840,trip_type,supplemental
+78540863,note,Does not run during school vacation
+78540863,trip_type,supplemental
+78540928,note,Does not run during school vacation
+78540928,trip_type,supplemental
+78590149,note,Does not run during school vacation
+78590149,trip_type,supplemental
+78590683,note,Waits at Back Bay for last Orange Line train
+78590683,trip_type,wait
+78591109,note,Waits at Temple Pl @ Washington St for last Red Line and Orange Line trains
+78591109,trip_type,wait
+78591427,note,Does not run during school vacation
+78591427,trip_type,supplemental
+78591432,note,Does not run during school vacation
+78591432,trip_type,supplemental
+78591546,note,Does not run during school vacation
+78591546,trip_type,supplemental
+78591638,note,Waits at South Station for last Red Line train
+78591638,trip_type,wait
+78592066,note,Waits at South Station for last Red Line train
+78592066,trip_type,wait
+78611561,note,Does not run during school vacation
+78611561,trip_type,supplemental
+78612380,note,Does not run during school vacation
+78612380,trip_type,supplemental
+78612381,note,Waits at Ruggles for last Orange Line train
+78612381,trip_type,wait
+78612386,note,Does not run during school vacation
+78612386,trip_type,supplemental
+78612500,note,Does not run during school vacation
+78612500,trip_type,supplemental
+78613094,note,Waits at Back Bay for last Orange Line train
+78613094,trip_type,wait
+78613101,note,Waits at South Station for last Red Line train
+78613101,trip_type,wait
+78613106,note,Waits at South Station for last Red Line train
+78613106,trip_type,wait
+78613113,note,Waits at Temple Pl @ Washington St for last Red Line and Orange Line trains
+78613113,trip_type,wait
+78850876,note,Waits at Fields Corner for last Red Line train
+78850876,trip_type,wait
+78851433,note,Waits at Quincy Center for last Red Line train
+78851433,trip_type,wait
+78852110,note,Does not run during school vacation
+78852110,trip_type,supplemental
+78852112,note,Does not run during school vacation
+78852112,trip_type,supplemental
+78852282,note,Does not run during school vacation
+78852282,trip_type,supplemental
+78852288,note,Does not run during school vacation
+78852288,trip_type,supplemental
+78852379,note,Does not run during school vacation
+78852379,trip_type,supplemental
+78852393,note,Does not run during school vacation
+78852393,trip_type,supplemental
+78852474,note,Does not run during school vacation
+78852474,trip_type,supplemental
+78852563,note,Does not run during school vacation
+78852563,trip_type,supplemental
+78852629,note,Does not run during school vacation
+78852629,trip_type,supplemental
+78852945,note,Does not run during school vacation
+78852945,trip_type,supplemental
+78852949,note,Does not run during school vacation
+78852949,trip_type,supplemental
+78852950,note,Does not run during school vacation
+78852950,trip_type,supplemental
+78852951,note,Does not run during school vacation
+78852951,trip_type,supplemental
+78853094,note,Does not run during school vacation
+78853094,trip_type,supplemental
+78853095,note,Does not run during school vacation
+78853095,trip_type,supplemental
+78853459,note,Does not run during school vacation
+78853459,trip_type,supplemental
+78853461,note,Does not run during school vacation
+78853461,trip_type,supplemental
+78853606,note,Waits at Fields Corner for last Red Line train
+78853606,trip_type,wait
+78853631,note,Does not run during school vacation
+78853631,trip_type,supplemental
+78853637,note,Does not run during school vacation
+78853637,trip_type,supplemental
+78853728,note,Does not run during school vacation
+78853728,trip_type,supplemental
+78853742,note,Does not run during school vacation
+78853742,trip_type,supplemental
+78853823,note,Does not run during school vacation
+78853823,trip_type,supplemental
+78853912,note,Does not run during school vacation
+78853912,trip_type,supplemental
+78853978,note,Does not run during school vacation
+78853978,trip_type,supplemental
+78854026,note,Waits at Ashmont for last Red Line train
+78854026,trip_type,wait
+78854113,note,Waits at Ashmont for last Red Line train
+78854113,note,Waits at Mattapan for last Mattapan Line train
+78854113,trip_type,wait
+78854126,note,Waits at Ashmont for last Red Line train
+78854126,trip_type,wait
+78854294,note,Does not run during school vacation
+78854294,trip_type,supplemental
+78854298,note,Does not run during school vacation
+78854298,trip_type,supplemental
+78854299,note,Does not run during school vacation
+78854299,trip_type,supplemental
+78854300,note,Does not run during school vacation
+78854300,trip_type,supplemental
+78854398,note,Waits at Quincy Center for last Red Line train
+78854398,trip_type,wait
+78854443,note,Does not run during school vacation
+78854443,trip_type,supplemental
+78854444,note,Does not run during school vacation
+78854444,trip_type,supplemental
+78897195,note,Waits at Forest Hills for last Orange Line train
+78897195,trip_type,wait
+78897396,note,Waits at Forest Hills for last Orange Line train
+78897396,trip_type,wait
+78897578,note,Waits at one or more stops for connections
+78897578,trip_type,wait
+78898014,note,Waits at Forest Hills for last Orange Line train
+78898014,trip_type,wait
+78898144,note,Waits at one or more stops for connections
+78898144,trip_type,wait
+78940914,note,Waits at Forest Hills for last Orange Line train
+78940914,trip_type,wait
+78941371,note,Does not run during school vacation
+78941371,trip_type,supplemental
+78941373,note,Does not run during school vacation
+78941373,trip_type,supplemental
+78941379,note,Does not run during school vacation
+78941379,trip_type,supplemental
+78941380,note,Does not run during school vacation
+78941380,trip_type,supplemental
+78941381,note,Does not run during school vacation
+78941381,trip_type,supplemental
+78941447,note,Waits at Forest Hills for last Orange Line train
+78941447,trip_type,wait
+78941658,note,Does not run during school vacation
+78941658,trip_type,supplemental
+78941749,note,Does not run during school vacation
+78941749,trip_type,supplemental
+78942057,note,Waits at Forest Hills for last Orange Line train
+78942057,trip_type,wait
+78942188,note,Does not run during school vacation
+78942188,trip_type,supplemental
+78942245,note,Does not run during school vacation
+78942245,trip_type,supplemental
+78942247,note,Does not run during school vacation
+78942247,trip_type,supplemental
+78942248,note,Does not run during school vacation
+78942248,trip_type,supplemental
+78942249,note,Does not run during school vacation
+78942249,trip_type,supplemental
+78942250,note,Does not run during school vacation
+78942250,trip_type,supplemental
+78942251,note,Does not run during school vacation
+78942251,trip_type,supplemental
+78942253,note,Does not run during school vacation
+78942253,trip_type,supplemental
+78942254,note,Does not run during school vacation
+78942254,trip_type,supplemental
+78942399,note,Waits at Forest Hills for last Orange Line train
+78942399,trip_type,wait
+78942546,note,Does not run during school vacation
+78942546,trip_type,supplemental
+78942547,note,Does not run during school vacation
+78942547,trip_type,supplemental
+78942563,note,Does not run during school vacation
+78942563,trip_type,supplemental
+78950223,note,Does not run during school vacation
+78950223,trip_type,supplemental
+78950225,note,Does not run during school vacation
+78950225,trip_type,supplemental
+78950231,note,Does not run during school vacation
+78950231,trip_type,supplemental
+78950232,note,Does not run during school vacation
+78950232,trip_type,supplemental
+78950233,note,Does not run during school vacation
+78950233,trip_type,supplemental
+78950510,note,Does not run during school vacation
+78950510,trip_type,supplemental
+78950601,note,Does not run during school vacation
+78950601,trip_type,supplemental
+78951040,note,Does not run during school vacation
+78951040,trip_type,supplemental
+78951097,note,Does not run during school vacation
+78951097,trip_type,supplemental
+78951099,note,Does not run during school vacation
+78951099,trip_type,supplemental
+78951100,note,Does not run during school vacation
+78951100,trip_type,supplemental
+78951101,note,Does not run during school vacation
+78951101,trip_type,supplemental
+78951102,note,Does not run during school vacation
+78951102,trip_type,supplemental
+78951103,note,Does not run during school vacation
+78951103,trip_type,supplemental
+78951105,note,Does not run during school vacation
+78951105,trip_type,supplemental
+78951106,note,Does not run during school vacation
+78951106,trip_type,supplemental
+78951398,note,Does not run during school vacation
+78951398,trip_type,supplemental
+78951399,note,Does not run during school vacation
+78951399,trip_type,supplemental
+78951415,note,Does not run during school vacation
+78951415,trip_type,supplemental
+78960133,note,Waits at Orient Heights for last Blue Line train
+78960133,trip_type,wait
+78960232,note,Waits at Orient Heights for last Blue Line train
+78960232,trip_type,wait
+78977315,note,Does not run during school vacation
+78977315,trip_type,supplemental
+78977383,note,Does not run during school vacation
+78977383,trip_type,supplemental
+78977571,note,Does not run during school vacation
+78977571,trip_type,supplemental
+78977653,note,Does not run during school vacation
+78977653,trip_type,supplemental
+78977654,note,Does not run during school vacation
+78977654,trip_type,supplemental
+78977687,note,Does not run during school vacation
+78977687,trip_type,supplemental
+78977690,note,Does not run during school vacation
+78977690,trip_type,supplemental
+78977693,note,Does not run during school vacation
+78977693,trip_type,supplemental
+78977695,note,Does not run during school vacation
+78977695,trip_type,supplemental
+78977708,note,Does not run during school vacation
+78977708,trip_type,supplemental
+78977896,note,Does not run during school vacation
+78977896,trip_type,supplemental
+78978010,note,Does not run during school vacation
+78978010,trip_type,supplemental
+78978059,note,Does not run during school vacation
+78978059,trip_type,supplemental
+78978061,note,Does not run during school vacation
+78978061,trip_type,supplemental
+78978069,note,Does not run during school vacation
+78978069,trip_type,supplemental
+78978132,note,Does not run during school vacation
+78978132,trip_type,supplemental
+78978136,note,Does not run during school vacation
+78978136,trip_type,supplemental
+78978140,note,Does not run during school vacation
+78978140,trip_type,supplemental
+78978146,note,Does not run during school vacation
+78978146,trip_type,supplemental
+78978174,note,Does not run during school vacation
+78978174,trip_type,supplemental
+78978199,note,Does not run during school vacation
+78978199,trip_type,supplemental
+78978292,note,Does not run during school vacation
+78978292,trip_type,supplemental
+78978429,note,Does not run during school vacation
+78978429,trip_type,supplemental
+78978690,note,Does not run during school vacation
+78978690,trip_type,supplemental
+78978792,note,Waits at Ashmont for last Red Line train
+78978792,trip_type,wait
+78978799,note,Waits at Kenmore for last Green Line train
+78978799,trip_type,wait
+78978801,note,Waits at Nubian for last Silver Line bus
+78978801,trip_type,wait
+78979288,note,Waits at Harvard Sq @ Garden St - Dawes Island for last Red Line train
+78979288,trip_type,wait
+78979319,note,Does not run during school vacation
+78979319,trip_type,supplemental
+78980250,note,Waits at W Broadway @ Broadway Station for last Red Line train
+78980250,trip_type,wait
+78980351,note,Waits at W Broadway @ Broadway Station for last Red Line train
+78980351,trip_type,wait
+78981694,note,Waits at Nubian for last Silver Line bus
+78981694,trip_type,wait
+78981699,note,Waits at Ashmont for last Red Line train
+78981699,trip_type,wait
+78981700,note,Waits at Ruggles for last Orange Line train
+78981700,trip_type,wait
+78981703,note,Waits at Nubian for last Silver Line bus
+78981703,trip_type,wait
+78981705,note,Waits at Kenmore for last Green Line train
+78981705,trip_type,wait
+78981707,note,Waits at Harvard Sq @ Garden St - Dawes Island for last Red Line train
+78981707,trip_type,wait
+79300564,note,Waits at W Broadway @ Broadway Station for last Red Line train
+79300564,trip_type,wait
+79300665,note,Waits at W Broadway @ Broadway Station for last Red Line train
+79300665,trip_type,wait
+79302008,note,Waits at Nubian for last Silver Line bus
+79302008,trip_type,wait
+79302013,note,Waits at Ashmont for last Red Line train
+79302013,trip_type,wait
+79302014,note,Waits at Ruggles for last Orange Line train
+79302014,trip_type,wait
+79302017,note,Waits at Nubian for last Silver Line bus
+79302017,trip_type,wait
+79302019,note,Waits at Kenmore for last Green Line train
+79302019,trip_type,wait
+79302021,note,Waits at Harvard Sq @ Garden St - Dawes Island for last Red Line train
+79302021,trip_type,wait
+79303249,note,Waits at Ruggles for last Orange Line train
+79303249,trip_type,wait
+79303596,note,Waits at Nubian for last Silver Line bus
+79303596,trip_type,wait
+79303603,note,Waits at Harvard Sq @ Garden St - Dawes Island for last Red Line train
+79303603,trip_type,wait
+79303699,note,Waits at Boylston St @ Dartmouth St for last Green Line train
+79303699,trip_type,wait
+79304803,note,Waits at Nubian for last Silver Line bus
+79304803,trip_type,wait
+79305975,note,Does not run during school vacation
+79305975,trip_type,supplemental
+79306043,note,Does not run during school vacation
+79306043,trip_type,supplemental
+79306231,note,Does not run during school vacation
+79306231,trip_type,supplemental
+79306313,note,Does not run during school vacation
+79306313,trip_type,supplemental
+79306314,note,Does not run during school vacation
+79306314,trip_type,supplemental
+79306347,note,Does not run during school vacation
+79306347,trip_type,supplemental
+79306350,note,Does not run during school vacation
+79306350,trip_type,supplemental
+79306353,note,Does not run during school vacation
+79306353,trip_type,supplemental
+79306355,note,Does not run during school vacation
+79306355,trip_type,supplemental
+79306368,note,Does not run during school vacation
+79306368,trip_type,supplemental
+79306556,note,Does not run during school vacation
+79306556,trip_type,supplemental
+79306670,note,Does not run during school vacation
+79306670,trip_type,supplemental
+79306719,note,Does not run during school vacation
+79306719,trip_type,supplemental
+79306721,note,Does not run during school vacation
+79306721,trip_type,supplemental
+79306729,note,Does not run during school vacation
+79306729,trip_type,supplemental
+79306792,note,Does not run during school vacation
+79306792,trip_type,supplemental
+79306796,note,Does not run during school vacation
+79306796,trip_type,supplemental
+79306800,note,Does not run during school vacation
+79306800,trip_type,supplemental
+79306806,note,Does not run during school vacation
+79306806,trip_type,supplemental
+79306834,note,Does not run during school vacation
+79306834,trip_type,supplemental
+79306859,note,Does not run during school vacation
+79306859,trip_type,supplemental
+79306952,note,Does not run during school vacation
+79306952,trip_type,supplemental
+79307089,note,Does not run during school vacation
+79307089,trip_type,supplemental
+79307350,note,Does not run during school vacation
+79307350,trip_type,supplemental
+79307452,note,Waits at Ashmont for last Red Line train
+79307452,trip_type,wait
+79307459,note,Waits at Kenmore for last Green Line train
+79307459,trip_type,wait
+79307461,note,Waits at Nubian for last Silver Line bus
+79307461,trip_type,wait
+79307948,note,Waits at Harvard Sq @ Garden St - Dawes Island for last Red Line train
+79307948,trip_type,wait
+79307979,note,Does not run during school vacation
+79307979,trip_type,supplemental
+79920517,note,Waits at Ashmont for last Red Line train
+79920517,trip_type,wait
+79920904,note,Waits at Ashmont for last Red Line train
+79920904,trip_type,wait
+79920913,note,Waits at Ashmont for last Red Line train
+79920913,trip_type,wait
+79921114,note,Waits at Ashmont for last Red Line train
+79921114,trip_type,wait
+79921464,note,Waits at Ashmont for last Red Line train
+79921464,trip_type,wait
+79921476,note,Waits at Ashmont for last Red Line train
+79921476,trip_type,wait
+80310909,note,Waits at Ruggles for last Orange Line train
+80310909,trip_type,wait
+80311256,note,Waits at Harvard Sq @ Garden St - Dawes Island for last Red Line train
+80311256,trip_type,wait
+80313869,note,Waits at W Broadway @ Broadway Station for last Red Line train
+80313869,trip_type,wait
+80313966,note,Waits at W Broadway @ Broadway Station for last Red Line train
+80313966,trip_type,wait
+80315138,note,Waits at Ashmont for last Red Line train
+80315138,trip_type,wait
+80315140,note,Waits at Ruggles for last Orange Line train
+80315140,trip_type,wait
+80315144,note,Waits at Kenmore for last Green Line train
+80315144,trip_type,wait
+80315146,note,Waits at Harvard Sq @ Garden St - Dawes Island for last Red Line train
+80315146,trip_type,wait
+80374559,note,Does not run during school vacation
+80374559,trip_type,supplemental
+80374635,note,Does not run during school vacation
+80374635,trip_type,supplemental
+80374756,note,Does not run during school vacation
+80374756,trip_type,supplemental
+80374758,note,Does not run during school vacation
+80374758,trip_type,supplemental
+80374759,note,Does not run during school vacation
+80374759,trip_type,supplemental
+80374760,note,Does not run during school vacation
+80374760,trip_type,supplemental
+80374761,note,Does not run during school vacation
+80374761,trip_type,supplemental
+80374765,note,Does not run during school vacation
+80374765,trip_type,supplemental
+80374766,note,Does not run during school vacation
+80374766,trip_type,supplemental
+80374767,note,Does not run during school vacation
+80374767,trip_type,supplemental
+80374768,note,Does not run during school vacation
+80374768,trip_type,supplemental
+80374810,note,Does not run during school vacation
+80374810,trip_type,supplemental
+80374993,note,Does not run during school vacation
+80374993,trip_type,supplemental
+80375256,note,Does not run during school vacation
+80375256,trip_type,supplemental
+80375404,note,Does not run during school vacation
+80375404,trip_type,supplemental
+80375453,note,Does not run during school vacation
+80375453,trip_type,supplemental
+80375763,note,Does not run during school vacation
+80375763,trip_type,supplemental
+80375869,note,Does not run during school vacation
+80375869,trip_type,supplemental
+80376474,note,Does not run during school vacation
+80376474,trip_type,supplemental
+80377299,note,Does not run during school vacation
+80377299,trip_type,supplemental
+80379043,note,Does not run during school vacation
+80379043,trip_type,supplemental
+80379116,note,Does not run during school vacation
+80379116,trip_type,supplemental
+80379346,note,Does not run during school vacation
+80379346,trip_type,supplemental
+80379427,note,Does not run during school vacation
+80379427,trip_type,supplemental
+80379428,note,Does not run during school vacation
+80379428,trip_type,supplemental
+80379470,note,Does not run during school vacation
+80379470,trip_type,supplemental
+80379476,note,Does not run during school vacation
+80379476,trip_type,supplemental
+80379477,note,Does not run during school vacation
+80379477,trip_type,supplemental
+80379478,note,Does not run during school vacation
+80379478,trip_type,supplemental
+80379481,note,Does not run during school vacation
+80379481,trip_type,supplemental
+80379649,note,Does not run during school vacation
+80379649,trip_type,supplemental
+80379792,note,Does not run during school vacation
+80379792,trip_type,supplemental
+80379924,note,Does not run during school vacation
+80379924,trip_type,supplemental
+80379926,note,Does not run during school vacation
+80379926,trip_type,supplemental
+80379942,note,Does not run during school vacation
+80379942,trip_type,supplemental
+80380114,note,Does not run during school vacation
+80380114,trip_type,supplemental
+80380158,note,Does not run during school vacation
+80380158,trip_type,supplemental
+80380236,note,Does not run during school vacation
+80380236,trip_type,supplemental
+80380245,note,Does not run during school vacation
+80380245,trip_type,supplemental
+80380379,note,Does not run during school vacation
+80380379,trip_type,supplemental
+80380501,note,Does not run during school vacation
+80380501,trip_type,supplemental
+80380503,note,Does not run during school vacation
+80380503,trip_type,supplemental
+80380776,note,Does not run during school vacation
+80380776,trip_type,supplemental
+80380879,note,Waits at Ashmont for last Red Line train
+80380879,trip_type,wait
+80380884,note,Waits at Kenmore for last Green Line train
+80380884,trip_type,wait
+80381648,note,Waits at Harvard Sq @ Garden St - Dawes Island for last Red Line train
+80381648,trip_type,wait
+80381789,note,Does not run during school vacation
+80381789,trip_type,supplemental
+80382229,note,Does not run during school vacation
+80382229,trip_type,supplemental
+80382230,note,Does not run during school vacation
+80382230,trip_type,supplemental
+80382232,note,Does not run during school vacation
+80382232,trip_type,supplemental
+80382233,note,Does not run during school vacation
+80382233,trip_type,supplemental
+80383530,note,Does not run during school vacation
+80383530,trip_type,supplemental
+80383603,note,Does not run during school vacation
+80383603,trip_type,supplemental
+80383833,note,Does not run during school vacation
+80383833,trip_type,supplemental
+80383914,note,Does not run during school vacation
+80383914,trip_type,supplemental
+80383915,note,Does not run during school vacation
+80383915,trip_type,supplemental
+80383957,note,Does not run during school vacation
+80383957,trip_type,supplemental
+80383963,note,Does not run during school vacation
+80383963,trip_type,supplemental
+80383964,note,Does not run during school vacation
+80383964,trip_type,supplemental
+80383965,note,Does not run during school vacation
+80383965,trip_type,supplemental
+80383968,note,Does not run during school vacation
+80383968,trip_type,supplemental
+80384136,note,Does not run during school vacation
+80384136,trip_type,supplemental
+80384194,note,Waits at Ruggles for last Orange Line train
+80384194,trip_type,wait
+80384279,note,Does not run during school vacation
+80384279,trip_type,supplemental
+80384411,note,Does not run during school vacation
+80384411,trip_type,supplemental
+80384413,note,Does not run during school vacation
+80384413,trip_type,supplemental
+80384429,note,Does not run during school vacation
+80384429,trip_type,supplemental
+80384598,note,Waits at Boylston St @ Dartmouth St for last Green Line train
+80384598,trip_type,wait
+80384601,note,Does not run during school vacation
+80384601,trip_type,supplemental
+80384645,note,Does not run during school vacation
+80384645,trip_type,supplemental
+80384723,note,Does not run during school vacation
+80384723,trip_type,supplemental
+80384732,note,Does not run during school vacation
+80384732,trip_type,supplemental
+80384795,note,Waits at Green St @ Magazine St for last Red Line train
+80384795,trip_type,wait
+80384867,note,Does not run during school vacation
+80384867,trip_type,supplemental
+80384989,note,Does not run during school vacation
+80384989,trip_type,supplemental
+80384991,note,Does not run during school vacation
+80384991,trip_type,supplemental
+80385264,note,Does not run during school vacation
+80385264,trip_type,supplemental
+80385442,note,Waits at Ruggles for last Orange Line train
+80385442,trip_type,wait
+80385532,note,Waits at Ruggles for last Orange Line train
+80385532,trip_type,wait
+80386129,note,Waits at Harvard Sq @ Garden St - Dawes Island for last Red Line train
+80386129,trip_type,wait
+80386273,note,Does not run during school vacation
+80386273,trip_type,supplemental
+80386712,note,Does not run during school vacation
+80386712,trip_type,supplemental
+80386713,note,Does not run during school vacation
+80386713,trip_type,supplemental
+80386715,note,Does not run during school vacation
+80386715,trip_type,supplemental
+80386716,note,Does not run during school vacation
+80386716,trip_type,supplemental
+80390773,note,Waits at Ashmont for last Red Line train
+80390773,trip_type,wait
+80390778,note,Waits at Kenmore for last Green Line train
+80390778,trip_type,wait
+80391254,note,Waits at Harvard Sq @ Garden St - Dawes Island for last Red Line train
+80391254,trip_type,wait
+80393108,note,Waits at Ruggles for last Orange Line train
+80393108,trip_type,wait
+80393241,note,Waits at Boylston St @ Dartmouth St for last Green Line train
+80393241,trip_type,wait
+80393403,note,Waits at Green St @ Magazine St for last Red Line train
+80393403,trip_type,wait
+80393830,note,Waits at Ruggles for last Orange Line train
+80393830,trip_type,wait
+80393918,note,Waits at Ruggles for last Orange Line train
+80393918,trip_type,wait
+80394253,note,Waits at Harvard Sq @ Garden St - Dawes Island for last Red Line train
+80394253,trip_type,wait
+80395581,note,Waits at Ruggles for last Orange Line train
+80395581,trip_type,wait
+80395708,note,Waits at W Broadway @ Broadway Station for last Red Line train
+80395708,trip_type,wait
+80395805,note,Waits at W Broadway @ Broadway Station for last Red Line train
+80395805,trip_type,wait
+80395835,note,Waits at Ruggles for last Orange Line train
+80395835,trip_type,wait
+80395870,note,Waits at Green St @ Magazine St for last Red Line train
+80395870,trip_type,wait
+80395874,note,Waits at Ruggles for last Orange Line train
+80395874,trip_type,wait
+80395971,note,Waits at Boylston St @ Dartmouth St for last Green Line train
+80395971,trip_type,wait
+80396141,note,Waits at Harvard Sq @ Garden St - Dawes Island for last Red Line train
+80396141,trip_type,wait
+80401705,note,Waits at Ashmont for last Red Line train
+80401705,trip_type,wait
+80401710,note,Waits at Kenmore for last Green Line train
+80401710,trip_type,wait
+80402180,note,Waits at Harvard Sq @ Garden St - Dawes Island for last Red Line train
+80402180,trip_type,wait
+80615871,note,Waits at Malden Center for last Orange Line train
+80615871,trip_type,wait
+80615880,note,Waits at Airport for last Blue Line train
+80615880,trip_type,wait
+80616261,note,Waits at Wellington for last Orange Line train
+80616261,trip_type,wait
+80616611,note,Waits at Wellington for last Orange Line train
+80616611,trip_type,wait
+80624141,note,Does not run during school vacation
+80624141,trip_type,supplemental
+80624172,note,Does not run during school vacation
+80624172,trip_type,supplemental
+80624173,note,Does not run during school vacation
+80624173,trip_type,supplemental
+80624197,note,Does not run during school vacation
+80624197,trip_type,supplemental
+80624220,note,Does not run during school vacation
+80624220,trip_type,supplemental
+80624363,note,Does not run during school vacation
+80624363,trip_type,supplemental
+80624446,note,Does not run during school vacation
+80624446,trip_type,supplemental
+80624447,note,Does not run during school vacation
+80624447,trip_type,supplemental
+80624448,note,Does not run during school vacation
+80624448,trip_type,supplemental
+80624449,note,Does not run during school vacation
+80624449,trip_type,supplemental
+80624939,note,Does not run during school vacation
+80624939,trip_type,supplemental
+80624940,note,Does not run during school vacation
+80624940,trip_type,supplemental
+80624941,note,Does not run during school vacation
+80624941,trip_type,supplemental
+80624942,note,Does not run during school vacation
+80624942,trip_type,supplemental
+80624943,note,Does not run during school vacation
+80624943,trip_type,supplemental
+80624944,note,Does not run during school vacation
+80624944,trip_type,supplemental
+80624945,note,Does not run during school vacation
+80624945,trip_type,supplemental
+80624954,note,Does not run during school vacation
+80624954,trip_type,supplemental
+80624955,note,Does not run during school vacation
+80624955,trip_type,supplemental
+80624956,note,Does not run during school vacation
+80624956,trip_type,supplemental
+80625010,note,Does not run during school vacation
+80625010,trip_type,supplemental
+80625125,note,Does not run during school vacation
+80625125,trip_type,supplemental
+80626234,note,Does not run during school vacation
+80626234,trip_type,supplemental
+80626397,note,Does not run during school vacation
+80626397,trip_type,supplemental
+80627503,note,Does not run during school vacation
+80627503,trip_type,supplemental
+80628443,note,Does not run during school vacation
+80628443,trip_type,supplemental
+80629118,note,Waits at Wellington for last Orange Line train
+80629118,trip_type,wait
+80637142,note,Does not run during school vacation
+80637142,trip_type,supplemental
+80637962,note,Does not run during school vacation
+80637962,trip_type,supplemental
+80637963,note,Waits at Ruggles for last Orange Line train
+80637963,trip_type,wait
+80637968,note,Does not run during school vacation
+80637968,trip_type,supplemental
+80637974,note,Waits at Mattapan for last Mattapan Line train
+80637974,trip_type,wait
+80638082,note,Does not run during school vacation
+80638082,trip_type,supplemental
+80638682,note,Waits at South Station for last Red Line train
+80638682,trip_type,wait
+80638687,note,Waits at South Station for last Red Line train
+80638687,trip_type,wait
+80638694,note,Waits at Temple Pl @ Washington St for last Red Line and Orange Line trains
+80638694,trip_type,wait
+80640933,note,Does not run during school vacation
+80640933,trip_type,supplemental
+80641006,note,Waits at Back Bay for last Orange Line train
+80641006,trip_type,wait
+80641432,note,Waits at Temple Pl @ Washington St for last Red Line and Orange Line trains
+80641432,trip_type,wait
+80641750,note,Does not run during school vacation
+80641750,trip_type,supplemental
+80641755,note,Does not run during school vacation
+80641755,trip_type,supplemental
+80641869,note,Does not run during school vacation
+80641869,trip_type,supplemental
+80641961,note,Waits at South Station for last Red Line train
+80641961,trip_type,wait
+80642389,note,Waits at South Station for last Red Line train
+80642389,trip_type,wait
+80645455,note,Waits at Surface Rd @ Hanover St for last Orange Line and Green Line trains
+80645455,trip_type,wait
+80645498,note,Waits at Wellington for last Orange Line train
+80645498,trip_type,wait
+80647571,note,Does not run during school vacation
+80647571,trip_type,supplemental
+80648224,note,Does not run during school vacation
+80648224,trip_type,supplemental
+80648477,note,Waits at Airport for last Blue Line train
+80648477,trip_type,wait
+80648489,note,Waits at Malden Center for last Orange Line train
+80648489,trip_type,wait
+80648660,note,Waits at Wellington for last Orange Line train
+80648660,trip_type,wait
+80648995,note,Waits at Sullivan Square for last Orange Line train
+80648995,trip_type,wait
+80692614,note,Waits at Orient Heights for last Blue Line train
+80692614,trip_type,wait
+80692767,note,Waits at Forest Hills for last Orange Line train
+80692767,trip_type,wait
+80693224,note,Does not run during school vacation
+80693224,trip_type,supplemental
+80693226,note,Does not run during school vacation
+80693226,trip_type,supplemental
+80693232,note,Does not run during school vacation
+80693232,trip_type,supplemental
+80693233,note,Does not run during school vacation
+80693233,trip_type,supplemental
+80693234,note,Does not run during school vacation
+80693234,trip_type,supplemental
+80693300,note,Waits at Forest Hills for last Orange Line train
+80693300,trip_type,wait
+80693511,note,Does not run during school vacation
+80693511,trip_type,supplemental
+80693601,note,Does not run during school vacation
+80693601,trip_type,supplemental
+80693614,note,Waits at Andrew for last Red Line train
+80693614,trip_type,wait
+80693909,note,Waits at Forest Hills for last Orange Line train
+80693909,trip_type,wait
+80694042,note,Does not run during school vacation
+80694042,trip_type,supplemental
+80694096,note,Does not run during school vacation
+80694096,trip_type,supplemental
+80694098,note,Does not run during school vacation
+80694098,trip_type,supplemental
+80694099,note,Does not run during school vacation
+80694099,trip_type,supplemental
+80694100,note,Does not run during school vacation
+80694100,trip_type,supplemental
+80694101,note,Does not run during school vacation
+80694101,trip_type,supplemental
+80694102,note,Does not run during school vacation
+80694102,trip_type,supplemental
+80694104,note,Does not run during school vacation
+80694104,trip_type,supplemental
+80694105,note,Does not run during school vacation
+80694105,trip_type,supplemental
+80694251,note,Waits at Forest Hills for last Orange Line train
+80694251,trip_type,wait
+80694395,note,Does not run during school vacation
+80694395,trip_type,supplemental
+80694396,note,Does not run during school vacation
+80694396,trip_type,supplemental
+80694410,note,Does not run during school vacation
+80694410,trip_type,supplemental
+80695828,note,Does not run during school vacation
+80695828,trip_type,supplemental
+80695830,note,Does not run during school vacation
+80695830,trip_type,supplemental
+80695836,note,Does not run during school vacation
+80695836,trip_type,supplemental
+80695837,note,Does not run during school vacation
+80695837,trip_type,supplemental
+80695838,note,Does not run during school vacation
+80695838,trip_type,supplemental
+80696115,note,Does not run during school vacation
+80696115,trip_type,supplemental
+80696205,note,Does not run during school vacation
+80696205,trip_type,supplemental
+80696646,note,Does not run during school vacation
+80696646,trip_type,supplemental
+80696700,note,Does not run during school vacation
+80696700,trip_type,supplemental
+80696702,note,Does not run during school vacation
+80696702,trip_type,supplemental
+80696703,note,Does not run during school vacation
+80696703,trip_type,supplemental
+80696704,note,Does not run during school vacation
+80696704,trip_type,supplemental
+80696705,note,Does not run during school vacation
+80696705,trip_type,supplemental
+80696706,note,Does not run during school vacation
+80696706,trip_type,supplemental
+80696708,note,Does not run during school vacation
+80696708,trip_type,supplemental
+80696709,note,Does not run during school vacation
+80696709,trip_type,supplemental
+80696999,note,Does not run during school vacation
+80696999,trip_type,supplemental
+80697000,note,Does not run during school vacation
+80697000,trip_type,supplemental
+80697014,note,Does not run during school vacation
+80697014,trip_type,supplemental
+80699743,note,Waits at Forest Hills for last Orange Line train
+80699743,trip_type,wait
+80700051,note,Waits at Forest Hills for last Orange Line train
+80700051,trip_type,wait
+80700399,note,Waits at Forest Hills for last Orange Line train
+80700399,trip_type,wait
+80700521,note,Waits at Forest Hills for last Orange Line train
+80700521,trip_type,wait
+80700765,note,Waits at Forest Hills for last Orange Line train
+80700765,trip_type,wait
+80701406,note,Waits at Forest Hills for last Orange Line train
+80701406,trip_type,wait
+80701928,note,Waits at Forest Hills for last Orange Line train
+80701928,trip_type,wait
+80702237,note,Waits at Andrew for last Red Line train
+80702237,trip_type,wait
+80702530,note,Waits at Forest Hills for last Orange Line train
+80702530,trip_type,wait
+80702858,note,Waits at Forest Hills for last Orange Line train
+80702858,trip_type,wait
+80706627,note,Waits at Harvard for last Red Line train
+80706627,trip_type,wait
+80706757,note,Waits at Western Ave @ Green St for last Red Line train
+80706757,trip_type,wait
+80707284,note,Waits at Carl Barron Plaza - Central Square for last Red Line train
+80707284,trip_type,wait
+80709799,note,Does not run during school vacation
+80709799,trip_type,supplemental
+80709854,note,Does not run during school vacation
+80709854,trip_type,supplemental
+80710083,note,Does not run during school vacation
+80710083,trip_type,supplemental
+80710140,note,Does not run during school vacation
+80710140,trip_type,supplemental
+80710167,note,Does not run during school vacation
+80710167,trip_type,supplemental
+80710496,note,Does not run during school vacation
+80710496,trip_type,supplemental
+80710533,note,Waits at Harvard for last Red Line train
+80710533,trip_type,wait
+80710926,note,Does not run during school vacation
+80710926,trip_type,supplemental
+80710927,note,Does not run during school vacation
+80710927,trip_type,supplemental
+80711108,note,Does not run during school vacation
+80711108,trip_type,supplemental
+80713858,note,Does not run during school vacation
+80713858,trip_type,supplemental
+80713913,note,Does not run during school vacation
+80713913,trip_type,supplemental
+80714142,note,Does not run during school vacation
+80714142,trip_type,supplemental
+80714199,note,Does not run during school vacation
+80714199,trip_type,supplemental
+80714226,note,Does not run during school vacation
+80714226,trip_type,supplemental
+80714555,note,Does not run during school vacation
+80714555,trip_type,supplemental
+80714985,note,Does not run during school vacation
+80714985,trip_type,supplemental
+80714986,note,Does not run during school vacation
+80714986,trip_type,supplemental
+80715167,note,Does not run during school vacation
+80715167,trip_type,supplemental
+80741432,note,Does not run during school vacation
+80741432,trip_type,supplemental
+80741435,note,Does not run during school vacation
+80741435,trip_type,supplemental
+80741467,note,Does not run during school vacation
+80741467,trip_type,supplemental
+80741470,note,Does not run during school vacation
+80741470,trip_type,supplemental
+80741571,note,Does not run during school vacation
+80741571,trip_type,supplemental
+80741572,note,Does not run during school vacation
+80741572,trip_type,supplemental
+80741574,note,Does not run during school vacation
+80741574,trip_type,supplemental
+80741575,note,Does not run during school vacation
+80741575,trip_type,supplemental
+80741576,note,Does not run during school vacation
+80741576,trip_type,supplemental
+80741589,note,Does not run during school vacation
+80741589,trip_type,supplemental
+80741591,note,Does not run during school vacation
+80741591,trip_type,supplemental
+80741606,note,Does not run during school vacation
+80741606,trip_type,supplemental
+80741607,note,Does not run during school vacation
+80741607,trip_type,supplemental
+80741608,note,Does not run during school vacation
+80741608,trip_type,supplemental
+80741791,note,Does not run during school vacation
+80741791,trip_type,supplemental
+80741806,note,Does not run during school vacation
+80741806,trip_type,supplemental
+80741867,note,Does not run during school vacation
+80741867,trip_type,supplemental
+80741924,note,Does not run during school vacation
+80741924,trip_type,supplemental
+80745490,note,Waits at Maverick for last Blue Line train
+80745490,trip_type,wait
+80745724,note,Does not run during school vacation
+80745724,trip_type,supplemental
+80745727,note,Does not run during school vacation
+80745727,trip_type,supplemental
+80745737,note,Waits at Wonderland for last Blue Line train
+80745737,trip_type,wait
+80745745,note,Waits at Congress St @ Haymarket Sta for last Orange Line and Green Line trains
+80745745,trip_type,wait
+80745759,note,Does not run during school vacation
+80745759,trip_type,supplemental
+80745762,note,Does not run during school vacation
+80745762,trip_type,supplemental
+80745871,note,Does not run during school vacation
+80745871,trip_type,supplemental
+80745872,note,Does not run during school vacation
+80745872,trip_type,supplemental
+80745874,note,Does not run during school vacation
+80745874,trip_type,supplemental
+80745875,note,Does not run during school vacation
+80745875,trip_type,supplemental
+80745876,note,Does not run during school vacation
+80745876,trip_type,supplemental
+80745889,note,Does not run during school vacation
+80745889,trip_type,supplemental
+80745891,note,Does not run during school vacation
+80745891,trip_type,supplemental
+80745906,note,Does not run during school vacation
+80745906,trip_type,supplemental
+80745907,note,Does not run during school vacation
+80745907,trip_type,supplemental
+80745908,note,Does not run during school vacation
+80745908,trip_type,supplemental
+80745909,note,Does not run during school vacation
+80745909,trip_type,supplemental
+80746092,note,Does not run during school vacation
+80746092,trip_type,supplemental
+80746107,note,Does not run during school vacation
+80746107,trip_type,supplemental
+80746170,note,Does not run during school vacation
+80746170,trip_type,supplemental
+80748662,note,Waits at Maverick for last Blue Line train
+80748662,trip_type,wait
+80748907,note,Waits at Wonderland for last Blue Line train
+80748907,trip_type,wait
+80748914,note,Waits at Congress St @ Haymarket Sta for last Orange Line and Green Line trains
+80748914,trip_type,wait
+80750451,note,Waits at Maverick for last Blue Line train
+80750451,trip_type,wait
+80755055,note,Waits at Maverick for last Blue Line train
+80755055,trip_type,wait
+80755669,note,Waits at Wonderland for last Blue Line train
+80755669,trip_type,wait
+80756128,note,Waits at Maverick for last Blue Line train
+80756128,trip_type,wait
+80760552,note,Waits at Wellington for last Orange Line train
+80760552,trip_type,wait
+80763844,note,Waits at Airport for last Blue Line train
+80763844,trip_type,wait
+80763856,note,Waits at Malden Center for last Orange Line train
+80763856,trip_type,wait
+80764027,note,Waits at Wellington for last Orange Line train
+80764027,trip_type,wait
+80764358,note,Waits at Sullivan Square for last Orange Line train
+80764358,trip_type,wait
+80768605,note,Waits at Temple Pl @ Washington St for last Red Line and Orange Line trains
+80768605,trip_type,wait
+80772390,note,Waits at Harvard for last Red Line train
+80772390,trip_type,wait
+80772620,note,Waits at Western Ave @ Green St for last Red Line train
+80772620,trip_type,wait
+80772906,note,Waits at South Station for last Red Line train
+80772906,trip_type,wait
+80773317,note,Waits at Back Bay for last Orange Line train
+80773317,trip_type,wait
+80773647,note,Waits at Carl Barron Plaza - Central Square for last Red Line train
+80773647,trip_type,wait
+80774305,note,Waits at South Station for last Red Line train
+80774305,trip_type,wait
+80774643,note,Waits at Mattapan for last Mattapan Line train
+80774643,trip_type,wait
+80774741,note,Waits at Ruggles for last Orange Line train
+80774741,trip_type,wait
+80781083,note,Waits at Harvard for last Red Line train
+80781083,trip_type,wait
+80787829,note,Waits at Wellington for last Orange Line train
+80787829,trip_type,wait
+80793770,note,Waits at Temple Pl @ Washington St for last Red Line and Orange Line trains
+80793770,trip_type,wait
+80793906,note,Waits at South Station for last Red Line train
+80793906,trip_type,wait
+80794160,note,Waits at Back Bay for last Orange Line train
+80794160,trip_type,wait
+80794626,note,Waits at South Station for last Red Line train
+80794626,trip_type,wait
+80800279,note,Waits at Surface Rd @ Hanover St for last Orange Line and Green Line trains
+80800279,trip_type,wait
+80834439,note,Waits at Harvard for last Red Line train
+80834439,trip_type,wait
+80835999,note,Waits at Back Bay for last Orange Line train
+80835999,trip_type,wait
+80837022,note,Waits at South Station for last Red Line train
+80837022,trip_type,wait
+80837118,note,Waits at South Station for last Red Line train
+80837118,trip_type,wait
+80837233,note,Waits at Temple Pl @ Washington St for last Red Line and Orange Line trains
+80837233,trip_type,wait
+80837425,note,Waits at Mattapan for last Mattapan Line train
+80837425,trip_type,wait
+80837523,note,Waits at Ruggles for last Orange Line train
+80837523,trip_type,wait
+80872989,note,Waits at Back Bay for last Orange Line train
+80872989,trip_type,wait
+80873415,note,Waits at Temple Pl @ Washington St for last Red Line and Orange Line trains
+80873415,trip_type,wait
+80873735,note,Does not run during school vacation
+80873735,trip_type,supplemental
+80873849,note,Does not run during school vacation
+80873849,trip_type,supplemental
+80873941,note,Waits at South Station for last Red Line train
+80873941,trip_type,wait
+80874369,note,Waits at South Station for last Red Line train
+80874369,trip_type,wait
+80885108,note,Waits at Ruggles for last Orange Line train
+80885108,trip_type,wait
+80885117,note,Waits at Mattapan for last Mattapan Line train
+80885117,trip_type,wait
+80885818,note,Waits at Back Bay for last Orange Line train
+80885818,trip_type,wait
+80885824,note,Waits at South Station for last Red Line train
+80885824,trip_type,wait
+80885827,note,Waits at South Station for last Red Line train
+80885827,trip_type,wait
+80885834,note,Waits at Temple Pl @ Washington St for last Red Line and Orange Line trains
+80885834,trip_type,wait
+80885877,note,Does not run during school vacation
+80885877,trip_type,supplemental
+80885884,note,Does not run during school vacation
+80885884,trip_type,supplemental
+80887099,note,Waits at Ruggles for last Orange Line train
+80887099,trip_type,wait
+80887108,note,Waits at Mattapan for last Mattapan Line train
+80887108,trip_type,wait
+80887809,note,Waits at Back Bay for last Orange Line train
+80887809,trip_type,wait
+80887815,note,Waits at South Station for last Red Line train
+80887815,trip_type,wait
+80887818,note,Waits at South Station for last Red Line train
+80887818,trip_type,wait
+80887825,note,Waits at Temple Pl @ Washington St for last Red Line and Orange Line trains
+80887825,trip_type,wait
+80887868,note,Does not run during school vacation
+80887868,trip_type,supplemental
+80887875,note,Does not run during school vacation
+80887875,trip_type,supplemental
+80896873,note,Waits at Orient Heights for last Blue Line train
+80896873,trip_type,wait
+80917598,note,Waits at one or more stops for connections
+80917598,trip_type,wait
+80918133,note,Waits at South Station for last Red Line train
+80918133,trip_type,wait
+80918145,note,Waits at Temple Pl @ Washington St for last Red Line and Orange Line trains
+80918145,trip_type,wait
+80918162,note,Waits at South Station for last Red Line train
+80918162,trip_type,wait
+80918363,note,Waits at Back Bay for last Orange Line train
+80918363,trip_type,wait
+80935378,note,Does not run during school vacation
+80935378,trip_type,supplemental
+80935380,note,Does not run during school vacation
+80935380,trip_type,supplemental
+80935550,note,Does not run during school vacation
+80935550,trip_type,supplemental
+80935556,note,Does not run during school vacation
+80935556,trip_type,supplemental
+80935647,note,Does not run during school vacation
+80935647,trip_type,supplemental
+80935661,note,Does not run during school vacation
+80935661,trip_type,supplemental
+80935742,note,Does not run during school vacation
+80935742,trip_type,supplemental
+80935831,note,Does not run during school vacation
+80935831,trip_type,supplemental
+80935897,note,Does not run during school vacation
+80935897,trip_type,supplemental
+80936213,note,Does not run during school vacation
+80936213,trip_type,supplemental
+80936217,note,Does not run during school vacation
+80936217,trip_type,supplemental
+80936218,note,Does not run during school vacation
+80936218,trip_type,supplemental
+80936219,note,Does not run during school vacation
+80936219,trip_type,supplemental
+80936362,note,Does not run during school vacation
+80936362,trip_type,supplemental
+80936363,note,Does not run during school vacation
+80936363,trip_type,supplemental
+80958564,note,Does not run during school vacation
+80958564,trip_type,supplemental
+80958566,note,Does not run during school vacation
+80958566,trip_type,supplemental
+80958711,note,Waits at Fields Corner for last Red Line train
+80958711,trip_type,wait
+80958736,note,Does not run during school vacation
+80958736,trip_type,supplemental
+80958742,note,Does not run during school vacation
+80958742,trip_type,supplemental
+80958833,note,Does not run during school vacation
+80958833,trip_type,supplemental
+80958847,note,Does not run during school vacation
+80958847,trip_type,supplemental
+80958928,note,Does not run during school vacation
+80958928,trip_type,supplemental
+80959017,note,Does not run during school vacation
+80959017,trip_type,supplemental
+80959083,note,Does not run during school vacation
+80959083,trip_type,supplemental
+80959131,note,Waits at Ashmont for last Red Line train
+80959131,trip_type,wait
+80959218,note,Waits at Mattapan for last Mattapan Line train
+80959218,note,Waits at Ashmont for last Red Line train
+80959218,trip_type,wait
+80959231,note,Waits at Ashmont for last Red Line train
+80959231,trip_type,wait
+80959399,note,Does not run during school vacation
+80959399,trip_type,supplemental
+80959403,note,Does not run during school vacation
+80959403,trip_type,supplemental
+80959404,note,Does not run during school vacation
+80959404,trip_type,supplemental
+80959405,note,Does not run during school vacation
+80959405,trip_type,supplemental
+80959503,note,Waits at Quincy Center for last Red Line train
+80959503,trip_type,wait
+80959548,note,Does not run during school vacation
+80959548,trip_type,supplemental
+80959549,note,Does not run during school vacation
+80959549,trip_type,supplemental
+80970243,note,Waits at Fields Corner for last Red Line train
+80970243,trip_type,wait
+80970656,note,Waits at Ashmont for last Red Line train
+80970656,trip_type,wait
+80970743,note,Waits at Mattapan for last Mattapan Line train
+80970743,note,Waits at Ashmont for last Red Line train
+80970743,trip_type,wait
+80970756,note,Waits at Ashmont for last Red Line train
+80970756,trip_type,wait
+80971024,note,Waits at Quincy Center for last Red Line train
+80971024,trip_type,wait
+80974922,note,Waits at Fields Corner for last Red Line train
+80974922,trip_type,wait
+80975479,note,Waits at Quincy Center for last Red Line train
+80975479,trip_type,wait
+80994138,note,Waits at Orient Heights for last Blue Line train
+80994138,trip_type,wait
+80994275,note,Waits at Orient Heights for last Blue Line train
+80994275,trip_type,wait
+CP16Dec3-888965-6030,note,Waits at Readville for Train 7132
+CP16Dec3-888965-6030,trip_type,wait
+CP16Dec3-888929-6332,note,Waits at Readville for Train 7046
+CP16Dec3-888929-6332,trip_type,wait
+CP16Dec3-888942-6042,note,Waits at Readville for Train 7050
+CP16Dec3-888942-6042,trip_type,wait
+CP16Dec3-888963-6304,note,Waits at Readville for Train 7104
+CP16Dec3-888963-6304,trip_type,wait
+CP16Dec3-888639-8323,note,Waits at Braintree for Train 8031
+CP16Dec3-888639-8323,trip_type,wait
+CP16Dec3-888515-8177,note,Waits at East Taunton for Train 8027
+CP16Dec3-888515-8177,trip_type,wait
+CP16Dec3-888579-8059,note,Waits at East Taunton for Train 8109
+CP16Dec3-888579-8059,trip_type,wait
+CP16Dec3-888852-8075,note,Waits at East Taunton for Train 8125
+CP16Dec3-888852-8075,trip_type,wait
+CP16Dec3-888519-8055,note,Waits at East Taunton for Train 8105
+CP16Dec3-888519-8055,trip_type,wait
+CP16Dec3-888522-8053,note,Waits at East Taunton for Train 8103
+CP16Dec3-888522-8053,trip_type,wait
+CP16Dec3-888553-8051,note,Waits at East Taunton for Train 8101
+CP16Dec3-888553-8051,trip_type,wait
+CP16Dec3-888620-8163,note,Waits at East Taunton for Train 8013
+CP16Dec3-888620-8163,trip_type,wait
+CP16Dec3-888503-8057,note,Waits at East Taunton for Train 8107
+CP16Dec3-888503-8057,trip_type,wait
+CP16Dec3-888492-8061,note,Waits at East Taunton for Train 8111
+CP16Dec3-888492-8061,trip_type,wait
+CP16Dec3-888471-8173,note,Waits at East Taunton for Train 8023
+CP16Dec3-888471-8173,trip_type,wait
+CP16Dec3-888557-8065,note,Waits at East Taunton for Train 8115
+CP16Dec3-888557-8065,trip_type,wait
+CP16Dec3-888635-8171,note,Waits at East Taunton for Train 8021
+CP16Dec3-888635-8171,trip_type,wait
+CP16Dec3-888632-8130,note,Waits at East Taunton for Train 8080
+CP16Dec3-888632-8130,trip_type,wait
+CP16Dec3-888576-8022,note,Waits at East Taunton for Train 8172
+CP16Dec3-888576-8022,trip_type,wait
+CP16Dec3-888850-8032,note,Waits at East Taunton for Train 8182
+CP16Dec3-888850-8032,trip_type,wait
+CP16Dec3-888558-8014,note,Waits at East Taunton for Train 8164
+CP16Dec3-888558-8014,trip_type,wait
+CP16Dec3-888517-8018,note,Waits at East Taunton for Train 8168
+CP16Dec3-888517-8018,trip_type,wait
+CP16Dec3-888499-8016,note,Waits at East Taunton for Train 8166
+CP16Dec3-888499-8016,trip_type,wait
+CP16Dec3-888619-8010,note,Waits at East Taunton for Train 8160
+CP16Dec3-888619-8010,trip_type,wait
+CP16Dec3-888613-8126,note,Waits at East Taunton for Train 8076
+CP16Dec3-888613-8126,trip_type,wait
+CP16Dec3-888486-8020,note,Waits at East Taunton for Train 8170
+CP16Dec3-888486-8020,trip_type,wait
+CP16Dec3-888606-8108,note,Waits at East Taunton for Train 8058
+CP16Dec3-888606-8108,trip_type,wait
+CP16Dec3-888573-8006,note,Waits at East Taunton for Train 8156
+CP16Dec3-888573-8006,trip_type,wait
+CP16Dec3-888488-8024,note,Waits at East Taunton for Train 8174
+CP16Dec3-888488-8024,trip_type,wait
+CP16Dec3-888560-8028,note,Waits at East Taunton for Train 8178
+CP16Dec3-888560-8028,trip_type,wait
+CP16Dec3-888650-7139,note,Waits at Readville for Train 6037
+CP16Dec3-888650-7139,trip_type,wait
+CP16Dec3-888862-7043,note,Waits at Readville for Train 6041
+CP16Dec3-888862-7043,trip_type,wait
+CP16Dec3-888757-7135,note,Waits at Readville for Train 6033
+CP16Dec3-888757-7135,trip_type,wait
+CP16Dec3-888725-6431,note,Waits at Forest Hills for Train 6039
+CP16Dec3-888725-6431,trip_type,wait
+CP16Dec3-888724-6433,note,Waits at Forest Hills for Train 6041
+CP16Dec3-888724-6433,trip_type,wait
+CP16Dec3-888881-5031,note,Waits at West Natick for Train 5309
+CP16Dec3-888881-5031,trip_type,wait
+CP16Dec3-888792-5029,note,Waits at West Natick for Train 5307
+CP16Dec3-888792-5029,trip_type,wait
+CP16Dec3-888840-5033,note,Waits at West Natick for Train 5311
+CP16Dec3-888840-5033,trip_type,wait
+CP16Dec3-888649-5027,note,Waits at West Natick for Train 5305
+CP16Dec3-888649-5027,trip_type,wait
+CP16Dec3-889467-5302,note,Waits at West Natick for Train 5006
+CP16Dec3-889467-5302,trip_type,wait
+CP16Dec3-889468-5304,note,Waits at West Natick for Train 5008
+CP16Dec3-889468-5304,trip_type,wait
+CP16Dec3-889469-5306,note,Waits at West Natick for Train 5010
+CP16Dec3-889469-5306,trip_type,wait
+CP16Dec3-888678-5007,note,Waits at Framingham for Train 5301
+CP16Dec3-888678-5007,trip_type,wait
+CP16Dec3-888842-5009,note,Waits at Framingham for Train 5303
+CP16Dec3-888842-5009,trip_type,wait
+CP16Dec3-889471-5308,note,Waits at Framingham for Train 5030
+CP16Dec3-889471-5308,trip_type,wait
+CP16Dec3-889472-5310,note,Waits at Framingham for Train 5032
+CP16Dec3-889472-5310,trip_type,wait
+CP16Dec3-889469-5306,note,Waits at Framingham for Train 5012
+CP16Dec3-889469-5306,trip_type,wait
+CP16Dec4-888414-6030,note,Waits at Readville for Train 7132
+CP16Dec4-888414-6030,trip_type,wait
+CP16Dec4-888378-6332,note,Waits at Readville for Train 7046
+CP16Dec4-888378-6332,trip_type,wait
+CP16Dec4-888391-6042,note,Waits at Readville for Train 7050
+CP16Dec4-888391-6042,trip_type,wait
+CP16Dec4-888412-6304,note,Waits at Readville for Train 7104
+CP16Dec4-888412-6304,trip_type,wait
+CP16Dec4-888088-8323,note,Waits at Braintree for Train 8031
+CP16Dec4-888088-8323,trip_type,wait
+CP16Dec4-887964-8177,note,Waits at East Taunton for Train 8027
+CP16Dec4-887964-8177,trip_type,wait
+CP16Dec4-888028-8059,note,Waits at East Taunton for Train 8109
+CP16Dec4-888028-8059,trip_type,wait
+CP16Dec4-888301-8075,note,Waits at East Taunton for Train 8125
+CP16Dec4-888301-8075,trip_type,wait
+CP16Dec4-887968-8055,note,Waits at East Taunton for Train 8105
+CP16Dec4-887968-8055,trip_type,wait
+CP16Dec4-887971-8053,note,Waits at East Taunton for Train 8103
+CP16Dec4-887971-8053,trip_type,wait
+CP16Dec4-888002-8051,note,Waits at East Taunton for Train 8101
+CP16Dec4-888002-8051,trip_type,wait
+CP16Dec4-888069-8163,note,Waits at East Taunton for Train 8013
+CP16Dec4-888069-8163,trip_type,wait
+CP16Dec4-887952-8057,note,Waits at East Taunton for Train 8107
+CP16Dec4-887952-8057,trip_type,wait
+CP16Dec4-887941-8061,note,Waits at East Taunton for Train 8111
+CP16Dec4-887941-8061,trip_type,wait
+CP16Dec4-887920-8173,note,Waits at East Taunton for Train 8023
+CP16Dec4-887920-8173,trip_type,wait
+CP16Dec4-888006-8065,note,Waits at East Taunton for Train 8115
+CP16Dec4-888006-8065,trip_type,wait
+CP16Dec4-888084-8171,note,Waits at East Taunton for Train 8021
+CP16Dec4-888084-8171,trip_type,wait
+CP16Dec4-888081-8130,note,Waits at East Taunton for Train 8080
+CP16Dec4-888081-8130,trip_type,wait
+CP16Dec4-888025-8022,note,Waits at East Taunton for Train 8172
+CP16Dec4-888025-8022,trip_type,wait
+CP16Dec4-888299-8032,note,Waits at East Taunton for Train 8182
+CP16Dec4-888299-8032,trip_type,wait
+CP16Dec4-888007-8014,note,Waits at East Taunton for Train 8164
+CP16Dec4-888007-8014,trip_type,wait
+CP16Dec4-887966-8018,note,Waits at East Taunton for Train 8168
+CP16Dec4-887966-8018,trip_type,wait
+CP16Dec4-887948-8016,note,Waits at East Taunton for Train 8166
+CP16Dec4-887948-8016,trip_type,wait
+CP16Dec4-888068-8010,note,Waits at East Taunton for Train 8160
+CP16Dec4-888068-8010,trip_type,wait
+CP16Dec4-888062-8126,note,Waits at East Taunton for Train 8076
+CP16Dec4-888062-8126,trip_type,wait
+CP16Dec4-887935-8020,note,Waits at East Taunton for Train 8170
+CP16Dec4-887935-8020,trip_type,wait
+CP16Dec4-888055-8108,note,Waits at East Taunton for Train 8058
+CP16Dec4-888055-8108,trip_type,wait
+CP16Dec4-888022-8006,note,Waits at East Taunton for Train 8156
+CP16Dec4-888022-8006,trip_type,wait
+CP16Dec4-887937-8024,note,Waits at East Taunton for Train 8174
+CP16Dec4-887937-8024,trip_type,wait
+CP16Dec4-888009-8028,note,Waits at East Taunton for Train 8178
+CP16Dec4-888009-8028,trip_type,wait
+CP16Dec4-888099-7139,note,Waits at Readville for Train 6037
+CP16Dec4-888099-7139,trip_type,wait
+CP16Dec4-888311-7043,note,Waits at Readville for Train 6041
+CP16Dec4-888311-7043,trip_type,wait
+CP16Dec4-888206-7135,note,Waits at Readville for Train 6033
+CP16Dec4-888206-7135,trip_type,wait
+CP16CutoverWeekend-887893-6508,note,Waits at Readville for Train 7508
+CP16CutoverWeekend-887893-6508,trip_type,wait
+CP16CutoverWeekend-887889-6512,note,Waits at Readville for Train 7512
+CP16CutoverWeekend-887889-6512,trip_type,wait
+CP16CutoverWeekend-887890-6504,note,Waits at Readville for Train 7504
+CP16CutoverWeekend-887890-6504,trip_type,wait
+CP16CutoverWeekend-887888-6502,note,Waits at Readville for Train 7502
+CP16CutoverWeekend-887888-6502,trip_type,wait
+CP16CutoverWeekend-887892-6514,note,Waits at Readville for Train 7514
+CP16CutoverWeekend-887892-6514,trip_type,wait
+CP16CutoverWeekend-887885-6506,note,Waits at Readville for Train 7506
+CP16CutoverWeekend-887885-6506,trip_type,wait
+CP16CutoverWeekend-887887-6516,note,Waits at Readville for Train 7516
+CP16CutoverWeekend-887887-6516,trip_type,wait
+CP16CutoverWeekend-887891-6510,note,Waits at Readville for Train 7510
+CP16CutoverWeekend-887891-6510,trip_type,wait
+CP16CutoverWeekend-887886-6518,note,Waits at Readville for Train 7518
+CP16CutoverWeekend-887886-6518,trip_type,wait
+CP16CutoverWeekend-887894-6520,note,Waits at Readville for Train 7520
+CP16CutoverWeekend-887894-6520,trip_type,wait
+CP16CutoverWeekend-887405-8817,note,Waits at Braintree for Train 8525
+CP16CutoverWeekend-887405-8817,trip_type,wait
+CP16CutoverWeekend-887320-8667,note,Waits at East Taunton for Train 8517
+CP16CutoverWeekend-887320-8667,trip_type,wait
+CP16CutoverWeekend-887295-7503,note,Waits at Readville for Train 6503
+CP16CutoverWeekend-887295-7503,trip_type,wait
+CP16CutoverWeekend-887266-7501,note,Waits at Readville for Train 6501
+CP16CutoverWeekend-887266-7501,trip_type,wait
+CP16CutoverWeekend-887235-7505,note,Waits at Readville for Train 6505
+CP16CutoverWeekend-887235-7505,trip_type,wait
+CP16CutoverWeekend-887241-7509,note,Waits at Readville for Train 6509
+CP16CutoverWeekend-887241-7509,trip_type,wait
+CP16CutoverWeekend-887372-7507,note,Waits at Readville for Train 6507
+CP16CutoverWeekend-887372-7507,trip_type,wait
+CP16CutoverWeekend-887289-7511,note,Waits at Readville for Train 6511
+CP16CutoverWeekend-887289-7511,trip_type,wait
+CP16CutoverWeekend-887278-7513,note,Waits at Readville for Train 6513
+CP16CutoverWeekend-887278-7513,trip_type,wait
+CP16CutoverWeekend-887364-7515,note,Waits at Readville for Train 6515
+CP16CutoverWeekend-887364-7515,trip_type,wait
+CP16CutoverWeekend-887383-7517,note,Waits at Readville for Train 6517
+CP16CutoverWeekend-887383-7517,trip_type,wait
+CP16CutoverWeekend-887402-7519,note,Waits at Readville for Train 6519
+CP16CutoverWeekend-887402-7519,trip_type,wait
+FBTieJobPhase3A-887825-6030,note,Waits at Readville for Train 7132
+FBTieJobPhase3A-887825-6030,trip_type,wait
+FBTieJobPhase3A-887789-6332,note,Waits at Readville for Train 7046
+FBTieJobPhase3A-887789-6332,trip_type,wait
+FBTieJobPhase3A-887802-6042,note,Waits at Readville for Train 7050
+FBTieJobPhase3A-887802-6042,trip_type,wait
+FBTieJobPhase3A-887823-6304,note,Waits at Readville for Train 7104
+FBTieJobPhase3A-887823-6304,trip_type,wait
+FBTieJobPhase3A-886861-8323,note,Waits at Braintree for Train 8031
+FBTieJobPhase3A-886861-8323,trip_type,wait
+FBTieJobPhase3A-886737-8177,note,Waits at East Taunton for Train 8027
+FBTieJobPhase3A-886737-8177,trip_type,wait
+FBTieJobPhase3A-886801-8059,note,Waits at East Taunton for Train 8109
+FBTieJobPhase3A-886801-8059,trip_type,wait
+FBTieJobPhase3A-887157-8075,note,Waits at East Taunton for Train 8125
+FBTieJobPhase3A-887157-8075,trip_type,wait
+FBTieJobPhase3A-886741-8055,note,Waits at East Taunton for Train 8105
+FBTieJobPhase3A-886741-8055,trip_type,wait
+FBTieJobPhase3A-886744-8053,note,Waits at East Taunton for Train 8103
+FBTieJobPhase3A-886744-8053,trip_type,wait
+FBTieJobPhase3A-886775-8051,note,Waits at East Taunton for Train 8101
+FBTieJobPhase3A-886775-8051,trip_type,wait
+FBTieJobPhase3A-886842-8163,note,Waits at East Taunton for Train 8013
+FBTieJobPhase3A-886842-8163,trip_type,wait
+FBTieJobPhase3A-886725-8057,note,Waits at East Taunton for Train 8107
+FBTieJobPhase3A-886725-8057,trip_type,wait
+FBTieJobPhase3A-886714-8061,note,Waits at East Taunton for Train 8111
+FBTieJobPhase3A-886714-8061,trip_type,wait
+FBTieJobPhase3A-886692-8173,note,Waits at East Taunton for Train 8023
+FBTieJobPhase3A-886692-8173,trip_type,wait
+FBTieJobPhase3A-886779-8065,note,Waits at East Taunton for Train 8115
+FBTieJobPhase3A-886779-8065,trip_type,wait
+FBTieJobPhase3A-886857-8171,note,Waits at East Taunton for Train 8021
+FBTieJobPhase3A-886857-8171,trip_type,wait
+FBTieJobPhase3A-886854-8130,note,Waits at East Taunton for Train 8080
+FBTieJobPhase3A-886854-8130,trip_type,wait
+FBTieJobPhase3A-886798-8022,note,Waits at East Taunton for Train 8172
+FBTieJobPhase3A-886798-8022,trip_type,wait
+FBTieJobPhase3A-887155-8032,note,Waits at East Taunton for Train 8182
+FBTieJobPhase3A-887155-8032,trip_type,wait
+FBTieJobPhase3A-886780-8014,note,Waits at East Taunton for Train 8164
+FBTieJobPhase3A-886780-8014,trip_type,wait
+FBTieJobPhase3A-886739-8018,note,Waits at East Taunton for Train 8168
+FBTieJobPhase3A-886739-8018,trip_type,wait
+FBTieJobPhase3A-886721-8016,note,Waits at East Taunton for Train 8166
+FBTieJobPhase3A-886721-8016,trip_type,wait
+FBTieJobPhase3A-886841-8010,note,Waits at East Taunton for Train 8160
+FBTieJobPhase3A-886841-8010,trip_type,wait
+FBTieJobPhase3A-886835-8126,note,Waits at East Taunton for Train 8076
+FBTieJobPhase3A-886835-8126,trip_type,wait
+FBTieJobPhase3A-886708-8020,note,Waits at East Taunton for Train 8170
+FBTieJobPhase3A-886708-8020,trip_type,wait
+FBTieJobPhase3A-886828-8108,note,Waits at East Taunton for Train 8058
+FBTieJobPhase3A-886828-8108,trip_type,wait
+FBTieJobPhase3A-886795-8006,note,Waits at East Taunton for Train 8156
+FBTieJobPhase3A-886795-8006,trip_type,wait
+FBTieJobPhase3A-886710-8024,note,Waits at East Taunton for Train 8174
+FBTieJobPhase3A-886710-8024,trip_type,wait
+FBTieJobPhase3A-886782-8028,note,Waits at East Taunton for Train 8178
+FBTieJobPhase3A-886782-8028,trip_type,wait
+FBTieJobPhase3A-886877-7139,note,Waits at Readville for Train 6037
+FBTieJobPhase3A-886877-7139,trip_type,wait
+FBTieJobPhase3A-887168-7043,note,Waits at Readville for Train 6041
+FBTieJobPhase3A-887168-7043,trip_type,wait
+FBTieJobPhase3A-887031-7135,note,Waits at Readville for Train 6033
+FBTieJobPhase3A-887031-7135,trip_type,wait
+FBTieJobPhase3A-886986-6431,note,Waits at Forest Hills for Train 6039
+FBTieJobPhase3A-886986-6431,trip_type,wait
+FBTieJobPhase3A-886984-6433,note,Waits at Forest Hills for Train 6041
+FBTieJobPhase3A-886984-6433,trip_type,wait
+FBTieJobPhase3A-887190-5031,note,Waits at West Natick for Train 5309
+FBTieJobPhase3A-887190-5031,trip_type,wait
+FBTieJobPhase3A-887074-5029,note,Waits at West Natick for Train 5307
+FBTieJobPhase3A-887074-5029,trip_type,wait
+FBTieJobPhase3A-887143-5033,note,Waits at West Natick for Train 5311
+FBTieJobPhase3A-887143-5033,trip_type,wait
+FBTieJobPhase3A-886876-5027,note,Waits at West Natick for Train 5305
+FBTieJobPhase3A-886876-5027,trip_type,wait
+FBTieJobPhase3A-889503-5304,note,Waits at West Natick for Train 5008
+FBTieJobPhase3A-889503-5304,trip_type,wait
+FBTieJobPhase3A-889525-5306,note,Waits at West Natick for Train 5010
+FBTieJobPhase3A-889525-5306,trip_type,wait
+FBTieJobPhase3A-889517-5302,note,Waits at West Natick for Train 5006
+FBTieJobPhase3A-889517-5302,trip_type,wait
+FBTieJobPhase3A-886915-5007,note,Waits at Framingham for Train 5301
+FBTieJobPhase3A-886915-5007,trip_type,wait
+FBTieJobPhase3A-887145-5009,note,Waits at Framingham for Train 5303
+FBTieJobPhase3A-887145-5009,trip_type,wait
+FBTieJobPhase3A-889524-5308,note,Waits at Framingham for Train 5030
+FBTieJobPhase3A-889524-5308,trip_type,wait
+FBTieJobPhase3A-889523-5310,note,Waits at Framingham for Train 5032
+FBTieJobPhase3A-889523-5310,trip_type,wait
+FBTieJobPhase3A-889525-5306,note,Waits at Framingham for Train 5012
+FBTieJobPhase3A-889525-5306,trip_type,wait
+NorthFall26WKDYBase-881997-4015,note,Waits at Littleton/Route 495 for Train 4309
+NorthFall26WKDYBase-881997-4015,trip_type,wait
+NorthFall26WKDYBase-882128-4302,note,Waits at Littleton/Route 495 for Train 4006
+NorthFall26WKDYBase-882128-4302,trip_type,wait
+FallWKNDBaseLstops-887867-6508,note,Waits at Readville for Train 7508
+FallWKNDBaseLstops-887867-6508,trip_type,wait
+FallWKNDBaseLstops-887869-6512,note,Waits at Readville for Train 7512
+FallWKNDBaseLstops-887869-6512,trip_type,wait
+FallWKNDBaseLstops-887878-6504,note,Waits at Readville for Train 7504
+FallWKNDBaseLstops-887878-6504,trip_type,wait
+FallWKNDBaseLstops-887880-6502,note,Waits at Readville for Train 7502
+FallWKNDBaseLstops-887880-6502,trip_type,wait
+FallWKNDBaseLstops-887881-6514,note,Waits at Readville for Train 7514
+FallWKNDBaseLstops-887881-6514,trip_type,wait
+FallWKNDBaseLstops-887866-6506,note,Waits at Readville for Train 7506
+FallWKNDBaseLstops-887866-6506,trip_type,wait
+FallWKNDBaseLstops-887875-6516,note,Waits at Readville for Train 7516
+FallWKNDBaseLstops-887875-6516,trip_type,wait
+FallWKNDBaseLstops-887868-6510,note,Waits at Readville for Train 7510
+FallWKNDBaseLstops-887868-6510,trip_type,wait
+FallWKNDBaseLstops-887877-6518,note,Waits at Readville for Train 7518
+FallWKNDBaseLstops-887877-6518,trip_type,wait
+FallWKNDBaseLstops-887872-6520,note,Waits at Readville for Train 7520
+FallWKNDBaseLstops-887872-6520,trip_type,wait
+FallWKNDBaseLstops-876501-8817,note,Waits at Braintree for Train 8525
+FallWKNDBaseLstops-876501-8817,trip_type,wait
+FallWKNDBaseLstops-876410-8667,note,Waits at East Taunton for Train 8517
+FallWKNDBaseLstops-876410-8667,trip_type,wait
+FallWKNDBaseLstops-876381-7503,note,Waits at Readville for Train 6503
+FallWKNDBaseLstops-876381-7503,trip_type,wait
+FallWKNDBaseLstops-876344-7501,note,Waits at Readville for Train 6501
+FallWKNDBaseLstops-876344-7501,trip_type,wait
+FallWKNDBaseLstops-876304-7505,note,Waits at Readville for Train 6505
+FallWKNDBaseLstops-876304-7505,trip_type,wait
+FallWKNDBaseLstops-876312-7509,note,Waits at Readville for Train 6509
+FallWKNDBaseLstops-876312-7509,trip_type,wait
+FallWKNDBaseLstops-876463-7507,note,Waits at Readville for Train 6507
+FallWKNDBaseLstops-876463-7507,trip_type,wait
+FallWKNDBaseLstops-876375-7511,note,Waits at Readville for Train 6511
+FallWKNDBaseLstops-876375-7511,trip_type,wait
+FallWKNDBaseLstops-876361-7513,note,Waits at Readville for Train 6513
+FallWKNDBaseLstops-876361-7513,trip_type,wait
+FallWKNDBaseLstops-876455-7515,note,Waits at Readville for Train 6515
+FallWKNDBaseLstops-876455-7515,trip_type,wait
+FallWKNDBaseLstops-876476-7517,note,Waits at Readville for Train 6517
+FallWKNDBaseLstops-876476-7517,trip_type,wait
+FallWKNDBaseLstops-876498-7519,note,Waits at Readville for Train 6519
+FallWKNDBaseLstops-876498-7519,trip_type,wait

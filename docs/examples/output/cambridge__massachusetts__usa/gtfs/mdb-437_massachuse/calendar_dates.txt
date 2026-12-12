@@ -1,0 +1,214 @@
+service_id,date,exception_type,holiday_name
+Fall/WinterWeekday,20261203,2,
+Fall/WinterWeekday,20261204,2,
+LRV20264-alb46011-Weekday-01,20261207,2,
+RTL20264-hmo46011-Weekday-01,20261207,2,
+Boat-EastBoston-Weekday-Fall-26,20261214,2,
+Boat-EastBoston-Weekday-Fall-26,20261215,2,
+RTL20271-hms17011-Weekday-01,20261215,2,
+Boat-EastBoston-Weekday-Fall-26,20261216,2,
+Boat-EastBoston-Weekday-Fall-26,20261217,2,
+BUS20271-hbb17fr1-Weekday-02,20261218,1,
+BUS20271-hbc17fr1-Weekday-02,20261218,1,
+BUS20271-hbg17fr1-Weekday-02,20261218,1,
+BUS20271-hbl17fr1-Weekday-02,20261218,1,
+BUS20271-hbq17fr1-Weekday-02,20261218,1,
+BUS20271-hbs17fr1-Weekday-02,20261218,1,
+BUS20271-hbt17fr1-Weekday-02,20261218,1,
+BUS20271-htn17fr1-Weekday-02,20261218,1,
+Boat-EastBoston-Weekday-Fall-26,20261218,2,
+LRV20271-hlb17fr1-Weekday-01,20261218,1,
+LRV20271-hlm17fr1-Weekday-01,20261218,1,
+PRIV20271-hpp17fr1-Weekday-01,20261218,1,
+RTL20271-hmo17fr1-Weekday-01,20261218,1,
+RTL20271-hms17fr1-Weekday-01,20261218,1,
+BUS20271-hba17011-Weekday-02,20261224,2,Christmas Eve
+BUS20271-hbf17011-Weekday-02,20261224,2,Christmas Eve
+Boat-F1-Wdy-AfterThanksg-XME-NYE-Fll-26,20261224,1,Christmas Eve
+Boat-F1-Weekday-Fall-26,20261224,2,Christmas Eve
+Boat-F10-Weekday-Fall-26,20261224,2,Christmas Eve
+Boat-F6-Weekday-Fall-26,20261224,2,Christmas Eve
+Boat-F7-Weekday-Fall-26,20261224,2,Christmas Eve
+ChristmasEve,20261224,1,Christmas Eve
+WinterWeekday,20261224,2,Christmas Eve
+BUS20271-hba17011-Weekday-02,20261225,2,Christmas Day
+BUS20271-hbf17011-Weekday-02,20261225,2,Christmas Day
+Boat-EastBoston-Weekday-Fall-26,20261225,2,Christmas Day
+Boat-F1-Weekday-Fall-26,20261225,2,Christmas Day
+Boat-F10-Weekday-Fall-26,20261225,2,Christmas Day
+Boat-F2H-Weekday-Fall-26,20261225,2,Christmas Day
+Boat-F4-Weekday-Fall-26,20261225,2,Christmas Day
+Boat-F6-Weekday-Fall-26,20261225,2,Christmas Day
+Boat-F7-Weekday-Fall-26,20261225,2,Christmas Day
+Boat-Lynn-Weekday-Fall-26,20261225,2,Christmas Day
+CR-ForgeParkWalpole-FallWinterWeekday,20261225,2,Christmas Day
+ChristmasDay-NewYearsDay,20261225,1,Christmas Day
+FALL 2026-NORTHSS-Weekend-1B,20261225,1,Christmas Day
+FALL 2026-NORTHSS-Weekend-1B-S6561ad1d,20261225,1,Christmas Day
+FALL 2026-NORTHSS-Weekend-1B-S7d8482ee,20261225,1,Christmas Day
+FALL 2026-NORTHSS-Weekend-1B-S9d378dcf,20261225,1,Christmas Day
+FALL 2026-NORTHWKD-Weekday-1B,20261225,2,Christmas Day
+FALL 2026-NORTHWKD-Weekday-1B-S6561ad1d,20261225,2,Christmas Day
+FALL 2026-NORTHWKD-Weekday-1B-S7d8482ee,20261225,2,Christmas Day
+FALL 2026-NORTHWKD-Weekday-1B-S9d378dcf,20261225,2,Christmas Day
+FALL 2026-SOUTHSS-Weekend-1,20261225,1,Christmas Day
+FALL 2026-SOUTHSS-Weekend-1-S0b87ffae,20261225,1,Christmas Day
+FALL 2026-SOUTHSS-Weekend-1-S85407dc6,20261225,1,Christmas Day
+FALL 2026-SOUTHSS-Weekend-1-Sb0e4ed14,20261225,1,Christmas Day
+FALL 2026-SOUTHSS-Weekend-1-Sb7371956,20261225,1,Christmas Day
+FALL 2026-SOUTHSS-Weekend-1-Sc9a3b080,20261225,1,Christmas Day
+FALL 2026-SOUTHSS-Weekend-1-Scb37d3c2,20261225,1,Christmas Day
+FALL 2026-SOUTHSS-Weekend-1-Sd88ed885,20261225,1,Christmas Day
+Fall/WinterWeekday,20261225,2,Christmas Day
+LRV20271-hlb17sp7-Sunday-01,20261225,1,Christmas Day
+PRIV20271-hpa17011-Weekday-01,20261225,2,Christmas Day
+PRIV20271-hpv17011-Weekday-01,20261225,2,Christmas Day
+Boat-EastBoston-Saturday-Fall-26,20261226,1,
+Boat-EastBoston-Sunday-Fall-26,20261227,1,
+BUS20271-hba17011-Weekday-02,20261228,2,
+BUS20271-hbf17011-Weekday-02,20261228,2,
+WinterWeekday,20261228,2,
+BUS20271-hba17011-Weekday-02,20261229,2,
+BUS20271-hbf17011-Weekday-02,20261229,2,
+WinterWeekday,20261229,2,
+BUS20271-hba17011-Weekday-02,20261230,2,
+BUS20271-hbf17011-Weekday-02,20261230,2,
+WinterWeekday,20261230,2,
+BUS20271-hba17011-Weekday-02,20261231,2,New Year's Eve
+BUS20271-hbf17011-Weekday-02,20261231,2,New Year's Eve
+Boat-F1-Wdy-AfterThanksg-XME-NYE-Fll-26,20261231,1,New Year's Eve
+Boat-F1-Weekday-Fall-26,20261231,2,New Year's Eve
+LRV20271-hlb17011-Weekday-01,20261231,2,New Year's Eve
+LRV20271-hlm17011-Weekday-01,20261231,2,New Year's Eve
+NewYearsEve,20261231,1,New Year's Eve
+RTL20271-hmb17011-Weekday-01,20261231,2,New Year's Eve
+RTL20271-hmo17011-Weekday-01,20261231,2,New Year's Eve
+RTL20271-hms17011-Weekday-01,20261231,2,New Year's Eve
+WinterWeekday,20261231,2,New Year's Eve
+fare_free_nye_evening,20261231,1,New Year's Eve
+fare_regular,20261231,2,New Year's Eve
+BUS20271-hba17011-Weekday-02,20270101,2,New Year's Day
+BUS20271-hbf17011-Weekday-02,20270101,2,New Year's Day
+Boat-F1-Weekday-Fall-26,20270101,2,New Year's Day
+Boat-F10-Weekday-Fall-26,20270101,2,New Year's Day
+Boat-F2H-Weekday-Fall-26,20270101,2,New Year's Day
+Boat-F4-Weekday-Fall-26,20270101,2,New Year's Day
+CR-ForgeParkWalpole-FallWinterWeekday,20270101,2,New Year's Day
+ChristmasDay-NewYearsDay,20270101,1,New Year's Day
+FALL 2026-NORTHSS-Weekend-1B,20270101,1,New Year's Day
+FALL 2026-NORTHSS-Weekend-1B-S6561ad1d,20270101,1,New Year's Day
+FALL 2026-NORTHSS-Weekend-1B-S7d8482ee,20270101,1,New Year's Day
+FALL 2026-NORTHSS-Weekend-1B-S9d378dcf,20270101,1,New Year's Day
+FALL 2026-NORTHWKD-Weekday-1B,20270101,2,New Year's Day
+FALL 2026-NORTHWKD-Weekday-1B-S6561ad1d,20270101,2,New Year's Day
+FALL 2026-NORTHWKD-Weekday-1B-S7d8482ee,20270101,2,New Year's Day
+FALL 2026-NORTHWKD-Weekday-1B-S9d378dcf,20270101,2,New Year's Day
+FALL 2026-SOUTHSS-Weekend-1,20270101,1,New Year's Day
+FALL 2026-SOUTHSS-Weekend-1-S0b87ffae,20270101,1,New Year's Day
+FALL 2026-SOUTHSS-Weekend-1-S85407dc6,20270101,1,New Year's Day
+FALL 2026-SOUTHSS-Weekend-1-Sb0e4ed14,20270101,1,New Year's Day
+FALL 2026-SOUTHSS-Weekend-1-Sb7371956,20270101,1,New Year's Day
+FALL 2026-SOUTHSS-Weekend-1-Sc9a3b080,20270101,1,New Year's Day
+FALL 2026-SOUTHSS-Weekend-1-Scb37d3c2,20270101,1,New Year's Day
+FALL 2026-SOUTHSS-Weekend-1-Sd88ed885,20270101,1,New Year's Day
+Fall/WinterWeekday,20270101,2,New Year's Day
+LRV20271-hlb17hl7-Sunday-01,20270101,1,New Year's Day
+PRIV20271-hpa17011-Weekday-01,20270101,2,New Year's Day
+PRIV20271-hpv17011-Weekday-01,20270101,2,New Year's Day
+fare_free_nye_past_midnight,20270101,1,New Year's Day
+fare_regular,20270101,2,New Year's Day
+RTL20271-hms17011-Weekday-01,20270105,2,
+RTL20271-hms17dp1-Weekday-01,20270105,1,
+BUS20271-hba17011-Weekday-02,20270118,2,Martin Luther King Day
+BUS20271-hbf17011-Weekday-02,20270118,2,Martin Luther King Day
+MartinLutherKingDay-PresidentsDay,20270118,1,Martin Luther King Day
+PRIV20271-hpa17011-Weekday-01,20270118,2,Martin Luther King Day
+PRIV20271-hpv17011-Weekday-01,20270118,2,Martin Luther King Day
+RTL20271-hmb17011-Weekday-01,20270118,2,Martin Luther King Day
+RTL20271-hmo17011-Weekday-01,20270118,2,Martin Luther King Day
+RTL20271-hms17011-Weekday-01,20270118,2,Martin Luther King Day
+WinterWeekday,20270118,2,Martin Luther King Day
+BUS20271-hba17011-Weekday-02,20270215,2,Presidents' Day
+BUS20271-hbf17011-Weekday-02,20270215,2,Presidents' Day
+FALL 2026-NORTHSS-Weekend-1B,20270215,1,Presidents' Day
+FALL 2026-NORTHSS-Weekend-1B-S6561ad1d,20270215,1,Presidents' Day
+FALL 2026-NORTHSS-Weekend-1B-S7d8482ee,20270215,1,Presidents' Day
+FALL 2026-NORTHSS-Weekend-1B-S9d378dcf,20270215,1,Presidents' Day
+FALL 2026-NORTHWKD-Weekday-1B,20270215,2,Presidents' Day
+FALL 2026-NORTHWKD-Weekday-1B-S6561ad1d,20270215,2,Presidents' Day
+FALL 2026-NORTHWKD-Weekday-1B-S7d8482ee,20270215,2,Presidents' Day
+FALL 2026-NORTHWKD-Weekday-1B-S9d378dcf,20270215,2,Presidents' Day
+FALL 2026-SOUTHSS-Weekend-1,20270215,1,Presidents' Day
+FALL 2026-SOUTHSS-Weekend-1-S0b87ffae,20270215,1,Presidents' Day
+FALL 2026-SOUTHSS-Weekend-1-S85407dc6,20270215,1,Presidents' Day
+FALL 2026-SOUTHSS-Weekend-1-Sb0e4ed14,20270215,1,Presidents' Day
+FALL 2026-SOUTHSS-Weekend-1-Sb7371956,20270215,1,Presidents' Day
+FALL 2026-SOUTHSS-Weekend-1-Sc9a3b080,20270215,1,Presidents' Day
+FALL 2026-SOUTHSS-Weekend-1-Scb37d3c2,20270215,1,Presidents' Day
+FALL 2026-SOUTHSS-Weekend-1-Sd88ed885,20270215,1,Presidents' Day
+Fall/WinterWeekday,20270215,2,Presidents' Day
+MartinLutherKingDay-PresidentsDay,20270215,1,Presidents' Day
+PRIV20271-hpa17011-Weekday-01,20270215,2,Presidents' Day
+PRIV20271-hpv17011-Weekday-01,20270215,2,Presidents' Day
+RTL20271-hmb17011-Weekday-01,20270215,2,Presidents' Day
+RTL20271-hmo17011-Weekday-01,20270215,2,Presidents' Day
+RTL20271-hms17011-Weekday-01,20270215,2,Presidents' Day
+WinterWeekday,20270215,2,Presidents' Day
+BUS20271-hba17011-Weekday-02,20270216,2,
+BUS20271-hba17ns1-Weekday-02,20270216,1,
+BUS20271-hbb17sn1-Weekday-02,20270216,1,
+BUS20271-hbc17sn1-Weekday-02,20270216,1,
+BUS20271-hbf17011-Weekday-02,20270216,2,
+BUS20271-hbf17ns1-Weekday-02,20270216,1,
+BUS20271-hbg17sn1-Weekday-02,20270216,1,
+BUS20271-hbl17sn1-Weekday-02,20270216,1,
+BUS20271-hbq17sn1-Weekday-02,20270216,1,
+BUS20271-hbs17sn1-Weekday-02,20270216,1,
+BUS20271-hbt17sn1-Weekday-02,20270216,1,
+BUS20271-htn17sn1-Weekday-02,20270216,1,
+PRIV20271-hpp17sn1-Weekday-01,20270216,1,
+WinterWeekday,20270216,2,
+BUS20271-hba17011-Weekday-02,20270217,2,
+BUS20271-hba17ns1-Weekday-02,20270217,1,
+BUS20271-hbb17sn1-Weekday-02,20270217,1,
+BUS20271-hbc17sn1-Weekday-02,20270217,1,
+BUS20271-hbf17011-Weekday-02,20270217,2,
+BUS20271-hbf17ns1-Weekday-02,20270217,1,
+BUS20271-hbg17sn1-Weekday-02,20270217,1,
+BUS20271-hbl17sn1-Weekday-02,20270217,1,
+BUS20271-hbq17sn1-Weekday-02,20270217,1,
+BUS20271-hbs17sn1-Weekday-02,20270217,1,
+BUS20271-hbt17sn1-Weekday-02,20270217,1,
+BUS20271-htn17sn1-Weekday-02,20270217,1,
+PRIV20271-hpp17sn1-Weekday-01,20270217,1,
+WinterWeekday,20270217,2,
+BUS20271-hba17011-Weekday-02,20270218,2,
+BUS20271-hba17ns1-Weekday-02,20270218,1,
+BUS20271-hbb17sn1-Weekday-02,20270218,1,
+BUS20271-hbc17sn1-Weekday-02,20270218,1,
+BUS20271-hbf17011-Weekday-02,20270218,2,
+BUS20271-hbf17ns1-Weekday-02,20270218,1,
+BUS20271-hbg17sn1-Weekday-02,20270218,1,
+BUS20271-hbl17sn1-Weekday-02,20270218,1,
+BUS20271-hbq17sn1-Weekday-02,20270218,1,
+BUS20271-hbs17sn1-Weekday-02,20270218,1,
+BUS20271-hbt17sn1-Weekday-02,20270218,1,
+BUS20271-htn17sn1-Weekday-02,20270218,1,
+PRIV20271-hpp17sn1-Weekday-01,20270218,1,
+WinterWeekday,20270218,2,
+BUS20271-hba17011-Weekday-02,20270219,2,
+BUS20271-hba17ns1-Weekday-02,20270219,1,
+BUS20271-hbb17fr1-Weekday-02,20270219,2,
+BUS20271-hbc17fr1-Weekday-02,20270219,2,
+BUS20271-hbf17011-Weekday-02,20270219,2,
+BUS20271-hbf17ns1-Weekday-02,20270219,1,
+BUS20271-hbg17fr1-Weekday-02,20270219,2,
+BUS20271-hbl17fr1-Weekday-02,20270219,2,
+BUS20271-hbq17fr1-Weekday-02,20270219,2,
+BUS20271-hbs17fr1-Weekday-02,20270219,2,
+BUS20271-hbt17fr1-Weekday-02,20270219,2,
+BUS20271-htn17fr1-Weekday-02,20270219,2,
+PRIV20271-hpp17fr1-Weekday-01,20270219,2,
+RTL20271-hms17017-Sunday-01,20270314,2,St. Patrick's Day Parade
+RTL20271-hms17pd7-Sunday-01,20270314,1,St. Patrick's Day Parade
+RTL20271-hms17dp1-Weekday-01,20270401,1,

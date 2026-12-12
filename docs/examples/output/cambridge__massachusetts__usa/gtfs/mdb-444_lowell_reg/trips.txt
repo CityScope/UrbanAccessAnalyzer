@@ -1,0 +1,1110 @@
+route_id,service_id,trip_id,trip_headsign,direction_id,block_id,shape_id
+16,Weekday,Weekdayt_6893869_b_82975_tn_0,Chelmsford via Chelmsford Street,0,43,16_939_710_36
+16,Weekday,Weekdayt_6894016_b_82975_tn_0,Chelmsford via Chelmsford Street,0,8,16_939_710_36
+15,Weekday,Weekdayt_6894004_b_82975_tn_0,Kennedy Center,1,21,15_372_939_35
+16,Weekday,Weekdayt_6894006_b_82975_tn_0,Chelmsford via Chelmsford Street,0,43,16_939_710_36
+15,Weekday,Weekdayt_6893859_b_82975_tn_0,Kennedy Center,1,22,15_372_939_35
+15,Weekday,Weekdayt_6893866_b_82975_tn_0,Kennedy Center,1,39,15_372_939_35
+15,Weekday,Weekdayt_56893960_b_82975_tn_0,Chelmsford/Westford via Rte. 129/110,0,36,15_939_372_34
+15,Weekday,Weekdayt_6894045_b_82975_tn_0,Kennedy Center,1,3,15_372_939_35
+16,Weekday,Weekdayt_6893876_b_82975_tn_0,Kennedy Center,1,52,16_710_939_38
+19,Weekday,Weekdayt_295167_b_85977_tn_3,Pheasant Lane Mall,0,12,19_939_38
+10,Saturday,Saturdayt_5894300_b_82975_tn_0,Dracut/Tyngsboro,0,26,10_939_640_24
+16,Weekday,Weekdayt_6893882_b_82975_tn_0,Kennedy Center,1,7,16_710_939_38
+5,Saturday,Saturdayt_5894229_b_82975_tn_0,Kennedy Center,1,11,5_710_939_14
+10,Saturday,Saturdayt_5894173_b_82975_tn_0,Kennedy Center,1,16,10_640_939_25
+16,Weekday,Weekdayt_6895713_b_82975_tn_0,Kennedy Center,1,23,16_710_939_38
+16,Weekday,Weekdayt_6893873_b_82975_tn_0,Kennedy Center,1,43,16_710_939_38
+16,Weekday,Weekdayt_6893978_b_82975_tn_0,Kennedy Center,1,12,16_710_939_38
+16,Weekday,Weekdayt_6893925_b_82975_tn_0,Chelmsford via Chelmsford Street,0,50,16_939_710_36
+16,Weekday,Weekdayt_7893925_b_82975_tn_0,Chelmsford via Chelmsford Street,0,52,16_939_710_36
+4,Weekday,Weekdayt_4893980_b_82975_tn_0,Kennedy Center,1,6,4_206_939_9
+4,Weekday,Weekdayt_5893980_b_82975_tn_0,Kennedy Center,1,29,4_206_939_9
+10,Saturday,Saturdayt_5894315_b_82975_tn_0,Dracut/Tyngsboro,0,28,10_939_640_24
+4,Weekday,Weekdayt_6893980_b_82975_tn_0,Kennedy Center,1,6,4_206_939_9
+4,Weekday,Weekdayt_9893980_b_82975_tn_0,Kennedy Center,1,1,4_206_939_9
+10,Saturday,Saturdayt_5894372_b_82975_tn_0,Dracut/Tyngsboro,0,17,10_939_640_24
+4,Weekday,Weekdayt_8893980_b_82975_tn_0,Kennedy Center,1,48,4_206_939_9
+10,Saturday,Saturdayt_5894318_b_82975_tn_0,Dracut/Tyngsboro,0,10,10_939_640_24
+4,Weekday,Weekdayt_5893846_b_82975_tn_0,Kennedy Center,1,28,4_206_939_9
+17,Saturday,Saturdayt_5894442_b_82975_tn_0,Kennedy Center,1,28,17_157_939_41
+4,Weekday,Weekdayt_5895571_b_82975_tn_0,Highlands via Stevens,0,20,4_939_206_8
+15,Weekday,Weekdayt_6893856_b_82975_tn_0,Chelmsford/Westford via Rte. 129/110,0,12,15_939_372_34
+15,Weekday,Weekdayt_6894458_b_82975_tn_0,Chelmsford/Westford via Rte. 129/110,0,13,15_939_372_34
+10,Weekday,Weekdayt_6894062_b_82975_tn_0,Kennedy Center,1,47,10_640_939_25
+13,Weekday,Weekdayt_5893908_b_82975_tn_0,Billerica via Edson,0,40,13_939_272_30
+5,Weekday,Weekdayt_5895613_b_82975_tn_0,Kennedy Center,1,48,5_710_939_14
+10,Weekday,Weekdayt_5894061_b_82975_tn_0,Dracut/Tyngsboro,0,47,10_939_640_24
+4,Weekday,Weekdayt_5895588_b_82975_tn_0,Kennedy Center,1,52,4_206_939_9
+5,Weekday,Weekdayt_5895602_b_82975_tn_0,Westford Street/Drum Hill,0,21,5_939_710_12
+2,Weekday,Weekdayt_5894631_b_82975_tn_0,Kennedy Center,1,35,2_928_939_4
+5,Weekday,Weekdayt_5895608_b_82975_tn_0,Kennedy Center,1,1,5_710_939_14
+5,Weekday,Weekdayt_5895607_b_82975_tn_0,Kennedy Center,1,8,5_710_939_14
+5,Weekday,Weekdayt_5895610_b_82975_tn_0,Kennedy Center,1,27,5_710_939_14
+5,Weekday,Weekdayt_5895609_b_82975_tn_0,Kennedy Center,1,28,5_710_939_14
+18,Weekday,Weekdayt_5893812_b_82975_tn_0,Downtown Shuttle,0,47,18_939_756_42
+18,Weekday,Weekdayt_5893810_b_82975_tn_0,Downtown Shuttle,0,35,18_939_756_42
+18,Weekday,Weekdayt_5893816_b_82975_tn_0,Downtown Shuttle,0,2,18_939_756_42
+18,Weekday,Weekdayt_5893815_b_82975_tn_0,Downtown Shuttle,0,34,18_939_756_42
+18,Weekday,Weekdayt_5893824_b_82975_tn_0,Downtown Shuttle,0,31,18_939_756_42
+18,Weekday,Weekdayt_5893817_b_82975_tn_0,Downtown Shuttle,0,2,18_939_756_42
+19,Weekday,Weekdayt_395167_b_85977_tn_3,Pheasant Lane Mall,0,42,19_939_38
+19,Weekday,Weekdayt_495167_b_85977_tn_3,Pheasant Lane Mall,0,17,19_939_38
+5,Weekday,Weekdayt_5895612_b_82975_tn_0,Kennedy Center,1,27,5_710_939_14
+5,Weekday,Weekdayt_5895611_b_82975_tn_0,Kennedy Center,1,4,5_710_939_14
+19,Weekday,Weekdayt_595167_b_85977_tn_3,Pheasant Lane Mall,0,52,19_939_38
+5,Weekday,Weekdayt_6895613_b_82975_tn_0,Kennedy Center,1,41,5_710_939_14
+14,Weekday,Weekdayt_5894052_b_82975_tn_0,Burlington Mall/Lahey Clinic,0,40,14_939_759_32
+14,Weekday,Weekdayt_5893987_b_82975_tn_0,Burlington Mall/Lahey Clinic,0,23,14_939_759_32
+18,Weekday,Weekdayt_5893808_b_82975_tn_0,Downtown Shuttle,0,39,18_939_756_42
+18,Weekday,Weekdayt_5893806_b_82975_tn_0,Downtown Shuttle,0,41,18_939_756_42
+14,Saturday,Saturdayt_5894448_b_82975_tn_0,Kennedy Center,1,30,14_759_939_33
+1,Weekday,Weekdayt_5894103_b_82975_tn_0,Kennedy Center,1,32,1_862_939_2
+14,Saturday,Saturdayt_5894447_b_82975_tn_0,Kennedy Center,1,12,14_759_939_33
+1,Weekday,Weekdayt_5894101_b_82975_tn_0,Kennedy Center,1,2,1_862_939_2
+14,Saturday,Saturdayt_5894450_b_82975_tn_0,Kennedy Center,1,31,14_759_939_33
+5,Weekday,Weekdayt_5893971_b_82975_tn_0,Kennedy Center,1,45,5_710_939_14
+14,Saturday,Saturdayt_5894449_b_82975_tn_0,Kennedy Center,1,1,14_759_939_33
+12,Weekday,Weekdayt_5894018_b_82975_tn_0,Kennedy Center,1,13,12_918_939_29
+12,Weekday,Weekdayt_5894013_b_82975_tn_0,Kennedy Center,1,28,12_918_939_29
+12,Saturday,Saturdayt_5894340_b_82975_tn_0,Kennedy Center,1,22,12_918_939_29
+12,Saturday,Saturdayt_5894397_b_82975_tn_0,Kennedy Center,1,4,12_918_939_29
+1,Weekday,Weekdayt_5894096_b_82975_tn_0,Kennedy Center,1,43,1_862_939_2
+12,Saturday,Saturdayt_5894367_b_82975_tn_0,Kennedy Center,1,9,12_918_939_29
+12,Saturday,Saturdayt_5894360_b_82975_tn_0,Kennedy Center,1,20,12_918_939_29
+14,Saturday,Saturdayt_5894444_b_82975_tn_0,Kennedy Center,1,3,14_759_939_33
+1,Weekday,Weekdayt_5893903_b_82975_tn_0,Kennedy Center,1,33,1_862_939_2
+14,Saturday,Saturdayt_5894446_b_82975_tn_0,Kennedy Center,1,26,14_759_939_33
+1,Weekday,Weekdayt_5894097_b_82975_tn_0,Kennedy Center,1,51,1_862_939_2
+1,Weekday,Weekdayt_5895353_b_82975_tn_0,Kennedy Center,1,33,1_862_939_2
+14,Saturday,Saturdayt_5896978_b_82975_tn_0,Kennedy Center,1,26,14_759_939_33
+14,Saturday,Saturdayt_5894445_b_82975_tn_0,Kennedy Center,1,15,14_759_939_33
+1,Weekday,Weekdayt_5894098_b_82975_tn_0,Kennedy Center,1,45,1_862_939_2
+12,Weekday,Weekdayt_5894073_b_82975_tn_0,Kennedy Center,1,24,12_918_939_29
+12,Weekday,Weekdayt_5894044_b_82975_tn_0,Kennedy Center,1,50,12_918_939_29
+12,Weekday,Weekdayt_5894077_b_82975_tn_0,Kennedy Center,1,20,12_918_939_29
+12,Weekday,Weekdayt_5894074_b_82975_tn_0,Kennedy Center,1,16,12_918_939_29
+14,Weekday,Weekdayt_5894124_b_82975_tn_0,Kennedy Center,1,46,14_759_939_33
+14,Weekday,Weekdayt_5894057_b_82975_tn_0,Burlington Mall/Lahey Clinic,0,30,14_939_759_32
+6,Weekday,Weekdayt_5894094_b_82975_tn_0,Kennedy Center,1,19,6_885_939_17
+14,Weekday,Weekdayt_5894137_b_82975_tn_0,Burlington Mall/Lahey Clinic,0,9,14_939_759_32
+14,Weekday,Weekdayt_5894066_b_82975_tn_0,Burlington Mall/Lahey Clinic,0,1,14_939_759_32
+8,Weekday,Weekdayt_5894114_b_82975_tn_0,Centralville,0,39,8_939_570_20
+18,Saturday,Saturdayt_5894209_b_82975_tn_0,Kennedy Center,1,3,18_756_939_43
+14,Weekday,Weekdayt_5894139_b_82975_tn_0,Burlington Mall/Lahey Clinic,0,15,14_939_759_32
+18,Saturday,Saturdayt_5894208_b_82975_tn_0,Kennedy Center,1,4,18_756_939_43
+8,Weekday,Weekdayt_5893994_b_82975_tn_0,Centralville,0,36,8_939_570_20
+8,Weekday,Weekdayt_5894041_b_82975_tn_0,Centralville,0,52,8_939_570_20
+18,Saturday,Saturdayt_5894210_b_82975_tn_0,Kennedy Center,1,15,18_756_939_43
+13,Saturday,Saturdayt_5894174_b_82975_tn_0,Billerica via Edson,0,9,13_939_272_30
+17,Weekday,Weekdayt_5893927_b_82975_tn_0,North Chelmsford via Middlesex Street,0,33,17_939_157_40
+6,Saturday,Saturdayt_5894239_b_82975_tn_0,Kennedy Center,1,17,6_885_939_17
+13,Saturday,Saturdayt_5894320_b_82975_tn_0,Billerica via Edson,0,16,13_939_272_30
+17,Weekday,Weekdayt_5893937_b_82975_tn_0,North Chelmsford via Middlesex Street,0,41,17_939_157_40
+13,Saturday,Saturdayt_5894303_b_82975_tn_0,Billerica via Edson,0,16,13_939_272_30
+17,Weekday,Weekdayt_5893934_b_82975_tn_0,North Chelmsford via Middlesex Street,0,16,17_939_157_40
+17,Weekday,Weekdayt_5893992_b_82975_tn_0,North Chelmsford via Middlesex Street,0,14,17_939_157_40
+17,Weekday,Weekdayt_5893964_b_82975_tn_0,North Chelmsford via Middlesex Street,0,10,17_939_157_40
+17,Weekday,Weekdayt_5894024_b_82975_tn_0,North Chelmsford via Middlesex Street,0,27,17_939_157_40
+17,Weekday,Weekdayt_5894020_b_82975_tn_0,North Chelmsford via Middlesex Street,0,13,17_939_157_40
+13,Saturday,Saturdayt_5894374_b_82975_tn_0,Kennedy Center,1,30,13_272_939_31
+13,Saturday,Saturdayt_5894405_b_82975_tn_0,Kennedy Center,1,19,13_272_939_31
+4,Weekday,Weekdayt_5895563_b_82975_tn_0,Highlands via Stevens,0,18,4_939_206_8
+12,Saturday,Saturdayt_5894395_b_82975_tn_0,Kennedy Center,1,8,12_918_939_29
+13,Saturday,Saturdayt_5894175_b_82975_tn_0,Kennedy Center,1,9,13_272_939_31
+2,Weekday,Weekdayt_5894078_b_82975_tn_0,Kennedy Center,1,21,2_928_939_4
+12,Saturday,Saturdayt_5894279_b_82975_tn_0,Kennedy Center,1,1,12_918_939_29
+12,Saturday,Saturdayt_5894396_b_82975_tn_0,Kennedy Center,1,20,12_918_939_29
+12,Saturday,Saturdayt_5894294_b_82975_tn_0,Kennedy Center,1,14,12_918_939_29
+12,Saturday,Saturdayt_5894289_b_82975_tn_0,Kennedy Center,1,18,12_918_939_29
+14,Weekday,Weekdayt_5894118_b_82975_tn_0,Kennedy Center,1,4,14_759_939_33
+8,Weekday,Weekdayt_5893933_b_82975_tn_0,Centralville,0,52,8_939_570_20
+14,Weekday,Weekdayt_5894122_b_82975_tn_0,Kennedy Center,1,39,14_759_939_33
+14,Weekday,Weekdayt_5894119_b_82975_tn_0,Kennedy Center,1,23,14_759_939_33
+18,Saturday,Saturdayt_5894274_b_82975_tn_0,Downtown Shuttle,0,3,18_939_756_42
+18,Saturday,Saturdayt_5894189_b_82975_tn_0,Downtown Shuttle,0,3,18_939_756_42
+4,Weekday,Weekdayt_5895567_b_82975_tn_0,Highlands via Stevens,0,38,4_939_206_8
+4,Weekday,Weekdayt_5895572_b_82975_tn_0,Highlands via Stevens,0,52,4_939_206_8
+4,Weekday,Weekdayt_5895573_b_82975_tn_0,Highlands via Stevens,0,44,4_939_206_8
+7,Weekday,Weekdayt_5894025_b_82975_tn_0,Kennedy Center,1,35,7_736_939_19
+4,Weekday,Weekdayt_4895571_b_82975_tn_0,Highlands via Stevens,0,45,4_939_206_8
+4,Weekday,Weekdayt_6893846_b_82975_tn_0,Kennedy Center,1,35,4_206_939_9
+18,Saturday,Saturdayt_5894273_b_82975_tn_0,Downtown Shuttle,0,4,18_939_756_42
+4,Weekday,Weekdayt_5893841_b_82975_tn_0,Kennedy Center,1,47,4_206_939_9
+18,Saturday,Saturdayt_5894272_b_82975_tn_0,Downtown Shuttle,0,4,18_939_756_42
+7,Weekday,Weekdayt_5895653_b_82975_tn_0,Pawtucketville/UMass Lowell North,0,42,7_939_736_18
+4,Weekday,Weekdayt_5893896_b_82975_tn_0,Kennedy Center,1,26,4_206_939_9
+7,Weekday,Weekdayt_5895652_b_82975_tn_0,Pawtucketville/UMass Lowell North,0,39,7_939_736_18
+16,Weekday,Weekdayt_5893842_b_82975_tn_0,Kennedy Center,1,25,16_710_939_38
+13,Saturday,Saturdayt_5894336_b_82975_tn_0,Billerica via Edson,0,16,13_939_272_30
+13,Saturday,Saturdayt_5894331_b_82975_tn_0,Billerica via Edson,0,29,13_939_272_30
+5,Weekday,Weekdayt_5895603_b_82975_tn_0,Kennedy Center,1,32,5_710_939_14
+16,Weekday,Weekdayt_5893876_b_82975_tn_0,Kennedy Center,1,23,16_710_939_38
+13,Saturday,Saturdayt_5894402_b_82975_tn_0,Billerica via Edson,0,30,13_939_272_30
+16,Weekday,Weekdayt_5893873_b_82975_tn_0,Kennedy Center,1,42,16_710_939_38
+6,Saturday,Saturdayt_5894170_b_82975_tn_0,Kennedy Center,1,31,6_885_939_17
+6,Saturday,Saturdayt_5894238_b_82975_tn_0,Kennedy Center,1,19,6_885_939_17
+6,Saturday,Saturdayt_5894237_b_82975_tn_0,Kennedy Center,1,1,6_885_939_17
+5,Weekday,Weekdayt_5895599_b_82975_tn_0,Westford Street/Drum Hill,0,41,5_939_710_12
+8,Weekday,Weekdayt_5894133_b_82975_tn_0,Centralville,0,47,8_939_570_20
+18,Weekday,Weekdayt_5894463_b_82975_tn_0,Kennedy Center,1,27,18_756_939_43
+5,Weekday,Weekdayt_5895600_b_82975_tn_0,Westford Street/Drum Hill,0,48,5_939_710_12
+5,Weekday,Weekdayt_5893913_b_82975_tn_0,Kennedy Center,1,40,5_710_939_14
+12,Saturday,Saturdayt_5894252_b_82975_tn_0,Tewksbury via Rte. 38/Wilmington Train Station,0,20,12_939_918_28
+18,Weekday,Weekdayt_5893792_b_82975_tn_0,Kennedy Center,1,47,18_756_939_43
+5,Weekday,Weekdayt_5895604_b_82975_tn_0,Kennedy Center,1,17,5_710_939_14
+12,Saturday,Saturdayt_5894330_b_82975_tn_0,Tewksbury via Rte. 38/Wilmington Train Station,0,6,12_939_918_28
+5,Weekday,Weekdayt_5895605_b_82975_tn_0,Kennedy Center,1,32,5_710_939_14
+12,Saturday,Saturdayt_5894253_b_82975_tn_0,Tewksbury via Rte. 38/Wilmington Train Station,0,8,12_939_918_28
+7,Weekday,Weekdayt_5894068_b_82975_tn_0,Kennedy Center,1,31,7_736_939_19
+1,Saturday,Saturdayt_5895355_b_82975_tn_0,Christian Hill,0,9,1_939_862_0
+7,Weekday,Weekdayt_5893993_b_82975_tn_0,Kennedy Center,1,38,7_736_939_19
+1,Saturday,Saturdayt_5895356_b_82975_tn_0,Christian Hill,0,30,1_939_862_0
+4,Weekday,Weekdayt_5893920_b_82975_tn_0,Kennedy Center,1,38,4_206_939_9
+1,Saturday,Saturdayt_5895358_b_82975_tn_0,Christian Hill,0,4,1_939_862_0
+1,Saturday,Saturdayt_5895354_b_82975_tn_0,Christian Hill,0,30,1_939_862_0
+7,Weekday,Weekdayt_5894462_b_82975_tn_0,Kennedy Center,1,37,7_736_939_19
+8,Weekday,Weekdayt_5893877_b_82975_tn_0,Centralville,0,13,8_939_570_20
+18,Weekday,Weekdayt_5893809_b_82975_tn_0,Kennedy Center,1,39,18_756_939_43
+18,Weekday,Weekdayt_5893811_b_82975_tn_0,Kennedy Center,1,35,18_756_939_43
+18,Weekday,Weekdayt_5893818_b_82975_tn_0,Kennedy Center,1,2,18_756_939_43
+18,Weekday,Weekdayt_5893807_b_82975_tn_0,Kennedy Center,1,41,18_756_939_43
+18,Weekday,Weekdayt_5893805_b_82975_tn_0,Kennedy Center,1,33,18_756_939_43
+18,Weekday,Weekdayt_5893820_b_82975_tn_0,Kennedy Center,1,42,18_756_939_43
+1,Saturday,Saturdayt_5895357_b_82975_tn_0,Christian Hill,0,16,1_939_862_0
+7,Weekday,Weekdayt_5894158_b_82975_tn_0,Kennedy Center,1,28,7_736_939_19
+1,Saturday,Saturdayt_5895362_b_82975_tn_0,Christian Hill,0,16,1_939_862_0
+18,Weekday,Weekdayt_5893825_b_82975_tn_0,Kennedy Center,1,31,18_756_939_43
+3,Weekday,Weekdayt_5895536_b_82975_tn_0,Kennedy Center,1,14,3_1015_939_6
+3,Weekday,Weekdayt_5895535_b_82975_tn_0,Kennedy Center,1,50,3_1015_939_6
+3,Weekday,Weekdayt_5895538_b_82975_tn_0,Kennedy Center,1,3,3_1015_939_6
+18,Saturday,Saturdayt_5894269_b_82975_tn_0,Downtown Shuttle,0,20,18_939_756_42
+3,Weekday,Weekdayt_5895537_b_82975_tn_0,Kennedy Center,1,14,3_1015_939_6
+3,Weekday,Weekdayt_5895541_b_82975_tn_0,Kennedy Center,1,29,3_1015_939_6
+18,Saturday,Saturdayt_5894271_b_82975_tn_0,Downtown Shuttle,0,25,18_939_756_42
+3,Weekday,Weekdayt_5895540_b_82975_tn_0,Kennedy Center,1,45,3_1015_939_6
+18,Saturday,Saturdayt_5894270_b_82975_tn_0,Downtown Shuttle,0,4,18_939_756_42
+8,Weekday,Weekdayt_5894135_b_82975_tn_0,Centralville,0,46,8_939_570_20
+8,Weekday,Weekdayt_5894134_b_82975_tn_0,Centralville,0,4,8_939_570_20
+8,Weekday,Weekdayt_5895667_b_82975_tn_0,Centralville,0,10,8_939_570_20
+8,Weekday,Weekdayt_5894443_b_82975_tn_0,Centralville,0,15,8_939_570_20
+18,Saturday,Saturdayt_5894275_b_82975_tn_0,Downtown Shuttle,0,25,18_939_756_42
+20,Weekday,Weekdayt_6106225_b_83029_tn_0,UMass Lowell North Campus,0,2,20_939_976
+18,Saturday,Saturdayt_5894186_b_82975_tn_0,Downtown Shuttle,0,25,18_939_756_42
+20,Weekday,Weekdayt_6106227_b_83029_tn_0,UMass Lowell North Campus,0,2,20_939_976
+18,Saturday,Saturdayt_5894176_b_82975_tn_0,Downtown Shuttle,0,4,18_939_756_42
+20,Weekday,Weekdayt_6106226_b_83029_tn_0,UMass Lowell North Campus,0,11,20_939_976
+3,Saturday,Saturdayt_5895554_b_82975_tn_0,Kennedy Center,1,9,3_1015_939_6
+3,Saturday,Saturdayt_5895552_b_82975_tn_0,Kennedy Center,1,31,3_1015_939_6
+6,Saturday,Saturdayt_5895632_b_82975_tn_0,Broadway/UMass Lowell,0,29,6_939_885_16
+18,Weekday,Weekdayt_5893814_b_82975_tn_0,Kennedy Center,1,2,18_756_939_43
+16,Weekday,Weekdayt_5895713_b_82975_tn_0,Kennedy Center,1,50,16_710_939_38
+6,Weekday,Weekdayt_5895622_b_82975_tn_0,Broadway/UMass Lowell,0,24,6_939_885_16
+20,Weekday,Weekdayt_6106228_b_83029_tn_0,UMass Lowell North Campus,0,11,20_939_976
+6,Weekday,Weekdayt_5895621_b_82975_tn_0,Broadway/UMass Lowell,0,32,6_939_885_16
+13,Saturday,Saturdayt_5894187_b_82975_tn_0,Kennedy Center,1,16,13_272_939_31
+13,Saturday,Saturdayt_5894302_b_82975_tn_0,Kennedy Center,1,5,13_272_939_31
+13,Saturday,Saturdayt_5894254_b_82975_tn_0,Kennedy Center,1,16,13_272_939_31
+4,Weekday,Weekdayt_5894050_b_82975_tn_0,Kennedy Center,1,22,4_206_939_9
+8,Saturday,Saturdayt_5895694_b_82975_tn_0,Kennedy Center,1,20,8_244_939_21
+8,Saturday,Saturdayt_5895695_b_82975_tn_0,Kennedy Center,1,14,8_244_939_21
+10,Weekday,Weekdayt_5894030_b_82975_tn_0,Dracut/Tyngsboro,0,48,10_939_640_24
+8,Saturday,Saturdayt_5895691_b_82975_tn_0,Kennedy Center,1,11,8_244_939_21
+8,Saturday,Saturdayt_5895693_b_82975_tn_0,Kennedy Center,1,29,8_244_939_21
+4,Weekday,Weekdayt_5894051_b_82975_tn_0,Kennedy Center,1,11,4_206_939_9
+8,Saturday,Saturdayt_5895689_b_82975_tn_0,Kennedy Center,1,19,8_244_939_21
+8,Saturday,Saturdayt_5895690_b_82975_tn_0,Kennedy Center,1,8,8_244_939_21
+8,Weekday,Weekdayt_5895687_b_82975_tn_0,Kennedy Center,1,22,8_244_939_21
+8,Weekday,Weekdayt_5895672_b_82975_tn_0,Kennedy Center,1,10,8_244_939_21
+7,Saturday,Saturdayt_5894246_b_82975_tn_0,Kennedy Center,1,22,7_736_939_19
+16,Weekday,Weekdayt_5895712_b_82975_tn_0,Kennedy Center,1,36,16_40_939_39
+3,Weekday,Weekdayt_5896679_b_82975_tn_0,Kennedy Center,1,43,3_1015_939_6
+7,Saturday,Saturdayt_5894297_b_82975_tn_0,Kennedy Center,1,13,7_736_939_19
+1,Weekday,Weekdayt_5894741_b_82975_tn_0,Christian Hill,0,43,1_939_862_0
+18,Saturday,Saturdayt_5894190_b_82975_tn_0,Kennedy Center,1,3,18_756_939_43
+18,Saturday,Saturdayt_5894177_b_82975_tn_0,Kennedy Center,1,4,18_756_939_43
+16,Weekday,Weekdayt_5894460_b_82975_tn_0,Kennedy Center,1,36,16_40_939_39
+1,Weekday,Weekdayt_5894744_b_82975_tn_0,Christian Hill,0,51,1_939_862_0
+8,Saturday,Saturdayt_5895692_b_82975_tn_0,Kennedy Center,1,11,8_244_939_21
+1,Weekday,Weekdayt_5894743_b_82975_tn_0,Christian Hill,0,51,1_939_862_0
+7,Saturday,Saturdayt_5894350_b_82975_tn_0,Kennedy Center,1,7,7_736_939_19
+8,Saturday,Saturdayt_5895696_b_82975_tn_0,Kennedy Center,1,8,8_244_939_21
+10,Weekday,Weekdayt_6894061_b_82975_tn_0,Dracut/Tyngsboro,0,30,10_939_640_24
+8,Saturday,Saturdayt_5895697_b_82975_tn_0,Kennedy Center,1,15,8_244_939_21
+10,Weekday,Weekdayt_5894136_b_82975_tn_0,Dracut/Tyngsboro,0,10,10_939_640_24
+14,Saturday,Saturdayt_5894437_b_82975_tn_0,Burlington Mall/Lahey Clinic,0,31,14_939_759_32
+14,Saturday,Saturdayt_5894436_b_82975_tn_0,Burlington Mall/Lahey Clinic,0,30,14_939_759_32
+14,Saturday,Saturdayt_5894431_b_82975_tn_0,Burlington Mall/Lahey Clinic,0,12,14_939_759_32
+14,Saturday,Saturdayt_5894414_b_82975_tn_0,Burlington Mall/Lahey Clinic,0,3,14_939_759_32
+10,Saturday,Saturdayt_5894301_b_82975_tn_0,Kennedy Center,1,28,10_640_939_25
+7,Saturday,Saturdayt_5894371_b_82975_tn_0,Pawtucketville/UMass Lowell North,0,2,7_939_736_18
+10,Saturday,Saturdayt_5894352_b_82975_tn_0,Kennedy Center,1,10,10_640_939_25
+8,Weekday,Weekdayt_5895685_b_82975_tn_0,Kennedy Center,1,43,8_244_939_21
+8,Weekday,Weekdayt_5895686_b_82975_tn_0,Kennedy Center,1,39,8_244_939_21
+8,Weekday,Weekdayt_5895684_b_82975_tn_0,Kennedy Center,1,26,8_244_939_21
+14,Saturday,Saturdayt_5894433_b_82975_tn_0,Burlington Mall/Lahey Clinic,0,9,14_939_759_32
+14,Saturday,Saturdayt_5894432_b_82975_tn_0,Burlington Mall/Lahey Clinic,0,1,14_939_759_32
+14,Saturday,Saturdayt_5894435_b_82975_tn_0,Burlington Mall/Lahey Clinic,0,18,14_939_759_32
+14,Saturday,Saturdayt_5894434_b_82975_tn_0,Burlington Mall/Lahey Clinic,0,15,14_939_759_32
+9,Weekday,Weekdayt_5893955_b_82975_tn_0,Lowell Circulator,0,47,9_939_939_23
+9,Weekday,Weekdayt_5893951_b_82975_tn_0,Lowell Circulator,0,43,9_939_939_23
+9,Weekday,Weekdayt_5893959_b_82975_tn_0,Lowell Circulator,0,21,9_939_939_23
+9,Weekday,Weekdayt_5893958_b_82975_tn_0,Lowell Circulator,0,30,9_939_939_23
+14,Saturday,Saturdayt_5894455_b_82975_tn_0,Burlington Mall/Lahey Clinic,0,25,14_939_759_32
+14,Saturday,Saturdayt_5894454_b_82975_tn_0,Burlington Mall/Lahey Clinic,0,26,14_939_759_32
+10,Saturday,Saturdayt_5894249_b_82975_tn_0,Kennedy Center,1,10,10_640_939_25
+10,Saturday,Saturdayt_5894373_b_82975_tn_0,Kennedy Center,1,28,10_640_939_25
+9,Weekday,Weekdayt_5894159_b_82975_tn_0,Lowell Circulator,0,12,9_939_939_23
+9,Weekday,Weekdayt_5893840_b_82975_tn_0,Lowell Circulator,0,10,9_939_939_23
+9,Weekday,Weekdayt_5893935_b_82975_tn_0,Lowell Circulator,0,2,9_939_939_23
+7,Saturday,Saturdayt_5894244_b_82975_tn_0,Pawtucketville/UMass Lowell North,0,7,7_939_736_18
+7,Saturday,Saturdayt_5894245_b_82975_tn_0,Pawtucketville/UMass Lowell North,0,13,7_939_736_18
+7,Saturday,Saturdayt_5894314_b_82975_tn_0,Kennedy Center,1,14,7_736_939_19
+7,Saturday,Saturdayt_5894178_b_82975_tn_0,Pawtucketville/UMass Lowell North,0,24,7_939_736_18
+7,Saturday,Saturdayt_5894399_b_82975_tn_0,Kennedy Center,1,22,7_736_939_19
+7,Saturday,Saturdayt_5894400_b_82975_tn_0,Kennedy Center,1,2,7_736_939_19
+7,Saturday,Saturdayt_5894248_b_82975_tn_0,Kennedy Center,1,11,7_736_939_19
+7,Saturday,Saturdayt_5894179_b_82975_tn_0,Kennedy Center,1,7,7_736_939_19
+7,Saturday,Saturdayt_5894356_b_82975_tn_0,Pawtucketville/UMass Lowell North,0,11,7_939_736_18
+7,Saturday,Saturdayt_5894370_b_82975_tn_0,Pawtucketville/UMass Lowell North,0,22,7_939_736_18
+7,Saturday,Saturdayt_5894299_b_82975_tn_0,Pawtucketville/UMass Lowell North,0,3,7_939_736_18
+7,Saturday,Saturdayt_5894335_b_82975_tn_0,Pawtucketville/UMass Lowell North,0,2,7_939_736_18
+14,Weekday,Weekdayt_5894140_b_82975_tn_0,Kennedy Center,1,15,14_759_939_33
+14,Weekday,Weekdayt_5894138_b_82975_tn_0,Kennedy Center,1,9,14_759_939_33
+14,Weekday,Weekdayt_5894147_b_82975_tn_0,Kennedy Center,1,1,14_759_939_33
+14,Weekday,Weekdayt_5894141_b_82975_tn_0,Kennedy Center,1,30,14_759_939_33
+14,Weekday,Weekdayt_5894150_b_82975_tn_0,Kennedy Center,1,29,14_759_939_33
+6,Saturday,Saturdayt_5894241_b_82975_tn_0,Kennedy Center,1,2,6_885_939_17
+14,Weekday,Weekdayt_5894149_b_82975_tn_0,Kennedy Center,1,15,14_759_939_33
+15,Weekday,Weekdayt_5894458_b_82975_tn_0,Chelmsford/Westford via Rte. 129/110,0,22,15_939_372_34
+6,Saturday,Saturdayt_5894243_b_82975_tn_0,Kennedy Center,1,27,6_885_939_17
+6,Saturday,Saturdayt_5894242_b_82975_tn_0,Kennedy Center,1,12,6_885_939_17
+14,Weekday,Weekdayt_5894153_b_82975_tn_0,Kennedy Center,1,51,14_759_939_33
+17,Saturday,Saturdayt_5894440_b_82975_tn_0,North Chelmsford via Middlesex Street,0,28,17_939_157_40
+16,Saturday,Saturdayt_5894338_b_82975_tn_0,Kennedy Center,1,6,16_710_939_38
+17,Saturday,Saturdayt_5894185_b_82975_tn_0,Kennedy Center,1,17,17_157_939_41
+17,Saturday,Saturdayt_5894332_b_82975_tn_0,North Chelmsford via Middlesex Street,0,1,17_939_157_40
+17,Saturday,Saturdayt_5894439_b_82975_tn_0,Kennedy Center,1,21,17_157_939_41
+17,Saturday,Saturdayt_5894410_b_82975_tn_0,Kennedy Center,1,25,17_157_939_41
+14,Weekday,Weekdayt_5894132_b_82975_tn_0,Kennedy Center,1,40,14_759_939_33
+14,Weekday,Weekdayt_5894123_b_82975_tn_0,Kennedy Center,1,40,14_759_939_33
+18,Weekday,Weekdayt_5894111_b_82975_tn_0,Downtown Shuttle,0,49,18_939_756_42
+4,Saturday,Saturdayt_5894277_b_82975_tn_0,Kennedy Center,1,21,4_206_939_11
+18,Weekday,Weekdayt_5894055_b_82975_tn_0,Downtown Shuttle,0,42,18_939_756_42
+4,Saturday,Saturdayt_5894259_b_82975_tn_0,Kennedy Center,1,21,4_206_939_11
+4,Saturday,Saturdayt_5894398_b_82975_tn_0,Kennedy Center,1,6,4_206_939_11
+4,Saturday,Saturdayt_5894295_b_82975_tn_0,Kennedy Center,1,21,4_206_939_11
+4,Weekday,Weekdayt_5894019_b_82975_tn_0,Kennedy Center,1,18,4_206_939_9
+5,Saturday,Saturdayt_5894379_b_82975_tn_0,Westford Street/Drum Hill,0,22,5_939_710_15
+5,Saturday,Saturdayt_5894235_b_82975_tn_0,Westford Street/Drum Hill,0,20,5_939_710_15
+10,Saturday,Saturdayt_5894354_b_82975_tn_0,Kennedy Center,1,18,10_640_939_25
+5,Saturday,Saturdayt_5894378_b_82975_tn_0,Westford Street/Drum Hill,0,22,5_939_710_15
+6,Saturday,Saturdayt_5894171_b_82975_tn_0,Kennedy Center,1,29,6_885_939_17
+15,Weekday,Weekdayt_5893856_b_82975_tn_0,Chelmsford/Westford via Rte. 129/110,0,3,15_939_372_34
+6,Saturday,Saturdayt_5894169_b_82975_tn_0,Kennedy Center,1,14,6_885_939_17
+15,Weekday,Weekdayt_5893844_b_82975_tn_0,Chelmsford/Westford via Rte. 129/110,0,26,15_939_372_34
+6,Weekday,Weekdayt_5893941_b_82975_tn_0,Kennedy Center,1,24,6_885_939_17
+4,Saturday,Saturdayt_5894222_b_82975_tn_0,Kennedy Center,1,23,4_206_939_11
+4,Saturday,Saturdayt_5894369_b_82975_tn_0,Kennedy Center,1,29,4_206_939_11
+15,Weekday,Weekdayt_5893858_b_82975_tn_0,Chelmsford/Westford via Rte. 129/110,0,21,15_939_372_34
+3,Weekday,Weekdayt_5893974_b_82975_tn_0,South Lowell,0,9,3_939_1015_5
+4,Saturday,Saturdayt_5894224_b_82975_tn_0,Kennedy Center,1,23,4_206_939_11
+3,Weekday,Weekdayt_5895528_b_82975_tn_0,South Lowell,0,43,3_939_1015_5
+4,Saturday,Saturdayt_5894223_b_82975_tn_0,Kennedy Center,1,23,4_206_939_11
+18,Weekday,Weekdayt_5894009_b_82975_tn_0,Downtown Shuttle,0,34,18_939_756_42
+4,Saturday,Saturdayt_5894226_b_82975_tn_0,Kennedy Center,1,21,4_206_939_11
+4,Saturday,Saturdayt_5894225_b_82975_tn_0,Kennedy Center,1,29,4_206_939_11
+3,Weekday,Weekdayt_5893834_b_82975_tn_0,South Lowell,0,6,3_939_1015_5
+21,Weekday,WeekdayRoute 21 trip 6,,1,7,21_694_918
+21,Weekday,WeekdayRoute 21 trip 7,,0,5,21_918_694
+21,Weekday,WeekdayRoute 21 trip 3,,0,7,21_918_694
+21,Weekday,WeekdayRoute 21 trip 5,,0,7,21_918_694
+21,Weekday,WeekdayRoute 21 trip 2,,1,7,21_694_918
+21,Weekday,WeekdayRoute 21 trip 1,,0,7,21_918_694
+13,Weekday,Weekdayt_5893963_b_82975_tn_0,Kennedy Center,1,24,13_272_939_31
+18,Saturday,Saturdayt_5894196_b_82975_tn_0,Kennedy Center,1,3,18_756_939_43
+21,Weekday,WeekdayRoute 21 trip 14,,1,5,21_694_918
+18,Saturday,Saturdayt_5894195_b_82975_tn_0,Kennedy Center,1,25,18_756_939_43
+21,Weekday,WeekdayRoute 21 trip 15,,0,34,21_918_694
+21,Weekday,WeekdayRoute 21 trip 12,,1,5,21_694_918
+18,Saturday,Saturdayt_5894198_b_82975_tn_0,Kennedy Center,1,20,18_756_939_43
+21,Weekday,WeekdayRoute 21 trip 13,,0,5,21_918_694
+18,Saturday,Saturdayt_5894197_b_82975_tn_0,Kennedy Center,1,20,18_756_939_43
+18,Saturday,Saturdayt_5894200_b_82975_tn_0,Kennedy Center,1,15,18_756_939_43
+21,Weekday,WeekdayRoute 21 trip 10,,1,5,21_694_918
+18,Saturday,Saturdayt_5894199_b_82975_tn_0,Kennedy Center,1,1,18_756_939_43
+21,Weekday,WeekdayRoute 21 trip 11,,0,5,21_918_694
+21,Weekday,WeekdayRoute 21 trip 8,,1,5,21_694_918
+18,Saturday,Saturdayt_5894201_b_82975_tn_0,Kennedy Center,1,31,18_756_939_43
+21,Weekday,WeekdayRoute 21 trip 9,,0,5,21_918_694
+7,Weekday,Weekdayt_5893865_b_82975_tn_0,Pawtucketville/UMass Lowell North,0,3,7_939_736_18
+7,Weekday,Weekdayt_5895650_b_82975_tn_0,Pawtucketville/UMass Lowell North,0,50,7_939_736_18
+7,Weekday,Weekdayt_5893924_b_82975_tn_0,Pawtucketville/UMass Lowell North,0,44,7_939_736_18
+5,Saturday,Saturdayt_5894415_b_82975_tn_0,Kennedy Center,1,7,5_710_939_14
+5,Saturday,Saturdayt_5894358_b_82975_tn_0,Kennedy Center,1,20,5_710_939_14
+16,Saturday,Saturdayt_5894413_b_82975_tn_0,Kennedy Center,1,11,16_710_939_38
+5,Saturday,Saturdayt_5894416_b_82975_tn_0,Kennedy Center,1,11,5_710_939_14
+7,Weekday,Weekdayt_5895643_b_82975_tn_0,Pawtucketville/UMass Lowell North,0,8,7_939_736_18
+9,Weekday,Weekdayt_5895698_b_82975_tn_0,Lowell Circulator,0,8,9_939_939_23
+7,Weekday,Weekdayt_5893965_b_82975_tn_0,Kennedy Center,1,45,7_736_939_19
+7,Weekday,Weekdayt_5895654_b_82975_tn_0,Kennedy Center,1,32,7_736_939_19
+7,Weekday,Weekdayt_5895664_b_82975_tn_0,Kennedy Center,1,41,7_736_939_19
+7,Weekday,Weekdayt_5893952_b_82975_tn_0,Kennedy Center,1,36,7_736_939_19
+7,Weekday,Weekdayt_5893874_b_82975_tn_0,Kennedy Center,1,1,7_736_939_19
+7,Weekday,Weekdayt_5895665_b_82975_tn_0,Kennedy Center,1,39,7_736_939_19
+7,Weekday,Weekdayt_5894043_b_82975_tn_0,Kennedy Center,1,45,7_736_939_19
+7,Weekday,Weekdayt_5893871_b_82975_tn_0,Kennedy Center,1,44,7_736_939_19
+14,Weekday,Weekdayt_5893984_b_82975_tn_0,Burlington Mall/Lahey Clinic,0,4,14_939_759_32
+2,Weekday,Weekdayt_5894034_b_82975_tn_0,Belvidere,0,38,2_939_928_3
+7,Weekday,Weekdayt_5895659_b_82975_tn_0,Kennedy Center,1,27,7_736_939_19
+14,Weekday,Weekdayt_5893991_b_82975_tn_0,Burlington Mall/Lahey Clinic,0,39,14_939_759_32
+7,Weekday,Weekdayt_5895661_b_82975_tn_0,Kennedy Center,1,27,7_736_939_19
+7,Weekday,Weekdayt_5895660_b_82975_tn_0,Kennedy Center,1,4,7_736_939_19
+7,Weekday,Weekdayt_5895663_b_82975_tn_0,Kennedy Center,1,50,7_736_939_19
+7,Weekday,Weekdayt_5895662_b_82975_tn_0,Kennedy Center,1,44,7_736_939_19
+6,Weekday,Weekdayt_5895640_b_82975_tn_0,Kennedy Center,1,35,6_885_939_17
+18,Weekday,Weekdayt_5893804_b_82975_tn_0,Downtown Shuttle,0,33,18_939_756_42
+21,Weekday,WeekdayRoute 21 trip 21,,1,18,21_694_918
+6,Weekday,Weekdayt_5894155_b_82975_tn_0,Kennedy Center,1,32,6_885_939_17
+21,Weekday,WeekdayRoute 21 trip 18,,1,34,21_694_918
+18,Saturday,Saturdayt_5894192_b_82975_tn_0,Kennedy Center,1,25,18_756_939_43
+21,Weekday,WeekdayRoute 21 trip 19,,0,18,21_918_694
+18,Saturday,Saturdayt_5894191_b_82975_tn_0,Kennedy Center,1,19,18_756_939_43
+21,Weekday,WeekdayRoute 21 trip 16,,1,34,21_694_918
+18,Saturday,Saturdayt_5894194_b_82975_tn_0,Kennedy Center,1,18,18_756_939_43
+21,Weekday,WeekdayRoute 21 trip 17,,0,34,21_918_694
+18,Saturday,Saturdayt_5894193_b_82975_tn_0,Kennedy Center,1,3,18_756_939_43
+1,Saturday,Saturdayt_5895360_b_82975_tn_0,Christian Hill,0,16,1_939_862_0
+18,Weekday,Weekdayt_5893795_b_82975_tn_0,Downtown Shuttle,0,19,18_939_756_42
+1,Saturday,Saturdayt_5895359_b_82975_tn_0,Christian Hill,0,13,1_939_862_0
+18,Weekday,Weekdayt_5893791_b_82975_tn_0,Downtown Shuttle,0,47,18_939_756_42
+1,Saturday,Saturdayt_5895363_b_82975_tn_0,Christian Hill,0,8,1_939_862_0
+3,Weekday,Weekdayt_5895530_b_82975_tn_0,Kennedy Center,1,6,3_1015_939_6
+1,Saturday,Saturdayt_5895361_b_82975_tn_0,Christian Hill,0,13,1_939_862_0
+3,Weekday,Weekdayt_5895539_b_82975_tn_0,Kennedy Center,1,45,3_1015_939_6
+10,Saturday,Saturdayt_5894180_b_82975_tn_0,Dracut/Tyngsboro,0,17,10_939_640_24
+18,Weekday,Weekdayt_5893798_b_82975_tn_0,Downtown Shuttle,0,37,18_939_756_42
+3,Weekday,Weekdayt_5895531_b_82975_tn_0,Kennedy Center,1,46,3_1015_939_6
+10,Saturday,Saturdayt_5894172_b_82975_tn_0,Dracut/Tyngsboro,0,16,10_939_640_24
+18,Weekday,Weekdayt_5893801_b_82975_tn_0,Downtown Shuttle,0,11,18_939_756_42
+18,Weekday,Weekdayt_5893800_b_82975_tn_0,Downtown Shuttle,0,19,18_939_756_42
+10,Saturday,Saturdayt_5894250_b_82975_tn_0,Dracut/Tyngsboro,0,18,10_939_640_24
+2,Weekday,Weekdayt_5893895_b_82975_tn_0,Belvidere,0,21,2_939_928_3
+2,Weekday,Weekdayt_5893884_b_82975_tn_0,Belvidere,0,6,2_939_928_3
+2,Weekday,Weekdayt_5893936_b_82975_tn_0,Belvidere,0,44,2_939_928_3
+2,Weekday,Weekdayt_5893907_b_82975_tn_0,Belvidere,0,29,2_939_928_3
+2,Weekday,Weekdayt_5893966_b_82975_tn_0,Belvidere,0,21,2_939_928_3
+2,Weekday,Weekdayt_5893950_b_82975_tn_0,Belvidere,0,20,2_939_928_3
+2,Weekday,Weekdayt_5894031_b_82975_tn_0,Belvidere,0,38,2_939_928_3
+2,Weekday,Weekdayt_5893997_b_82975_tn_0,Belvidere,0,41,2_939_928_3
+18,Weekday,Weekdayt_5893826_b_82975_tn_0,Downtown Shuttle,0,26,18_939_756_42
+18,Weekday,Weekdayt_5893829_b_82975_tn_0,Downtown Shuttle,0,11,18_939_756_42
+18,Weekday,Weekdayt_5893828_b_82975_tn_0,Downtown Shuttle,0,27,18_939_756_42
+18,Weekday,Weekdayt_5893847_b_82975_tn_0,Downtown Shuttle,0,35,18_939_756_42
+18,Weekday,Weekdayt_5893832_b_82975_tn_0,Downtown Shuttle,0,39,18_939_756_42
+2,Weekday,Weekdayt_5893889_b_82975_tn_0,Belvidere,0,6,2_939_928_3
+18,Weekday,Weekdayt_5893919_b_82975_tn_0,Downtown Shuttle,0,49,18_939_756_42
+19,Weekday,Weekdayt_795167_b_85977_tn_4,Kennedy Center,1,31,19_38_939
+19,Weekday,Weekdayt_895167_b_85977_tn_4,Kennedy Center,1,25,19_38_939
+19,Weekday,Weekdayt_595167_b_85977_tn_4,Kennedy Center,1,52,19_38_939
+19,Weekday,Weekdayt_695167_b_85977_tn_4,Kennedy Center,1,17,19_38_939
+19,Weekday,Weekdayt_395167_b_85977_tn_4,Kennedy Center,1,42,19_38_939
+19,Weekday,Weekdayt_495167_b_85977_tn_4,Kennedy Center,1,17,19_38_939
+7,Weekday,Weekdayt_5894236_b_82975_tn_0,Kennedy Center,1,15,7_736_939_19
+7,Weekday,Weekdayt_5894457_b_82975_tn_0,Kennedy Center,1,3,7_736_939_19
+7,Weekday,Weekdayt_5894017_b_82975_tn_0,Kennedy Center,1,35,7_736_939_19
+7,Weekday,Weekdayt_5895656_b_82975_tn_0,Kennedy Center,1,8,7_736_939_19
+7,Weekday,Weekdayt_5895655_b_82975_tn_0,Kennedy Center,1,37,7_736_939_19
+19,Weekday,Weekdayt_335167_b_85977_tn_4,Kennedy Center,1,22,19_38_939
+19,Weekday,Weekdayt_345167_b_85977_tn_4,Kennedy Center,1,20,19_38_939
+19,Weekday,Weekdayt_315167_b_85977_tn_4,Kennedy Center,1,19,19_38_939
+19,Weekday,Weekdayt_325167_b_85977_tn_4,Kennedy Center,1,40,19_38_939
+19,Weekday,Weekdayt_995167_b_85977_tn_4,Kennedy Center,1,31,19_38_939
+19,Weekday,Weekdayt_305167_b_85977_tn_4,Kennedy Center,1,33,19_38_939
+5,Weekday,Weekdayt_5893985_b_82975_tn_0,Kennedy Center,1,15,5_710_939_14
+17,Saturday,Saturdayt_5894305_b_82975_tn_0,North Chelmsford via Middlesex Street,0,26,17_939_157_40
+5,Weekday,Weekdayt_5893999_b_82975_tn_0,Kennedy Center,1,36,5_710_939_14
+19,Saturday,Saturdayt_295168_b_85977_tn_2,Kennedy Center,1,8,19_38_939
+19,Saturday,Saturdayt_295168_b_85977_tn_3,Kennedy Center,1,14,19_38_939
+5,Weekday,Weekdayt_5893979_b_82975_tn_0,Kennedy Center,1,3,5_710_939_14
+19,Saturday,Saturdayt_195167_b_85977_tn_1,Pheasant Lane Mall,0,12,19_939_38
+19,Saturday,Saturdayt_295168_b_85977_tn_1,Kennedy Center,1,13,19_38_939
+19,Saturday,Saturdayt_603969_b_85977_tn_4,Pheasant Lane Mall,0,29,19_939_38
+19,Saturday,Saturdayt_395167_b_85977_tn_1,Pheasant Lane Mall,0,5,19_939_38
+6,Weekday,Weekdayt_5894090_b_82975_tn_0,Kennedy Center,1,49,6_885_939_17
+2,Saturday,Saturdayt_5894389_b_82975_tn_0,Kennedy Center,1,23,2_928_939_4
+6,Weekday,Weekdayt_5894088_b_82975_tn_0,Kennedy Center,1,4,6_885_939_17
+6,Weekday,Weekdayt_5894154_b_82975_tn_0,Kennedy Center,1,49,6_885_939_17
+6,Weekday,Weekdayt_5894093_b_82975_tn_0,Kennedy Center,1,28,6_885_939_17
+17,Saturday,Saturdayt_5894377_b_82975_tn_0,North Chelmsford via Middlesex Street,0,17,17_939_157_40
+6,Weekday,Weekdayt_5894105_b_82975_tn_0,Kennedy Center,1,19,6_885_939_17
+6,Weekday,Weekdayt_5894116_b_82975_tn_0,Kennedy Center,1,49,6_885_939_17
+6,Weekday,Weekdayt_5894099_b_82975_tn_0,Kennedy Center,1,24,6_885_939_17
+17,Saturday,Saturdayt_5894183_b_82975_tn_0,North Chelmsford via Middlesex Street,0,10,17_939_157_40
+17,Saturday,Saturdayt_5894441_b_82975_tn_0,North Chelmsford via Middlesex Street,0,25,17_939_157_40
+6,Weekday,Weekdayt_5894104_b_82975_tn_0,Kennedy Center,1,28,6_885_939_17
+15,Saturday,Saturdayt_6894291_b_82975_tn_1,Chelmsford/Westford via Rte. 129/110,0,5,15_939_372_34
+15,Saturday,Saturdayt_6895706_b_82975_tn_0,Chelmsford/Westford via Rte. 129/110,0,15,15_939_372_34
+9,Saturday,Saturdayt_6894282_b_82975_tn_0,Lowell Circulator,0,21,9_939_939_23
+19,Saturday,Saturdayt_603969_b_85977_tn_1,Pheasant Lane Mall,0,13,19_939_38
+19,Saturday,Saturdayt_603969_b_85977_tn_2,Pheasant Lane Mall,0,8,19_939_38
+16,Saturday,Saturdayt_6894293_b_82975_tn_0,Chelmsford via Chelmsford Street,0,5,16_939_710_36
+16,Saturday,Saturdayt_6894413_b_82975_tn_0,Kennedy Center,1,19,16_710_939_38
+15,Saturday,Saturdayt_6894385_b_82975_tn_3,Kennedy Center,1,15,15_372_939_35
+15,Saturday,Saturdayt_6894287_b_82975_tn_0,Kennedy Center,1,11,15_372_939_35
+15,Saturday,Saturdayt_6894292_b_82975_tn_1,Chelmsford/Westford via Rte. 129/110,0,19,15_939_372_34
+15,Saturday,Saturdayt_6894385_b_82975_tn_1,Kennedy Center,1,5,15_372_939_35
+16,Weekday,Weekdayt_5894160_b_82975_tn_0,Kennedy Center,1,43,16_710_939_38
+16,Weekday,Weekdayt_5894145_b_82975_tn_0,Kennedy Center,1,7,16_710_939_38
+7,Weekday,Weekdayt_5895657_b_82975_tn_0,Kennedy Center,1,47,7_736_939_19
+10,Saturday,Saturdayt_5894181_b_82975_tn_0,Kennedy Center,1,17,10_640_939_25
+13,Saturday,Saturdayt_5894182_b_82975_tn_0,Kennedy Center,1,16,13_272_939_31
+1,Saturday,Saturdayt_5894166_b_82975_tn_0,Kennedy Center,1,13,1_862_939_2
+7,Weekday,Weekdayt_5895658_b_82975_tn_0,Kennedy Center,1,8,7_736_939_19
+1,Saturday,Saturdayt_5894409_b_82975_tn_0,Kennedy Center,1,8,1_862_939_2
+18,Weekday,Weekdayt_5893863_b_82975_tn_0,Kennedy Center,1,47,18_756_939_43
+18,Weekday,Weekdayt_5893790_b_82975_tn_0,Kennedy Center,1,35,18_756_939_43
+5,Weekday,Weekdayt_5895593_b_82975_tn_0,Westford Street/Drum Hill,0,8,5_939_710_12
+18,Weekday,Weekdayt_5893785_b_82975_tn_0,Kennedy Center,1,19,18_756_939_43
+16,Weekday,Weekdayt_5893882_b_82975_tn_0,Kennedy Center,1,8,16_710_939_38
+5,Weekday,Weekdayt_5893862_b_82975_tn_0,Westford Street/Drum Hill,0,36,5_939_710_12
+16,Weekday,Weekdayt_5894005_b_82975_tn_0,Kennedy Center,1,25,16_710_939_38
+16,Weekday,Weekdayt_5893978_b_82975_tn_0,Kennedy Center,1,43,16_710_939_38
+6,Weekday,Weekdayt_5895627_b_82975_tn_0,Broadway/UMass Lowell,0,49,6_939_885_16
+2,Saturday,Saturdayt_5894311_b_82975_tn_0,Kennedy Center,1,23,2_928_939_4
+2,Saturday,Saturdayt_5894288_b_82975_tn_0,Kennedy Center,1,4,2_928_939_4
+6,Weekday,Weekdayt_5895626_b_82975_tn_0,Broadway/UMass Lowell,0,19,6_939_885_16
+2,Saturday,Saturdayt_5894346_b_82975_tn_0,Kennedy Center,1,21,2_928_939_4
+6,Weekday,Weekdayt_5895629_b_82975_tn_0,Broadway/UMass Lowell,0,27,6_939_885_16
+6,Weekday,Weekdayt_5895628_b_82975_tn_0,Broadway/UMass Lowell,0,19,6_939_885_16
+2,Saturday,Saturdayt_5894345_b_82975_tn_0,Kennedy Center,1,18,2_928_939_4
+2,Saturday,Saturdayt_5894420_b_82975_tn_0,Kennedy Center,1,23,2_928_939_4
+6,Weekday,Weekdayt_5895620_b_82975_tn_0,Broadway/UMass Lowell,0,49,6_939_885_16
+2,Saturday,Saturdayt_5894368_b_82975_tn_0,Kennedy Center,1,21,2_928_939_4
+6,Weekday,Weekdayt_5895619_b_82975_tn_0,Broadway/UMass Lowell,0,4,6_939_885_16
+2,Saturday,Saturdayt_5894419_b_82975_tn_0,Kennedy Center,1,9,2_928_939_4
+6,Weekday,Weekdayt_5894087_b_82975_tn_0,Kennedy Center,1,27,6_885_939_17
+6,Weekday,Weekdayt_5895617_b_82975_tn_0,Broadway/UMass Lowell,0,35,6_939_885_16
+2,Saturday,Saturdayt_5894418_b_82975_tn_0,Kennedy Center,1,23,2_928_939_4
+1,Saturday,Saturdayt_5894327_b_82975_tn_0,Kennedy Center,1,9,1_862_939_2
+1,Saturday,Saturdayt_5894309_b_82975_tn_0,Kennedy Center,1,16,1_862_939_2
+1,Saturday,Saturdayt_5894344_b_82975_tn_0,Kennedy Center,1,16,1_862_939_2
+1,Saturday,Saturdayt_5894347_b_82975_tn_0,Kennedy Center,1,13,1_862_939_2
+6,Weekday,Weekdayt_5895623_b_82975_tn_0,Broadway/UMass Lowell,0,28,6_939_885_16
+1,Saturday,Saturdayt_5894365_b_82975_tn_0,Kennedy Center,1,30,1_862_939_2
+6,Weekday,Weekdayt_5895618_b_82975_tn_0,Broadway/UMass Lowell,0,49,6_939_885_16
+1,Saturday,Saturdayt_5894341_b_82975_tn_0,Kennedy Center,1,4,1_862_939_2
+6,Weekday,Weekdayt_5895625_b_82975_tn_0,Broadway/UMass Lowell,0,28,6_939_885_16
+2,Saturday,Saturdayt_5894417_b_82975_tn_0,Kennedy Center,1,29,2_928_939_4
+1,Saturday,Saturdayt_5894388_b_82975_tn_0,Kennedy Center,1,16,1_862_939_2
+6,Weekday,Weekdayt_5895624_b_82975_tn_0,Broadway/UMass Lowell,0,24,6_939_885_16
+14,Saturday,Saturdayt_5894451_b_82975_tn_0,Kennedy Center,1,9,14_759_939_33
+14,Saturday,Saturdayt_5894453_b_82975_tn_0,Kennedy Center,1,18,14_759_939_33
+4,Weekday,Weekdayt_5895559_b_82975_tn_0,Highlands via Stevens,0,29,4_939_206_8
+7,Weekday,Weekdayt_5893972_b_82975_tn_0,Pawtucketville/UMass Lowell North,0,35,7_939_736_18
+14,Saturday,Saturdayt_5894452_b_82975_tn_0,Kennedy Center,1,25,14_759_939_33
+4,Weekday,Weekdayt_7895559_b_82975_tn_0,Highlands via Stevens,0,1,4_939_206_8
+4,Weekday,Weekdayt_9895559_b_82975_tn_0,Highlands via Stevens,0,6,4_939_206_8
+5,Weekday,Weekdayt_5894042_b_82975_tn_0,Westford Street/Drum Hill,0,40,5_939_710_12
+5,Weekday,Weekdayt_5894059_b_82975_tn_0,Westford Street/Drum Hill,0,35,5_939_710_12
+9,Weekday,Weekdayt_5893967_b_82975_tn_0,Lowell Circulator,0,44,9_939_939_23
+18,Weekday,Weekdayt_5893813_b_82975_tn_0,Kennedy Center,1,34,18_756_939_43
+18,Saturday,Saturdayt_5894211_b_82975_tn_0,Kennedy Center,1,25,18_756_939_43
+4,Weekday,Weekdayt_6895560_b_82975_tn_0,Highlands via Stevens,0,48,4_939_206_8
+15,Saturday,Saturdayt_5895718_b_82975_tn_0,Kennedy Center,1,19,15_372_939_35
+4,Weekday,Weekdayt_8895559_b_82975_tn_0,Highlands via Stevens,0,6,4_939_206_8
+3,Weekday,Weekdayt_5894474_b_82975_tn_0,South Lowell,0,45,3_939_1015_5
+5,Saturday,Saturdayt_5894412_b_82975_tn_0,Westford Street/Drum Hill,0,11,5_939_710_15
+4,Weekday,Weekdayt_6895559_b_82975_tn_0,Highlands via Stevens,0,1,4_939_206_8
+18,Saturday,Saturdayt_5894276_b_82975_tn_0,Kennedy Center,1,20,18_756_939_43
+3,Weekday,Weekdayt_5895542_b_82975_tn_0,Kennedy Center,1,45,3_1015_939_6
+3,Weekday,Weekdayt_6895530_b_82975_tn_0,South Lowell,0,52,3_939_1015_5
+5,Saturday,Saturdayt_5894411_b_82975_tn_0,Westford Street/Drum Hill,0,14,5_939_710_15
+6,Saturday,Saturdayt_5895635_b_82975_tn_0,Broadway/UMass Lowell,0,17,6_939_885_16
+17,Weekday,Weekdayt_5895714_b_82975_tn_0,North Chelmsford via Middlesex Street,0,49,17_939_157_40
+6,Saturday,Saturdayt_5895636_b_82975_tn_0,Broadway/UMass Lowell,0,7,6_939_885_16
+17,Weekday,Weekdayt_5894117_b_82975_tn_0,North Chelmsford via Middlesex Street,0,24,17_939_157_40
+17,Weekday,Weekdayt_5894008_b_82975_tn_0,Kennedy Center,1,33,17_157_939_41
+6,Saturday,Saturdayt_5895630_b_82975_tn_0,Broadway/UMass Lowell,0,14,6_939_885_16
+17,Weekday,Weekdayt_5893906_b_82975_tn_0,Kennedy Center,1,24,17_157_939_41
+6,Saturday,Saturdayt_5895634_b_82975_tn_0,Broadway/UMass Lowell,0,19,6_939_885_16
+17,Weekday,Weekdayt_5894069_b_82975_tn_0,Kennedy Center,1,13,17_157_939_41
+17,Weekday,Weekdayt_5894010_b_82975_tn_0,Kennedy Center,1,49,17_157_939_41
+6,Saturday,Saturdayt_5895631_b_82975_tn_0,Broadway/UMass Lowell,0,31,6_939_885_16
+17,Weekday,Weekdayt_5893943_b_82975_tn_0,Kennedy Center,1,27,17_157_939_41
+17,Weekday,Weekdayt_5893995_b_82975_tn_0,Kennedy Center,1,49,17_157_939_41
+10,Weekday,Weekdayt_5894062_b_82975_tn_0,Kennedy Center,1,30,10_640_939_25
+10,Weekday,Weekdayt_5894049_b_82975_tn_0,Kennedy Center,1,16,10_640_939_25
+5,Weekday,Weekdayt_5894110_b_82975_tn_0,Kennedy Center,1,19,5_710_939_14
+5,Weekday,Weekdayt_5895606_b_82975_tn_0,Kennedy Center,1,39,5_710_939_14
+5,Weekday,Weekdayt_5894060_b_82975_tn_0,Kennedy Center,1,40,5_710_939_14
+6,Saturday,Saturdayt_5895639_b_82975_tn_0,Broadway/UMass Lowell,0,27,6_939_885_16
+5,Weekday,Weekdayt_5894084_b_82975_tn_0,Kennedy Center,1,28,5_710_939_14
+6,Saturday,Saturdayt_5895633_b_82975_tn_0,Broadway/UMass Lowell,0,1,6_939_885_16
+6,Saturday,Saturdayt_5895637_b_82975_tn_0,Broadway/UMass Lowell,0,2,6_939_885_16
+5,Weekday,Weekdayt_5894015_b_82975_tn_0,Kennedy Center,1,47,5_710_939_14
+6,Saturday,Saturdayt_5895638_b_82975_tn_0,Broadway/UMass Lowell,0,12,6_939_885_16
+5,Weekday,Weekdayt_5894029_b_82975_tn_0,Kennedy Center,1,34,5_710_939_14
+21,Saturday,SaturdayRoute 21 trip 42,,1,30,21_694_918
+5,Weekday,Weekdayt_5894100_b_82975_tn_0,Westford Street/Drum Hill,0,40,5_939_710_12
+5,Weekday,Weekdayt_5896981_b_82975_tn_0,Westford Street/Drum Hill,0,32,5_1019_710_13
+21,Saturday,SaturdayRoute 21 trip 43,,0,30,21_918_694
+5,Weekday,Weekdayt_5894085_b_82975_tn_0,Westford Street/Drum Hill,0,28,5_939_710_12
+21,Saturday,SaturdayRoute 21 trip 40,,1,24,21_694_918
+21,Saturday,SaturdayRoute 21 trip 41,,0,30,21_918_694
+5,Weekday,Weekdayt_5894086_b_82975_tn_0,Westford Street/Drum Hill,0,19,5_939_710_12
+5,Weekday,Weekdayt_5894083_b_82975_tn_0,Westford Street/Drum Hill,0,31,5_939_710_12
+21,Saturday,SaturdayRoute 21 trip 38,,1,24,21_694_918
+5,Weekday,Weekdayt_5895595_b_82975_tn_0,Westford Street/Drum Hill,0,28,5_939_710_12
+21,Saturday,SaturdayRoute 21 trip 39,,0,24,21_918_694
+6,Saturday,Saturdayt_5894240_b_82975_tn_0,Kennedy Center,1,7,6_885_939_17
+5,Weekday,Weekdayt_5895594_b_82975_tn_0,Westford Street/Drum Hill,0,1,5_939_710_12
+5,Weekday,Weekdayt_5894079_b_82975_tn_0,Westford Street/Drum Hill,0,45,5_939_710_12
+21,Saturday,SaturdayRoute 21 trip 37,,0,24,21_918_694
+17,Weekday,Weekdayt_5893851_b_82975_tn_0,Kennedy Center,1,14,17_157_939_41
+17,Weekday,Weekdayt_5894063_b_82975_tn_0,Kennedy Center,1,16,17_157_939_41
+17,Weekday,Weekdayt_5893962_b_82975_tn_0,Kennedy Center,1,49,17_157_939_41
+17,Weekday,Weekdayt_5893954_b_82975_tn_0,Kennedy Center,1,19,17_157_939_41
+17,Weekday,Weekdayt_5894461_b_82975_tn_0,Kennedy Center,1,41,17_157_939_41
+17,Weekday,Weekdayt_5894144_b_82975_tn_0,Kennedy Center,1,10,17_157_939_41
+17,Weekday,Weekdayt_5895716_b_82975_tn_0,Kennedy Center,1,49,17_157_939_41
+21,Saturday,SaturdayRoute 21 trip 44,,1,30,21_694_918
+17,Weekday,Weekdayt_5894003_b_82975_tn_0,Kennedy Center,1,10,17_157_939_41
+18,Weekday,Weekdayt_5893802_b_82975_tn_0,Kennedy Center,1,19,18_756_939_43
+18,Weekday,Weekdayt_5893827_b_82975_tn_0,Kennedy Center,1,26,18_756_939_43
+18,Weekday,Weekdayt_5893799_b_82975_tn_0,Kennedy Center,1,37,18_756_939_43
+3,Weekday,Weekdayt_6895592_b_82975_tn_0,Kennedy Center,1,52,3_1015_939_6
+18,Weekday,Weekdayt_5893803_b_82975_tn_0,Kennedy Center,1,11,18_756_939_43
+10,Weekday,Weekdayt_5894047_b_82975_tn_0,Kennedy Center,1,25,10_640_939_25
+10,Weekday,Weekdayt_5894026_b_82975_tn_0,Kennedy Center,1,22,10_640_939_25
+7,Weekday,Weekdayt_5895646_b_82975_tn_0,Pawtucketville/UMass Lowell North,0,27,7_939_736_18
+7,Weekday,Weekdayt_5895647_b_82975_tn_0,Pawtucketville/UMass Lowell North,0,4,7_939_736_18
+7,Weekday,Weekdayt_5895645_b_82975_tn_0,Pawtucketville/UMass Lowell North,0,8,7_939_736_18
+7,Weekday,Weekdayt_5894064_b_82975_tn_0,Pawtucketville/UMass Lowell North,0,35,7_939_736_18
+7,Weekday,Weekdayt_5895641_b_82975_tn_0,Pawtucketville/UMass Lowell North,0,1,7_939_736_18
+2,Saturday,Saturdayt_5894387_b_82975_tn_0,Belvidere,0,18,2_939_928_3
+16,Saturday,Saturdayt_5894393_b_82975_tn_0,Chelmsford via Chelmsford Street,0,19,16_939_710_36
+2,Saturday,Saturdayt_5894384_b_82975_tn_0,Belvidere,0,4,2_939_928_3
+2,Saturday,Saturdayt_5894386_b_82975_tn_0,Belvidere,0,21,2_939_928_3
+8,Saturday,Saturdayt_5894218_b_82975_tn_0,Centralville,0,20,8_939_741_22
+20,Weekday,Weekdayt_6106216_b_83029_tn_0,Kennedy Center,1,11,20_976_939
+8,Saturday,Saturdayt_5894219_b_82975_tn_0,Centralville,0,14,8_939_741_22
+20,Weekday,Weekdayt_6106215_b_83029_tn_0,Kennedy Center,1,2,20_976_939
+8,Saturday,Saturdayt_5894216_b_82975_tn_0,Centralville,0,11,8_939_741_22
+20,Weekday,Weekdayt_6106218_b_83029_tn_0,Kennedy Center,1,11,20_976_939
+8,Saturday,Saturdayt_5894217_b_82975_tn_0,Centralville,0,29,8_939_741_22
+20,Weekday,Weekdayt_6106217_b_83029_tn_0,Kennedy Center,1,2,20_976_939
+20,Weekday,Weekdayt_6106220_b_83029_tn_0,Kennedy Center,1,11,20_976_939
+8,Saturday,Saturdayt_5894215_b_82975_tn_0,Centralville,0,11,8_939_741_22
+20,Weekday,Weekdayt_6106219_b_83029_tn_0,Kennedy Center,1,2,20_976_939
+21,Saturday,SaturdayRoute 21 trip 45,,0,30,21_918_694
+21,Saturday,SaturdayRoute 21 trip 46,,1,30,21_694_918
+16,Saturday,Saturdayt_5894278_b_82975_tn_0,Kennedy Center,1,31,16_710_939_38
+16,Saturday,Saturdayt_5894312_b_82975_tn_0,Kennedy Center,1,5,16_710_939_38
+8,Weekday,Weekdayt_5895676_b_82975_tn_0,Kennedy Center,1,46,8_244_939_21
+16,Saturday,Saturdayt_5894390_b_82975_tn_0,Kennedy Center,1,5,16_710_939_38
+16,Saturday,Saturdayt_5894380_b_82975_tn_0,Kennedy Center,1,4,16_710_939_38
+16,Saturday,Saturdayt_5894339_b_82975_tn_0,Kennedy Center,1,2,16_710_939_38
+16,Saturday,Saturdayt_5894391_b_82975_tn_0,Kennedy Center,1,15,16_710_939_38
+18,Saturday,Saturdayt_5894206_b_82975_tn_0,Kennedy Center,1,25,18_756_939_43
+8,Weekday,Weekdayt_5895683_b_82975_tn_0,Kennedy Center,1,38,8_244_939_21
+2,Saturday,Saturdayt_5894383_b_82975_tn_0,Belvidere,0,23,2_939_928_3
+8,Weekday,Weekdayt_5895681_b_82975_tn_0,Kennedy Center,1,52,8_244_939_21
+8,Weekday,Weekdayt_5895682_b_82975_tn_0,Kennedy Center,1,15,8_244_939_21
+8,Weekday,Weekdayt_5895679_b_82975_tn_0,Kennedy Center,1,20,8_244_939_21
+8,Weekday,Weekdayt_5895680_b_82975_tn_0,Kennedy Center,1,52,8_244_939_21
+16,Saturday,Saturdayt_5894313_b_82975_tn_0,Kennedy Center,1,13,16_710_939_38
+8,Weekday,Weekdayt_5895677_b_82975_tn_0,Kennedy Center,1,42,8_244_939_21
+16,Saturday,Saturdayt_5894326_b_82975_tn_0,Kennedy Center,1,12,16_710_939_38
+8,Weekday,Weekdayt_5895678_b_82975_tn_0,Kennedy Center,1,16,8_244_939_21
+12,Saturday,Saturdayt_5894251_b_82975_tn_0,Tewksbury via Rte. 38/Wilmington Train Station,0,4,12_939_918_28
+12,Saturday,Saturdayt_5894429_b_82975_tn_0,Tewksbury via Rte. 38/Wilmington Train Station,0,20,12_939_918_28
+18,Saturday,Saturdayt_5894203_b_82975_tn_0,Kennedy Center,1,1,18_756_939_43
+18,Saturday,Saturdayt_5894202_b_82975_tn_0,Kennedy Center,1,25,18_756_939_43
+18,Saturday,Saturdayt_5894205_b_82975_tn_0,Kennedy Center,1,4,18_756_939_43
+18,Saturday,Saturdayt_5894204_b_82975_tn_0,Kennedy Center,1,20,18_756_939_43
+10,Saturday,Saturdayt_5894329_b_82975_tn_0,Kennedy Center,1,26,10_640_939_25
+18,Saturday,Saturdayt_5894207_b_82975_tn_0,Kennedy Center,1,4,18_756_939_43
+2,Weekday,Weekdayt_5894642_b_82975_tn_0,Kennedy Center,1,46,2_928_939_4
+2,Weekday,Weekdayt_5894641_b_82975_tn_0,Kennedy Center,1,34,2_928_939_4
+2,Weekday,Weekdayt_5893885_b_82975_tn_0,Kennedy Center,1,44,2_928_939_4
+2,Weekday,Weekdayt_5893845_b_82975_tn_0,Kennedy Center,1,38,2_928_939_4
+2,Weekday,Weekdayt_5893898_b_82975_tn_0,Kennedy Center,1,30,2_928_939_4
+2,Weekday,Weekdayt_5893892_b_82975_tn_0,Kennedy Center,1,51,2_928_939_4
+8,Saturday,Saturdayt_5895688_b_82975_tn_0,Kennedy Center,1,13,8_244_939_21
+13,Saturday,Saturdayt_5894404_b_82975_tn_0,Billerica via Edson,0,19,13_939_272_30
+13,Saturday,Saturdayt_5894403_b_82975_tn_0,Billerica via Edson,0,16,13_939_272_30
+10,Saturday,Saturdayt_5894317_b_82975_tn_0,Dracut/Tyngsboro,0,28,10_939_640_24
+13,Saturday,Saturdayt_5894430_b_82975_tn_0,Billerica via Edson,0,13,13_939_272_30
+8,Saturday,Saturdayt_5894220_b_82975_tn_0,Centralville,0,8,8_939_741_22
+20,Weekday,Weekdayt_6106214_b_83029_tn_0,Kennedy Center,1,11,20_976_939
+10,Saturday,Saturdayt_5894328_b_82975_tn_0,Dracut/Tyngsboro,0,10,10_939_640_24
+20,Weekday,Weekdayt_6106213_b_83029_tn_0,Kennedy Center,1,2,20_976_939
+10,Saturday,Saturdayt_5894316_b_82975_tn_0,Kennedy Center,1,17,10_640_939_25
+3,Weekday,Weekdayt_5894028_b_82975_tn_0,South Lowell,0,46,3_939_1015_5
+10,Saturday,Saturdayt_5894319_b_82975_tn_0,Kennedy Center,1,28,10_640_939_25
+3,Weekday,Weekdayt_5894475_b_82975_tn_0,South Lowell,0,45,3_939_1015_5
+3,Weekday,Weekdayt_6894474_b_82975_tn_0,South Lowell,0,48,3_939_1015_5
+3,Weekday,Weekdayt_5894476_b_82975_tn_0,South Lowell,0,45,3_939_1015_5
+9,Saturday,Saturdayt_5894283_b_82975_tn_0,Lowell Circulator,0,18,9_939_939_23
+4,Weekday,Weekdayt_5895565_b_82975_tn_0,Highlands via Stevens,0,22,4_939_206_8
+15,Saturday,Saturdayt_5895705_b_82975_tn_0,Chelmsford/Westford via Rte. 129/110,0,6,15_939_372_34
+4,Weekday,Weekdayt_5895564_b_82975_tn_0,Highlands via Stevens,0,26,4_939_206_8
+9,Saturday,Saturdayt_5894286_b_82975_tn_0,Lowell Circulator,0,25,9_939_939_23
+13,Weekday,Weekdayt_5893875_b_82975_tn_0,Kennedy Center,1,12,13_272_939_31
+9,Saturday,Saturdayt_5894285_b_82975_tn_0,Lowell Circulator,0,26,9_939_939_23
+4,Weekday,Weekdayt_5895566_b_82975_tn_0,Highlands via Stevens,0,26,4_939_206_8
+13,Weekday,Weekdayt_5893883_b_82975_tn_0,Kennedy Center,1,11,13_272_939_31
+9,Saturday,Saturdayt_5894281_b_82975_tn_0,Lowell Circulator,0,12,9_939_939_23
+9,Saturday,Saturdayt_5895699_b_82975_tn_0,Lowell Circulator,0,3,9_939_939_23
+13,Weekday,Weekdayt_5893881_b_82975_tn_0,Kennedy Center,1,36,13_272_939_31
+9,Saturday,Saturdayt_5894163_b_82975_tn_0,Lowell Circulator,0,15,9_939_939_23
+13,Weekday,Weekdayt_5893887_b_82975_tn_0,Kennedy Center,1,36,13_272_939_31
+9,Saturday,Saturdayt_5894282_b_82975_tn_0,Lowell Circulator,0,5,9_939_939_23
+13,Weekday,Weekdayt_5894037_b_82975_tn_0,Kennedy Center,1,29,13_272_939_31
+12,Weekday,Weekdayt_5893823_b_82975_tn_0,Tewksbury via Rte. 38/Wilmington Train Station,0,16,12_939_918_28
+12,Weekday,Weekdayt_5893831_b_82975_tn_0,Tewksbury via Rte. 38/Wilmington Train Station,0,20,12_939_918_28
+4,Weekday,Weekdayt_5995559_b_82975_tn_0,Highlands via Stevens,0,5,4_939_206_8
+12,Weekday,Weekdayt_5893821_b_82975_tn_0,Tewksbury via Rte. 38/Wilmington Train Station,0,13,12_939_918_28
+4,Weekday,Weekdayt_5895561_b_82975_tn_0,Highlands via Stevens,0,35,4_939_206_8
+4,Weekday,Weekdayt_5895560_b_82975_tn_0,Highlands via Stevens,0,47,4_939_206_8
+4,Weekday,Weekdayt_5895568_b_82975_tn_0,Highlands via Stevens,0,48,4_939_206_8
+17,Saturday,Saturdayt_5894355_b_82975_tn_0,North Chelmsford via Middlesex Street,0,17,17_939_157_40
+4,Weekday,Weekdayt_5895562_b_82975_tn_0,Highlands via Stevens,0,28,4_939_206_8
+12,Saturday,Saturdayt_5894425_b_82975_tn_0,Tewksbury via Rte. 38/Wilmington Train Station,0,22,12_939_918_28
+9,Saturday,Saturdayt_5894284_b_82975_tn_0,Lowell Circulator,0,11,9_939_939_23
+4,Weekday,WeekdayschoolRoute4Outbound2,,0,21,schoolRoute4Outbound1
+12,Saturday,Saturdayt_5894427_b_82975_tn_0,Tewksbury via Rte. 38/Wilmington Train Station,0,14,12_939_918_28
+4,Weekday,WeekdayschoolRoute4Outbound1,,0,17,schoolRoute4Outbound1
+12,Saturday,Saturdayt_5894426_b_82975_tn_0,Tewksbury via Rte. 38/Wilmington Train Station,0,9,12_939_918_28
+12,Saturday,Saturdayt_5894381_b_82975_tn_0,Kennedy Center,1,8,12_918_939_29
+2,Weekday,Weekdayt_5894638_b_82975_tn_0,Kennedy Center,1,22,2_928_939_4
+2,Weekday,Weekdayt_5894636_b_82975_tn_0,Kennedy Center,1,26,2_928_939_4
+12,Saturday,Saturdayt_5894428_b_82975_tn_0,Tewksbury via Rte. 38/Wilmington Train Station,0,8,12_939_918_28
+2,Weekday,Weekdayt_5894640_b_82975_tn_0,Kennedy Center,1,42,2_928_939_4
+2,Weekday,Weekdayt_5894639_b_82975_tn_0,Kennedy Center,1,17,2_928_939_4
+12,Saturday,Saturdayt_5894382_b_82975_tn_0,Kennedy Center,1,6,12_918_939_29
+9,Saturday,Saturdayt_5894161_b_82975_tn_0,Lowell Circulator,0,3,9_939_939_23
+18,Weekday,Weekdayt_5893794_b_82975_tn_0,Kennedy Center,1,47,18_756_939_43
+9,Saturday,Saturdayt_5894162_b_82975_tn_0,Lowell Circulator,0,15,9_939_939_23
+13,Weekday,Weekdayt_5894002_b_82975_tn_0,Kennedy Center,1,3,13_272_939_31
+18,Weekday,Weekdayt_5894112_b_82975_tn_0,Kennedy Center,1,49,18_756_939_43
+18,Weekday,Weekdayt_5893787_b_82975_tn_0,Kennedy Center,1,1,18_756_939_43
+1,Weekday,Weekdayt_5894750_b_82975_tn_0,Christian Hill,0,37,1_939_862_0
+18,Weekday,Weekdayt_5894459_b_82975_tn_0,Kennedy Center,1,34,18_756_939_43
+2,Saturday,Saturdayt_5894392_b_82975_tn_0,Belvidere,0,21,2_939_928_3
+2,Saturday,Saturdayt_5894362_b_82975_tn_0,Belvidere,0,29,2_939_928_3
+18,Weekday,Weekdayt_5893786_b_82975_tn_0,Downtown Shuttle,0,1,18_939_756_42
+18,Weekday,Weekdayt_5893784_b_82975_tn_0,Downtown Shuttle,0,19,18_939_756_42
+16,Weekday,Weekdayt_5893977_b_82975_tn_0,Chelmsford via Chelmsford Street,0,12,16_939_710_36
+18,Weekday,Weekdayt_5893788_b_82975_tn_0,Downtown Shuttle,0,47,18_939_756_42
+11,Weekday,Weekdayt_5893890_b_82975_tn_0,IRS/Raytheon via Rte. 133,0,23,11_939_638_26
+16,Weekday,Weekdayt_5893843_b_82975_tn_0,Chelmsford via Chelmsford Street,0,25,16_939_710_36
+11,Weekday,Weekdayt_5893912_b_82975_tn_0,IRS/Raytheon via Rte. 133,0,37,11_939_638_26
+11,Weekday,Weekdayt_5893849_b_82975_tn_0,IRS/Raytheon via Rte. 133,0,48,11_939_638_26
+10,Weekday,Weekdayt_5893916_b_82975_tn_0,Dracut/Tyngsboro,0,25,10_939_640_24
+10,Weekday,Weekdayt_5893932_b_82975_tn_0,Dracut/Tyngsboro,0,17,10_939_640_24
+10,Weekday,Weekdayt_5893888_b_82975_tn_0,Dracut/Tyngsboro,0,4,10_939_640_24
+10,Weekday,Weekdayt_5893915_b_82975_tn_0,Dracut/Tyngsboro,0,12,10_939_640_24
+10,Weekday,Weekdayt_5893850_b_82975_tn_0,Dracut/Tyngsboro,0,19,10_939_640_24
+10,Weekday,Weekdayt_5893868_b_82975_tn_0,Dracut/Tyngsboro,0,16,10_939_640_24
+18,Weekday,Weekdayt_5893793_b_82975_tn_0,Downtown Shuttle,0,47,18_939_756_42
+10,Weekday,Weekdayt_5894602_b_82975_tn_0,Dracut/Tyngsboro,0,9,10_939_640_24
+19,Saturday,Saturdayt_195168_b_85977_tn_1,Kennedy Center,1,10,19_38_939
+12,Weekday,Weekdayt_5893822_b_82975_tn_0,Tewksbury via Rte. 38/Wilmington Train Station,0,24,12_939_918_28
+19,Saturday,Saturdayt_195167_b_85977_tn_2,Pheasant Lane Mall,0,27,19_939_38
+8,Weekday,Weekdayt_5895671_b_82975_tn_0,Kennedy Center,1,4,8_244_939_21
+12,Weekday,Weekdayt_5894142_b_82975_tn_0,Tewksbury via Rte. 38/Wilmington Train Station,0,28,12_939_918_28
+12,Weekday,Weekdayt_5895700_b_82975_tn_0,Tewksbury via Rte. 38/Wilmington Train Station,0,33,12_939_918_28
+19,Saturday,Saturdayt_195168_b_85977_tn_2,Kennedy Center,1,31,19_38_939
+12,Weekday,Weekdayt_5894000_b_82975_tn_0,Tewksbury via Rte. 38/Wilmington Train Station,0,51,12_939_918_28
+12,Weekday,Weekdayt_5894022_b_82975_tn_0,Tewksbury via Rte. 38/Wilmington Train Station,0,9,12_939_918_28
+12,Weekday,Weekdayt_5893867_b_82975_tn_0,Tewksbury via Rte. 38/Wilmington Train Station,0,31,12_939_918_28
+12,Weekday,Weekdayt_5893910_b_82975_tn_0,Tewksbury via Rte. 38/Wilmington Train Station,0,37,12_939_918_28
+3,Weekday,Weekdayt_5893900_b_82975_tn_0,South Lowell,0,14,3_939_1015_5
+11,Weekday,Weekdayt_5893948_b_82975_tn_0,IRS/Raytheon via Rte. 133,0,27,11_939_638_26
+4,Weekday,Weekdayt_7893980_b_82975_tn_0,Kennedy Center,1,1,4_206_939_9
+3,Weekday,Weekdayt_5893945_b_82975_tn_0,South Lowell,0,29,3_939_1015_5
+13,Weekday,Weekdayt_5893837_b_82975_tn_0,Kennedy Center,1,14,13_272_939_31
+13,Weekday,Weekdayt_5895703_b_82975_tn_0,Kennedy Center,1,25,13_272_939_31
+19,Saturday,Saturdayt_295167_b_85977_tn_1,Pheasant Lane Mall,0,7,19_939_38
+8,Weekday,Weekdayt_5895673_b_82975_tn_0,Kennedy Center,1,47,8_244_939_21
+8,Weekday,Weekdayt_5895674_b_82975_tn_0,Kennedy Center,1,36,8_244_939_21
+13,Weekday,Weekdayt_5894014_b_82975_tn_0,Billerica via Edson,0,11,13_939_272_30
+13,Weekday,Weekdayt_5894012_b_82975_tn_0,Billerica via Edson,0,36,13_939_272_30
+13,Weekday,Weekdayt_5894130_b_82975_tn_0,Billerica via Edson,0,12,13_939_272_30
+13,Weekday,Weekdayt_5894036_b_82975_tn_0,Billerica via Edson,0,29,13_939_272_30
+13,Weekday,Weekdayt_5895702_b_82975_tn_0,Billerica via Edson,0,25,13_939_272_30
+4,Weekday,Weekdayt_6895588_b_82975_tn_0,Kennedy Center,1,23,4_206_939_9
+4,Weekday,Weekdayt_5895589_b_82975_tn_0,Kennedy Center,1,44,4_206_939_9
+4,Weekday,Weekdayt_5895587_b_82975_tn_0,Kennedy Center,1,48,4_206_939_9
+10,Weekday,Weekdayt_5893944_b_82975_tn_0,Dracut/Tyngsboro,0,22,10_939_640_24
+10,Weekday,Weekdayt_5894007_b_82975_tn_0,Dracut/Tyngsboro,0,42,10_939_640_24
+4,Weekday,Weekdayt_5894082_b_82975_tn_0,Kennedy Center,1,45,4_206_939_9
+4,Weekday,Weekdayt_5895586_b_82975_tn_0,Kennedy Center,1,26,4_206_939_9
+4,Weekday,Weekdayt_5894102_b_82975_tn_0,Kennedy Center,1,5,4_206_939_9
+4,Weekday,Weekdayt_5895584_b_82975_tn_0,Kennedy Center,1,51,4_206_939_9
+4,Weekday,Weekdayt_5895585_b_82975_tn_0,Kennedy Center,1,5,4_206_939_9
+14,Weekday,Weekdayt_5893939_b_82975_tn_0,Burlington Mall/Lahey Clinic,0,29,14_939_759_32
+3,Saturday,Saturdayt_5894465_b_82975_tn_0,South Lowell,0,7,3_939_1015_7
+3,Saturday,Saturdayt_5894464_b_82975_tn_0,South Lowell,0,31,3_939_1015_7
+14,Weekday,Weekdayt_5893938_b_82975_tn_0,Burlington Mall/Lahey Clinic,0,15,14_939_759_32
+3,Saturday,Saturdayt_5894467_b_82975_tn_0,South Lowell,0,27,3_939_1015_7
+2,Weekday,Weekdayt_5894076_b_82975_tn_0,Belvidere,0,51,2_939_928_3
+3,Saturday,Saturdayt_5894466_b_82975_tn_0,South Lowell,0,18,3_939_1015_7
+14,Weekday,Weekdayt_5893953_b_82975_tn_0,Burlington Mall/Lahey Clinic,0,40,14_939_759_32
+3,Saturday,Saturdayt_5894469_b_82975_tn_0,South Lowell,0,8,3_939_1015_7
+2,Weekday,Weekdayt_5894113_b_82975_tn_0,Belvidere,0,30,2_939_928_3
+2,Weekday,Weekdayt_5894080_b_82975_tn_0,Belvidere,0,1,2_939_928_3
+3,Saturday,Saturdayt_5894468_b_82975_tn_0,South Lowell,0,10,3_939_1015_7
+3,Saturday,Saturdayt_5894471_b_82975_tn_0,South Lowell,0,31,3_939_1015_7
+2,Weekday,Weekdayt_5894616_b_82975_tn_0,Belvidere,0,50,2_939_928_3
+2,Weekday,Weekdayt_5894615_b_82975_tn_0,Belvidere,0,5,2_939_928_3
+3,Saturday,Saturdayt_5894470_b_82975_tn_0,South Lowell,0,2,3_939_1015_7
+1,Weekday,Weekdayt_5894091_b_82975_tn_0,Kennedy Center,1,51,1_862_939_2
+1,Weekday,Weekdayt_5896980_b_82975_tn_0,Christian Hill,0,2,1_808_862_1
+1,Weekday,Weekdayt_5894095_b_82975_tn_0,Kennedy Center,1,2,1_862_939_2
+1,Weekday,Weekdayt_5894092_b_82975_tn_0,Kennedy Center,1,22,1_862_939_2
+4,Weekday,Weekdayt_5895556_b_82975_tn_0,Highlands via Stevens,0,11,4_939_206_8
+4,Weekday,Weekdayt_5895555_b_82975_tn_0,Highlands via Stevens,0,5,4_939_206_8
+3,Saturday,Saturdayt_5894473_b_82975_tn_0,South Lowell,0,22,3_939_1015_7
+4,Weekday,Weekdayt_5895558_b_82975_tn_0,Highlands via Stevens,0,38,4_939_206_8
+4,Weekday,Weekdayt_5895557_b_82975_tn_0,Highlands via Stevens,0,51,4_939_206_8
+14,Saturday,Saturdayt_5896977_b_82975_tn_0,Burlington Mall/Lahey Clinic,0,26,14_939_759_32
+2,Weekday,Weekdayt_5894626_b_82975_tn_0,Belvidere,0,34,2_939_928_3
+2,Weekday,Weekdayt_5894625_b_82975_tn_0,Belvidere,0,42,2_939_928_3
+13,Weekday,Weekdayt_5893897_b_82975_tn_0,Billerica via Edson,0,39,13_939_272_30
+13,Weekday,Weekdayt_5893886_b_82975_tn_0,Billerica via Edson,0,36,13_939_272_30
+13,Weekday,Weekdayt_5893923_b_82975_tn_0,Billerica via Edson,0,3,13_939_272_30
+5,Saturday,Saturdayt_5894296_b_82975_tn_0,Kennedy Center,1,3,5_710_939_14
+13,Weekday,Weekdayt_6893908_b_82975_tn_0,Billerica via Edson,0,7,13_939_272_30
+5,Saturday,Saturdayt_5894231_b_82975_tn_0,Kennedy Center,1,22,5_710_939_14
+13,Weekday,Weekdayt_5893983_b_82975_tn_0,Billerica via Edson,0,52,13_939_272_30
+13,Weekday,Weekdayt_5893947_b_82975_tn_0,Billerica via Edson,0,14,13_939_272_30
+5,Saturday,Saturdayt_5894349_b_82975_tn_0,Kennedy Center,1,6,5_710_939_14
+2,Weekday,Weekdayt_5894618_b_82975_tn_0,Belvidere,0,41,2_939_928_3
+7,Saturday,Saturdayt_5894298_b_82975_tn_0,Pawtucketville/UMass Lowell North,0,14,7_939_736_18
+3,Saturday,Saturdayt_5894472_b_82975_tn_0,South Lowell,0,9,3_939_1015_7
+2,Weekday,Weekdayt_5894617_b_82975_tn_0,Belvidere,0,35,2_939_928_3
+7,Saturday,Saturdayt_5894401_b_82975_tn_0,Pawtucketville/UMass Lowell North,0,7,7_939_736_18
+2,Weekday,Weekdayt_5894620_b_82975_tn_0,Belvidere,0,46,2_939_928_3
+7,Saturday,Saturdayt_5894422_b_82975_tn_0,Pawtucketville/UMass Lowell North,0,22,7_939_736_18
+2,Weekday,Weekdayt_5894619_b_82975_tn_0,Belvidere,0,18,2_939_928_3
+2,Weekday,Weekdayt_5894622_b_82975_tn_0,Belvidere,0,26,2_939_928_3
+2,Weekday,Weekdayt_5894621_b_82975_tn_0,Belvidere,0,18,2_939_928_3
+2,Weekday,Weekdayt_5894624_b_82975_tn_0,Belvidere,0,17,2_939_928_3
+2,Weekday,Weekdayt_5894623_b_82975_tn_0,Belvidere,0,22,2_939_928_3
+15,Weekday,Weekdayt_5894072_b_82975_tn_0,Kennedy Center,1,11,15_372_939_35
+15,Weekday,Weekdayt_5893859_b_82975_tn_0,Kennedy Center,1,38,15_372_939_35
+15,Weekday,Weekdayt_5894004_b_82975_tn_0,Kennedy Center,1,36,15_372_939_35
+2,Weekday,Weekdayt_5894633_b_82975_tn_0,Kennedy Center,1,18,2_928_939_4
+2,Weekday,Weekdayt_5894632_b_82975_tn_0,Kennedy Center,1,41,2_928_939_4
+2,Weekday,Weekdayt_5894635_b_82975_tn_0,Kennedy Center,1,18,2_928_939_4
+2,Weekday,Weekdayt_5894634_b_82975_tn_0,Kennedy Center,1,46,2_928_939_4
+16,Weekday,Weekdayt_5894115_b_82975_tn_0,Kennedy Center,1,2,16_710_939_38
+1,Weekday,Weekdayt_5894746_b_82975_tn_0,Christian Hill,0,32,1_939_862_0
+1,Weekday,Weekdayt_5894748_b_82975_tn_0,Christian Hill,0,22,1_939_862_0
+1,Weekday,Weekdayt_5894747_b_82975_tn_0,Christian Hill,0,30,1_939_862_0
+1,Weekday,Weekdayt_5894753_b_82975_tn_0,Christian Hill,0,33,1_939_862_0
+1,Weekday,Weekdayt_5894749_b_82975_tn_0,Christian Hill,0,2,1_939_862_0
+1,Weekday,Weekdayt_5894751_b_82975_tn_0,Christian Hill,0,37,1_939_862_0
+1,Weekday,Weekdayt_5894752_b_82975_tn_0,Christian Hill,0,50,1_939_862_0
+2,Weekday,Weekdayt_5894630_b_82975_tn_0,Kennedy Center,1,50,2_928_939_4
+3,Saturday,Saturdayt_5895551_b_82975_tn_0,Kennedy Center,1,2,3_1015_939_6
+2,Weekday,Weekdayt_5894035_b_82975_tn_0,Kennedy Center,1,38,2_928_939_4
+3,Saturday,Saturdayt_5895550_b_82975_tn_0,Kennedy Center,1,7,3_1015_939_6
+2,Weekday,Weekdayt_5893998_b_82975_tn_0,Kennedy Center,1,41,2_928_939_4
+2,Weekday,Weekdayt_5894065_b_82975_tn_0,Kennedy Center,1,6,2_928_939_4
+2,Weekday,Weekdayt_5894038_b_82975_tn_0,Kennedy Center,1,20,2_928_939_4
+2,Weekday,Weekdayt_5894075_b_82975_tn_0,Kennedy Center,1,6,2_928_939_4
+2,Weekday,Weekdayt_5894070_b_82975_tn_0,Kennedy Center,1,21,2_928_939_4
+8,Weekday,Weekdayt_5895675_b_82975_tn_0,Kennedy Center,1,13,8_244_939_21
+3,Saturday,Saturdayt_5895544_b_82975_tn_0,Kennedy Center,1,31,3_1015_939_6
+3,Saturday,Saturdayt_5895553_b_82975_tn_0,Kennedy Center,1,27,3_1015_939_6
+3,Saturday,Saturdayt_5895547_b_82975_tn_0,Kennedy Center,1,22,3_1015_939_6
+3,Saturday,Saturdayt_5895546_b_82975_tn_0,Kennedy Center,1,10,3_1015_939_6
+2,Weekday,Weekdayt_5893986_b_82975_tn_0,Kennedy Center,1,29,2_928_939_4
+3,Saturday,Saturdayt_5895549_b_82975_tn_0,Kennedy Center,1,8,3_1015_939_6
+3,Saturday,Saturdayt_5895548_b_82975_tn_0,Kennedy Center,1,18,3_1015_939_6
+1,Saturday,Saturdayt_5894394_b_82975_tn_0,Kennedy Center,1,30,1_862_939_2
+20,Weekday,Weekdayt_6106224_b_83029_tn_0,UMass Lowell North Campus,0,11,20_939_976
+5,Saturday,Saturdayt_5894334_b_82975_tn_0,Westford Street/Drum Hill,0,11,5_939_710_15
+20,Weekday,Weekdayt_6106223_b_83029_tn_0,UMass Lowell North Campus,0,2,20_939_976
+3,Weekday,Weekdayt_5895533_b_82975_tn_0,Kennedy Center,1,46,3_1015_939_6
+3,Weekday,Weekdayt_5895532_b_82975_tn_0,Kennedy Center,1,46,3_1015_939_6
+4,Weekday,Weekdayt_5895570_b_82975_tn_0,Highlands via Stevens,0,23,4_939_206_8
+3,Weekday,Weekdayt_5895534_b_82975_tn_0,Kennedy Center,1,9,3_1015_939_6
+16,Weekday,Weekdayt_5894128_b_82975_tn_0,Kennedy Center,1,38,16_710_939_38
+4,Weekday,Weekdayt_5895569_b_82975_tn_0,Highlands via Stevens,0,26,4_939_206_8
+7,Saturday,Saturdayt_5894357_b_82975_tn_0,Kennedy Center,1,2,7_736_939_19
+5,Saturday,Saturdayt_5894232_b_82975_tn_0,Westford Street/Drum Hill,0,3,5_939_710_15
+5,Saturday,Saturdayt_5894233_b_82975_tn_0,Westford Street/Drum Hill,0,7,5_939_710_15
+5,Saturday,Saturdayt_5894234_b_82975_tn_0,Westford Street/Drum Hill,0,22,5_939_710_15
+5,Saturday,Saturdayt_5894325_b_82975_tn_0,Westford Street/Drum Hill,0,6,5_939_710_15
+20,Weekday,Weekdayt_6106222_b_83029_tn_0,UMass Lowell North Campus,0,11,20_939_976
+5,Saturday,Saturdayt_5894306_b_82975_tn_0,Westford Street/Drum Hill,0,2,5_939_710_15
+20,Weekday,Weekdayt_6106221_b_83029_tn_0,UMass Lowell North Campus,0,2,20_939_976
+7,Weekday,WeekdayschoolRoute7Outbound1,,0,18,schoolRoute7Outbound1
+18,Saturday,Saturdayt_5894262_b_82975_tn_0,Downtown Shuttle,0,20,18_939_756_42
+7,Weekday,WeekdayschoolRoute7Inbound2,,1,36,schoolRoute7Inbound2
+18,Saturday,Saturdayt_5894261_b_82975_tn_0,Downtown Shuttle,0,20,18_939_756_42
+4,Weekday,WeekdayschoolRoute4Inbound1,,1,8,schoolRoute4Inbound1
+18,Saturday,Saturdayt_5894264_b_82975_tn_0,Downtown Shuttle,0,1,18_939_756_42
+18,Saturday,Saturdayt_5894263_b_82975_tn_0,Downtown Shuttle,0,15,18_939_756_42
+7,Weekday,WeekdayschoolRoute7Outbound2,,0,10,schoolRoute7Outbound2
+18,Saturday,Saturdayt_5894266_b_82975_tn_0,Downtown Shuttle,0,15,18_939_756_42
+1,Weekday,Weekdayt_5894780_b_82975_tn_0,Christian Hill,0,33,1_939_862_0
+18,Saturday,Saturdayt_5894265_b_82975_tn_0,Downtown Shuttle,0,31,18_939_756_42
+18,Saturday,Saturdayt_5894268_b_82975_tn_0,Downtown Shuttle,0,25,18_939_756_42
+18,Saturday,Saturdayt_5894267_b_82975_tn_0,Downtown Shuttle,0,1,18_939_756_42
+7,Weekday,Weekdayt_5893990_b_82975_tn_0,Pawtucketville/UMass Lowell North,0,36,7_939_736_18
+7,Weekday,Weekdayt_5893982_b_82975_tn_0,Pawtucketville/UMass Lowell North,0,45,7_939_736_18
+7,Weekday,Weekdayt_5895648_b_82975_tn_0,Pawtucketville/UMass Lowell North,0,27,7_939_736_18
+7,Weekday,Weekdayt_5895649_b_82975_tn_0,Pawtucketville/UMass Lowell North,0,44,7_939_736_18
+15,Weekday,Weekdayt_5893866_b_82975_tn_0,Kennedy Center,1,23,15_372_939_35
+19,Saturday,Saturdayt_195168_b_85977_tn_4,Kennedy Center,1,29,19_38_939
+19,Saturday,Saturdayt_195168_b_85977_tn_3,Kennedy Center,1,7,19_38_939
+19,Saturday,Saturdayt_503969_b_85977_tn_1,Pheasant Lane Mall,0,10,19_939_38
+3,Weekday,Weekdayt_5895545_b_82975_tn_0,Kennedy Center,1,48,3_1015_939_6
+19,Saturday,Saturdayt_195169_b_85977_tn_1,Kennedy Center,1,5,19_38_939
+19,Saturday,Saturdayt_503969_b_85977_tn_3,Pheasant Lane Mall,0,7,19_939_38
+3,Weekday,Weekdayt_5895543_b_82975_tn_0,Kennedy Center,1,48,3_1015_939_6
+19,Saturday,Saturdayt_503969_b_85977_tn_2,Pheasant Lane Mall,0,31,19_939_38
+7,Weekday,Weekdayt_5894021_b_82975_tn_0,Pawtucketville/UMass Lowell North,0,37,7_939_736_18
+7,Weekday,Weekdayt_5893926_b_82975_tn_0,Pawtucketville/UMass Lowell North,0,32,7_939_736_18
+19,Saturday,Saturdayt_503969_b_85977_tn_4,Pheasant Lane Mall,0,14,19_939_38
+17,Weekday,WeekdayschoolRoute17Outbound1,,0,8,schoolRoute17Outbound1
+8,Saturday,Saturdayt_5894221_b_82975_tn_0,Centralville,0,15,8_939_741_22
+2,Weekday,WeekdayschoolRoute2Outbound2,,0,24,schoolRoute2Outbound2
+8,Saturday,Saturdayt_5894212_b_82975_tn_0,Centralville,0,13,8_939_741_22
+5,Weekday,Weekdayt_5895614_b_82975_tn_0,Kennedy Center,1,35,5_710_939_14
+18,Saturday,Saturdayt_5894255_b_82975_tn_0,Downtown Shuttle,0,19,18_939_756_42
+2,Weekday,Weekdayt_5894627_b_82975_tn_0,Belvidere,0,46,2_939_928_3
+18,Saturday,Saturdayt_5894188_b_82975_tn_0,Downtown Shuttle,0,20,18_939_756_42
+18,Saturday,Saturdayt_5894257_b_82975_tn_0,Downtown Shuttle,0,18,18_939_756_42
+5,Weekday,Weekdayt_5895616_b_82975_tn_0,Kennedy Center,1,21,5_710_939_14
+5,Weekday,Weekdayt_5895615_b_82975_tn_0,Kennedy Center,1,31,5_710_939_14
+18,Saturday,Saturdayt_5894256_b_82975_tn_0,Downtown Shuttle,0,3,18_939_756_42
+5,Weekday,Weekdayt_5893946_b_82975_tn_0,Kennedy Center,1,6,5_710_939_14
+18,Saturday,Saturdayt_5894260_b_82975_tn_0,Downtown Shuttle,0,3,18_939_756_42
+5,Weekday,Weekdayt_5893848_b_82975_tn_0,Kennedy Center,1,28,5_710_939_14
+18,Saturday,Saturdayt_5894258_b_82975_tn_0,Downtown Shuttle,0,25,18_939_756_42
+13,Weekday,WeekdayschoolRoute13Outbound1,,0,14,schoolRoute13Outbound1
+13,Weekday,WeekdayschoolRoute13Inbound1,,1,6,schoolRoute13Inbound1
+16,Weekday,WeekdayschoolRoute16Outbound1,,0,12,schoolRoute16Outbound1
+16,Weekday,WeekdayschoolRoute16Inbound1,,1,3,schoolRoute16Inbound1
+2,Weekday,WeekdayschoolRoute2Outbound1,,0,43,schoolRoute2Outbound1
+8,Saturday,Saturdayt_5894213_b_82975_tn_0,Centralville,0,19,8_939_741_22
+2,Weekday,WeekdayschoolRoute2Inbound1,,1,35,schoolRoute2Inbound1
+8,Saturday,Saturdayt_5894214_b_82975_tn_0,Centralville,0,8,8_939_741_22
+5,Weekday,WeekdayschoolRoute5Inbound1,,1,34,schoolRoute5Inbound
+5,Weekday,WeekdayschoolRoute5Inbound2,,1,17,schoolRoute5Inbound
+15,Saturday,Saturdayt_5894308_b_82975_tn_2,Kennedy Center,1,29,15_372_939_35
+5,Weekday,WeekdayschoolRoute5Outbound2,,0,41,schoolRoute5Outbound2
+5,Weekday,WeekdayschoolRoute5Outbound1,,0,9,schoolRoute5Outbound
+7,Weekday,WeekdayschoolRoute7Inbound1,,1,4,schoolRoute7Inbound1
+15,Saturday,Saturdayt_5894385_b_82975_tn_1,Kennedy Center,1,12,15_372_939_35
+3,Weekday,WeekdayschoolRoute3Outbound1,,0,16,schooldRoute3Outbound
+5,Weekday,Weekdayt_5893942_b_82975_tn_0,Kennedy Center,1,21,5_710_939_14
+5,Saturday,Saturdayt_5894227_b_82975_tn_0,Kennedy Center,1,2,5_710_939_14
+5,Saturday,Saturdayt_5894168_b_82975_tn_0,Kennedy Center,1,22,5_710_939_14
+5,Weekday,Weekdayt_5893893_b_82975_tn_0,Kennedy Center,1,51,5_710_939_14
+5,Saturday,Saturdayt_5894230_b_82975_tn_0,Kennedy Center,1,22,5_710_939_14
+18,Weekday,Weekdayt_5893796_b_82975_tn_0,Kennedy Center,1,19,18_756_939_43
+5,Saturday,Saturdayt_5894228_b_82975_tn_0,Kennedy Center,1,14,5_710_939_14
+18,Weekday,Weekdayt_5893830_b_82975_tn_0,Kennedy Center,1,11,18_756_939_43
+18,Weekday,Weekdayt_5893836_b_82975_tn_0,Kennedy Center,1,47,18_756_939_43
+18,Weekday,Weekdayt_5893833_b_82975_tn_0,Kennedy Center,1,39,18_756_939_43
+7,Saturday,Saturdayt_5894351_b_82975_tn_0,Kennedy Center,1,3,7_736_939_19
+18,Weekday,Weekdayt_5893918_b_82975_tn_0,Kennedy Center,1,49,18_756_939_43
+19,Weekday,Weekdayt_305167_b_85977_tn_3,Pheasant Lane Mall,0,33,19_939_38
+19,Weekday,Weekdayt_315167_b_85977_tn_3,Pheasant Lane Mall,0,19,19_939_38
+19,Weekday,Weekdayt_895167_b_85977_tn_3,Pheasant Lane Mall,0,25,19_939_38
+19,Weekday,Weekdayt_995167_b_85977_tn_3,Pheasant Lane Mall,0,31,19_939_38
+19,Weekday,Weekdayt_695167_b_85977_tn_3,Pheasant Lane Mall,0,17,19_939_38
+19,Weekday,Weekdayt_795167_b_85977_tn_3,Pheasant Lane Mall,0,31,19_939_38
+9,Weekday,Weekdayt_5893940_b_82975_tn_0,Lowell Circulator,0,44,9_939_939_23
+9,Weekday,Weekdayt_5893894_b_82975_tn_0,Lowell Circulator,0,15,9_939_939_23
+9,Saturday,Saturdayt_5894280_b_82975_tn_0,Lowell Circulator,0,25,9_939_939_23
+9,Weekday,Weekdayt_5893970_b_82975_tn_0,Lowell Circulator,0,3,9_939_939_23
+5,Weekday,Weekdayt_5895598_b_82975_tn_0,Westford Street/Drum Hill,0,27,5_939_710_12
+17,Saturday,Saturdayt_5894337_b_82975_tn_0,North Chelmsford via Middlesex Street,0,28,17_939_157_40
+13,Weekday,Weekdayt_5893864_b_82975_tn_0,Billerica via Edson,0,13,13_939_272_30
+13,Saturday,Saturdayt_5894438_b_82975_tn_0,Billerica via Edson,0,5,13_939_272_30
+13,Weekday,Weekdayt_5894054_b_82975_tn_0,Billerica via Edson,0,24,13_939_272_30
+19,Weekday,Weekdayt_345167_b_85977_tn_3,Pheasant Lane Mall,0,20,19_939_38
+19,Weekday,Weekdayt_295167_b_85977_tn_4,Kennedy Center,1,12,19_38_939
+19,Weekday,Weekdayt_325167_b_85977_tn_3,Pheasant Lane Mall,0,40,19_939_38
+19,Weekday,Weekdayt_335167_b_85977_tn_3,Pheasant Lane Mall,0,22,19_939_38
+7,Weekday,Weekdayt_5893996_b_82975_tn_0,Pawtucketville/UMass Lowell North,0,44,7_939_736_18
+19,Saturday,Saturdayt_295169_b_85977_tn_1,Kennedy Center,1,12,19_38_939
+7,Weekday,Weekdayt_5895644_b_82975_tn_0,Pawtucketville/UMass Lowell North,0,47,7_939_736_18
+19,Saturday,Saturdayt_395169_b_85977_tn_1,Kennedy Center,1,27,19_38_939
+7,Weekday,Weekdayt_5893857_b_82975_tn_0,Pawtucketville/UMass Lowell North,0,45,7_939_736_18
+7,Weekday,Weekdayt_5894157_b_82975_tn_0,Pawtucketville/UMass Lowell North,0,28,7_939_736_18
+19,Saturday,Saturdayt_295168_b_85977_tn_4,Kennedy Center,1,7,19_38_939
+7,Weekday,Weekdayt_5895642_b_82975_tn_0,Pawtucketville/UMass Lowell North,0,37,7_939_736_18
+9,Weekday,Weekdayt_5894143_b_82975_tn_0,Lowell Circulator,0,26,9_939_939_23
+7,Weekday,Weekdayt_5894067_b_82975_tn_0,Pawtucketville/UMass Lowell North,0,31,7_939_736_18
+13,Weekday,Weekdayt_5894032_b_82975_tn_0,Kennedy Center,1,52,13_272_939_31
+13,Weekday,Weekdayt_5893921_b_82975_tn_0,Kennedy Center,1,13,13_272_939_31
+15,Weekday,Weekdayt_5893855_b_82975_tn_0,Kennedy Center,1,12,15_372_939_35
+15,Weekday,Weekdayt_5894056_b_82975_tn_0,Kennedy Center,1,26,15_372_939_35
+7,Weekday,Weekdayt_5893852_b_82975_tn_0,Pawtucketville/UMass Lowell North,0,15,7_939_736_18
+7,Weekday,Weekdayt_5893853_b_82975_tn_0,Pawtucketville/UMass Lowell North,0,38,7_939_736_18
+13,Weekday,Weekdayt_5893909_b_82975_tn_0,Kennedy Center,1,40,13_272_939_31
+13,Weekday,Weekdayt_5894023_b_82975_tn_0,Kennedy Center,1,39,13_272_939_31
+2,Weekday,Weekdayt_5894081_b_82975_tn_0,Kennedy Center,1,1,2_928_939_4
+1,Weekday,Weekdayt_5894089_b_82975_tn_0,Kennedy Center,1,37,1_862_939_2
+2,Weekday,Weekdayt_5894629_b_82975_tn_0,Kennedy Center,1,5,2_928_939_4
+14,Weekday,Weekdayt_5894152_b_82975_tn_0,Burlington Mall/Lahey Clinic,0,51,14_939_759_32
+14,Weekday,Weekdayt_5894125_b_82975_tn_0,Burlington Mall/Lahey Clinic,0,46,14_939_759_32
+5,Weekday,Weekdayt_5894033_b_82975_tn_0,Westford Street/Drum Hill,0,15,5_939_710_12
+17,Saturday,Saturdayt_5894333_b_82975_tn_0,North Chelmsford via Middlesex Street,0,21,17_939_157_40
+17,Saturday,Saturdayt_5894324_b_82975_tn_0,North Chelmsford via Middlesex Street,0,17,17_939_157_40
+13,Saturday,Saturdayt_5894376_b_82975_tn_0,Kennedy Center,1,29,13_272_939_31
+13,Saturday,Saturdayt_5894375_b_82975_tn_0,Kennedy Center,1,16,13_272_939_31
+15,Saturday,Saturdayt_5894385_b_82975_tn_2,Kennedy Center,1,6,15_372_939_35
+1,Weekday,Weekdayt_5894106_b_82975_tn_0,Kennedy Center,1,30,1_862_939_2
+13,Saturday,Saturdayt_5894406_b_82975_tn_0,Kennedy Center,1,13,13_272_939_31
+15,Saturday,Saturdayt_5895710_b_82975_tn_0,Kennedy Center,1,2,15_372_939_35
+1,Weekday,Weekdayt_5894109_b_82975_tn_0,Kennedy Center,1,50,1_862_939_2
+1,Weekday,Weekdayt_5894108_b_82975_tn_0,Kennedy Center,1,37,1_862_939_2
+15,Saturday,Saturdayt_5894385_b_82975_tn_3,Kennedy Center,1,12,15_372_939_35
+17,Weekday,Weekdayt_5893880_b_82975_tn_0,North Chelmsford via Middlesex Street,0,49,17_939_157_40
+17,Weekday,Weekdayt_5893879_b_82975_tn_0,North Chelmsford via Middlesex Street,0,49,17_939_157_40
+4,Weekday,Weekdayt_5893949_b_82975_tn_0,Kennedy Center,1,26,4_206_939_9
+4,Weekday,Weekdayt_5893922_b_82975_tn_0,Kennedy Center,1,38,4_206_939_9
+4,Weekday,Weekdayt_5893973_b_82975_tn_0,Kennedy Center,1,20,4_206_939_9
+15,Saturday,Saturdayt_5894291_b_82975_tn_1,Chelmsford/Westford via Rte. 129/110,0,12,15_939_372_34
+15,Weekday,Weekdayt_5893956_b_82975_tn_0,Chelmsford/Westford via Rte. 129/110,0,38,15_939_372_34
+15,Saturday,Saturdayt_5894308_b_82975_tn_1,Kennedy Center,1,19,15_372_939_35
+15,Saturday,Saturdayt_5894287_b_82975_tn_0,Kennedy Center,1,5,15_372_939_35
+15,Weekday,Weekdayt_5893914_b_82975_tn_0,Chelmsford/Westford via Rte. 129/110,0,14,15_939_372_34
+15,Weekday,Weekdayt_5893960_b_82975_tn_0,Chelmsford/Westford via Rte. 129/110,0,11,15_939_372_34
+2,Saturday,Saturdayt_5894165_b_82975_tn_0,Belvidere,0,6,2_939_928_3
+15,Weekday,Weekdayt_5893957_b_82975_tn_0,Chelmsford/Westford via Rte. 129/110,0,23,15_939_372_34
+2,Saturday,Saturdayt_5894366_b_82975_tn_0,Belvidere,0,23,2_939_928_3
+17,Weekday,Weekdayt_5893872_b_82975_tn_0,North Chelmsford via Middlesex Street,0,10,17_939_157_40
+2,Saturday,Saturdayt_5894307_b_82975_tn_0,Belvidere,0,23,2_939_928_3
+2,Saturday,Saturdayt_5894342_b_82975_tn_0,Belvidere,0,9,2_939_928_3
+15,Weekday,Weekdayt_5894071_b_82975_tn_0,Chelmsford/Westford via Rte. 129/110,0,39,15_939_372_34
+17,Weekday,Weekdayt_5893860_b_82975_tn_0,North Chelmsford via Middlesex Street,0,49,17_939_157_40
+2,Saturday,Saturdayt_5894310_b_82975_tn_0,Belvidere,0,23,2_939_928_3
+17,Weekday,Weekdayt_5893854_b_82975_tn_0,North Chelmsford via Middlesex Street,0,19,17_939_157_40
+12,Weekday,Weekdayt_5893891_b_82975_tn_0,Kennedy Center,1,9,12_918_939_29
+12,Weekday,Weekdayt_5895701_b_82975_tn_0,Kennedy Center,1,33,12_918_939_29
+12,Weekday,Weekdayt_5893988_b_82975_tn_0,Kennedy Center,1,37,12_918_939_29
+12,Weekday,Weekdayt_5893878_b_82975_tn_0,Kennedy Center,1,20,12_918_939_29
+12,Weekday,Weekdayt_5894001_b_82975_tn_0,Kennedy Center,1,31,12_918_939_29
+10,Saturday,Saturdayt_5894353_b_82975_tn_0,Dracut/Tyngsboro,0,28,10_939_640_24
+12,Weekday,Weekdayt_5893839_b_82975_tn_0,Kennedy Center,1,32,12_918_939_29
+7,Saturday,Saturdayt_5894247_b_82975_tn_0,Kennedy Center,1,24,7_736_939_19
+12,Weekday,Weekdayt_5893917_b_82975_tn_0,Kennedy Center,1,51,12_918_939_29
+15,Saturday,Saturdayt_5894343_b_82975_tn_0,Chelmsford/Westford via Rte. 129/110,0,5,15_939_372_34
+15,Saturday,Saturdayt_5894292_b_82975_tn_1,Chelmsford/Westford via Rte. 129/110,0,11,15_939_372_34
+15,Saturday,Saturdayt_5895706_b_82975_tn_0,Chelmsford/Westford via Rte. 129/110,0,12,15_939_372_34
+15,Saturday,Saturdayt_5895704_b_82975_tn_0,Chelmsford/Westford via Rte. 129/110,0,2,15_939_372_34
+15,Saturday,Saturdayt_5895708_b_82975_tn_0,Chelmsford/Westford via Rte. 129/110,0,29,15_939_372_34
+12,Weekday,Weekdayt_5893819_b_82975_tn_0,Tewksbury via Rte. 38/Wilmington Train Station,0,20,12_939_918_28
+15,Saturday,Saturdayt_5895707_b_82975_tn_0,Chelmsford/Westford via Rte. 129/110,0,19,15_939_372_34
+12,Weekday,Weekdayt_5893789_b_82975_tn_0,Tewksbury via Rte. 38/Wilmington Train Station,0,32,12_939_918_28
+12,Weekday,Weekdayt_5893797_b_82975_tn_0,Tewksbury via Rte. 38/Wilmington Train Station,0,50,12_939_918_28
+16,Weekday,Weekdayt_5894016_b_82975_tn_0,Chelmsford via Chelmsford Street,0,7,16_939_710_36
+16,Weekday,Weekdayt_5894006_b_82975_tn_0,Chelmsford via Chelmsford Street,0,42,16_939_710_36
+16,Weekday,Weekdayt_5893928_b_82975_tn_0,Chelmsford via Chelmsford Street,0,23,16_939_710_36
+16,Weekday,Weekdayt_5894058_b_82975_tn_0,Chelmsford via Chelmsford Street,0,7,16_939_710_36
+16,Weekday,Weekdayt_5893869_b_82975_tn_0,Chelmsford via Chelmsford Street,0,38,16_939_710_36
+16,Weekday,Weekdayt_5893930_b_82975_tn_0,Chelmsford via Chelmsford Street,0,43,16_939_710_36
+4,Saturday,Saturdayt_5895578_b_82975_tn_0,Highlands via Stevens,0,23,4_939_206_10
+16,Weekday,Weekdayt_5895711_b_82975_tn_0,Chelmsford via Chelmsford Street,0,25,16_939_710_36
+4,Saturday,Saturdayt_5895579_b_82975_tn_0,Highlands via Stevens,0,21,4_939_206_10
+5,Weekday,Weekdayt_5895597_b_82975_tn_0,Westford Street/Drum Hill,0,4,5_939_710_12
+5,Weekday,Weekdayt_5893976_b_82975_tn_0,Westford Street/Drum Hill,0,6,5_939_710_12
+5,Weekday,Weekdayt_5895596_b_82975_tn_0,Westford Street/Drum Hill,0,27,5_939_710_12
+16,Weekday,Weekdayt_5893929_b_82975_tn_0,Chelmsford via Chelmsford Street,0,36,16_939_40_37
+5,Weekday,Weekdayt_5894107_b_82975_tn_0,Westford Street/Drum Hill,0,51,5_939_710_12
+16,Weekday,Weekdayt_5893925_b_82975_tn_0,Chelmsford via Chelmsford Street,0,23,16_939_710_36
+16,Weekday,Weekdayt_5893981_b_82975_tn_0,Chelmsford via Chelmsford Street,0,2,16_939_710_36
+21,Weekday,WeekdayRoute 21 trip 20,,1,18,21_694_918
+21,Weekday,WeekdayRoute 21 trip 24,,0,18,21_918_694
+21,Weekday,WeekdayRoute 21 trip 4,,1,7,21_694_918
+21,Weekday,WeekdayRoute 21 trip 22,,0,18,21_918_694
+21,Weekday,WeekdayRoute 21 trip 23,,1,18,21_694_918
+4,Saturday,Saturdayt_5895575_b_82975_tn_0,Highlands via Stevens,0,6,4_939_206_10
+4,Saturday,Saturdayt_5895577_b_82975_tn_0,Highlands via Stevens,0,21,4_939_206_10
+16,Saturday,Saturdayt_5894164_b_82975_tn_0,Chelmsford via Chelmsford Street,0,5,16_939_710_36
+16,Saturday,Saturdayt_5894167_b_82975_tn_0,Chelmsford via Chelmsford Street,0,6,16_939_710_36
+16,Saturday,Saturdayt_5894293_b_82975_tn_0,Chelmsford via Chelmsford Street,0,12,16_939_710_36
+16,Saturday,Saturdayt_5894290_b_82975_tn_0,Chelmsford via Chelmsford Street,0,2,16_939_710_36
+3,Weekday,Weekdayt_5893899_b_82975_tn_0,South Lowell,0,14,3_939_1015_5
+3,Weekday,Weekdayt_5893835_b_82975_tn_0,South Lowell,0,50,3_939_1015_5
+3,Weekday,Weekdayt_5895529_b_82975_tn_0,South Lowell,0,48,3_939_1015_5
+3,Weekday,Weekdayt_5893975_b_82975_tn_0,South Lowell,0,46,3_939_1015_5
+3,Weekday,Weekdayt_5893901_b_82975_tn_0,South Lowell,0,3,3_939_1015_5
+2,Saturday,Saturdayt_5894421_b_82975_tn_0,Kennedy Center,1,6,2_928_939_4
+12,Saturday,Saturdayt_5894424_b_82975_tn_0,Tewksbury via Rte. 38/Wilmington Train Station,0,1,12_939_918_28
+5,Weekday,Weekdayt_5893904_b_82975_tn_0,Westford Street/Drum Hill,0,3,5_939_710_12
+21,Saturday,SaturdayRoute 21 trip 27,,0,27,21_918_694
+5,Weekday,Weekdayt_5893902_b_82975_tn_0,Westford Street/Drum Hill,0,34,5_939_710_12
+21,Saturday,SaturdayRoute 21 trip 28,,1,27,21_694_918
+5,Weekday,Weekdayt_5895590_b_82975_tn_0,Westford Street/Drum Hill,0,17,5_939_710_12
+21,Saturday,SaturdayRoute 21 trip 25,,0,27,21_918_694
+5,Weekday,Weekdayt_5893989_b_82975_tn_0,Westford Street/Drum Hill,0,28,5_939_710_12
+21,Saturday,SaturdayRoute 21 trip 26,,1,27,21_694_918
+5,Weekday,Weekdayt_6895602_b_82975_tn_0,Westford Street/Drum Hill,0,21,5_939_710_12
+5,Weekday,Weekdayt_5895601_b_82975_tn_0,Westford Street/Drum Hill,0,47,5_939_710_12
+21,Saturday,SaturdayRoute 21 trip 35,,0,24,21_918_694
+21,Saturday,SaturdayRoute 21 trip 36,,1,24,21_694_918
+3,Weekday,Weekdayt_5894027_b_82975_tn_0,South Lowell,0,46,3_939_1015_5
+21,Saturday,SaturdayRoute 21 trip 33,,0,24,21_918_694
+21,Saturday,SaturdayRoute 21 trip 34,,1,24,21_694_918
+21,Saturday,SaturdayRoute 21 trip 31,,0,27,21_918_694
+21,Saturday,SaturdayRoute 21 trip 32,,1,27,21_694_918
+5,Weekday,Weekdayt_5895591_b_82975_tn_0,Westford Street/Drum Hill,0,32,5_939_710_12
+21,Saturday,SaturdayRoute 21 trip 29,,0,27,21_918_694
+5,Weekday,Weekdayt_5895592_b_82975_tn_0,Westford Street/Drum Hill,0,39,5_939_710_12
+21,Saturday,SaturdayRoute 21 trip 30,,1,27,21_694_918
+10,Weekday,Weekdayt_5894148_b_82975_tn_0,Kennedy Center,1,4,10_640_939_25
+4,Saturday,Saturdayt_5895582_b_82975_tn_0,Highlands via Stevens,0,21,4_939_206_10
+11,Weekday,Weekdayt_5893838_b_82975_tn_0,Kennedy Center,1,27,11_638_939_27
+4,Saturday,Saturdayt_5895583_b_82975_tn_0,Highlands via Stevens,0,23,4_939_206_10
+10,Weekday,Weekdayt_5894121_b_82975_tn_0,Kennedy Center,1,19,10_640_939_25
+4,Saturday,Saturdayt_5895580_b_82975_tn_0,Highlands via Stevens,0,23,4_939_206_10
+10,Weekday,Weekdayt_5894129_b_82975_tn_0,Kennedy Center,1,42,10_640_939_25
+4,Saturday,Saturdayt_5895581_b_82975_tn_0,Highlands via Stevens,0,29,4_939_206_10
+10,Weekday,Weekdayt_5893905_b_82975_tn_0,Kennedy Center,1,48,10_640_939_25
+10,Weekday,Weekdayt_5893861_b_82975_tn_0,Kennedy Center,1,12,10_640_939_25
+10,Weekday,Weekdayt_5893969_b_82975_tn_0,Kennedy Center,1,9,10_640_939_25
+10,Weekday,Weekdayt_5893931_b_82975_tn_0,Kennedy Center,1,17,10_640_939_25
+17,Saturday,Saturdayt_5894408_b_82975_tn_0,Kennedy Center,1,1,17_157_939_41
+1,Weekday,Weekdayt_5894745_b_82975_tn_0,Christian Hill,0,45,1_939_862_0
+17,Saturday,Saturdayt_5894184_b_82975_tn_0,Kennedy Center,1,26,17_157_939_41
+15,Weekday,Weekdayt_5893870_b_82975_tn_0,Kennedy Center,1,13,15_372_939_35
+17,Saturday,Saturdayt_5894322_b_82975_tn_0,Kennedy Center,1,10,17_157_939_41
+17,Saturday,Saturdayt_5894321_b_82975_tn_0,Kennedy Center,1,17,17_157_939_41
+11,Weekday,Weekdayt_5893911_b_82975_tn_0,Kennedy Center,1,37,11_638_939_27
+17,Saturday,Saturdayt_5894407_b_82975_tn_0,Kennedy Center,1,17,17_157_939_41
+15,Weekday,Weekdayt_5894045_b_82975_tn_0,Kennedy Center,1,14,15_372_939_35
+17,Saturday,Saturdayt_5894323_b_82975_tn_0,Kennedy Center,1,28,17_157_939_41
+11,Weekday,Weekdayt_5893968_b_82975_tn_0,Kennedy Center,1,23,11_638_939_27
+4,Saturday,Saturdayt_5895574_b_82975_tn_0,Highlands via Stevens,0,29,4_939_206_10
+11,Weekday,Weekdayt_5894039_b_82975_tn_0,Kennedy Center,1,48,11_638_939_27
+4,Saturday,Saturdayt_5895576_b_82975_tn_0,Highlands via Stevens,0,21,4_939_206_10
+8,Weekday,Weekdayt_5894126_b_82975_tn_0,Centralville,0,20,8_939_570_20
+8,Weekday,Weekdayt_5895670_b_82975_tn_0,Centralville,0,22,8_939_570_20
+7,Weekday,Weekdayt_5895651_b_82975_tn_0,Pawtucketville/UMass Lowell North,0,41,7_939_736_18
+12,Saturday,Saturdayt_5894423_b_82975_tn_0,Tewksbury via Rte. 38/Wilmington Train Station,0,18,12_939_918_28
+7,Weekday,Weekdayt_5894046_b_82975_tn_0,Kennedy Center,1,44,7_736_939_19
+10,Weekday,Weekdayt_5894011_b_82975_tn_0,Kennedy Center,1,10,10_640_939_25
+8,Weekday,Weekdayt_5894146_b_82975_tn_0,Centralville,0,42,8_939_570_20
+16,Saturday,Saturdayt_5894359_b_82975_tn_0,Chelmsford via Chelmsford Street,0,11,16_939_710_36
+7,Weekday,Weekdayt_5895666_b_82975_tn_0,Kennedy Center,1,42,7_736_939_19
+16,Saturday,Saturdayt_5894348_b_82975_tn_0,Chelmsford via Chelmsford Street,0,4,16_939_710_36
+8,Weekday,Weekdayt_5894151_b_82975_tn_0,Centralville,0,16,8_939_570_20
+16,Saturday,Saturdayt_5894363_b_82975_tn_0,Chelmsford via Chelmsford Street,0,31,16_939_710_36
+8,Weekday,Weekdayt_5895668_b_82975_tn_0,Centralville,0,38,8_939_570_20
+16,Saturday,Saturdayt_5894361_b_82975_tn_0,Chelmsford via Chelmsford Street,0,15,16_939_710_36
+8,Weekday,Weekdayt_5895669_b_82975_tn_0,Centralville,0,43,8_939_570_20
+8,Weekday,Weekdayt_5894156_b_82975_tn_0,Centralville,0,26,8_939_570_20
+16,Saturday,Saturdayt_5894364_b_82975_tn_0,Chelmsford via Chelmsford Street,0,13,16_939_710_36

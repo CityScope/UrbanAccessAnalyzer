@@ -1,0 +1,6 @@
+route_id,agency_id,route_short_name,route_long_name,route_type,route_color,route_text_color
+778,831,AL,Allston Loop,3,A50606,FFFFFF
+779,831,,Barry's Corner,3,98DF8A,
+3681,831,,Harvard Square SEC Summer,3,9467BD,FFFFFF
+789,831,ME,Mather Express,3,0000FF,FFFFFF
+792,831,QSE,Quad Stadium Express,3,50BC48,FFFFFF

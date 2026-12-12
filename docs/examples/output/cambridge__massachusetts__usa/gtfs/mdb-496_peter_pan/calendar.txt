@@ -1,0 +1,26 @@
+service_id,service_name,monday,tuesday,wednesday,thursday,friday,saturday,sunday,start_date,end_date
+c_67227_b_77379_d_96,Year Round starting 6/21/22 (Weekend),0,0,0,0,0,1,1,20220621,20241231
+c_67227_b_77379_d_9,Year Round starting 6/21/22 (MTh),1,0,0,1,0,0,0,20220621,20241231
+c_67227_b_77379_d_89,Year Round starting 6/21/22 (MThFSu),1,0,0,1,1,0,1,20220621,20241231
+c_67227_b_77379_d_80,Year Round starting 6/21/22 (FSu),0,0,0,0,1,0,1,20220621,20241231
+c_67227_b_77379_d_8,Year Round starting 6/21/22 (Thurday only),0,0,0,1,0,0,0,20220621,20241231
+c_67227_b_77379_d_64,Year Round starting 6/21/22 (Sunday only),0,0,0,0,0,0,1,20220621,20241231
+c_67227_b_77379_d_6,Year Round starting 6/21/22 (TuW),0,1,1,0,0,0,0,20220621,20241231
+c_67227_b_77379_d_47,Year Round starting 6/21/22 (MTuWThSa),1,1,1,1,0,1,0,20220621,20241231
+c_67227_b_77379_d_4,Year Round starting 6/21/22 (Wednesday only),0,0,1,0,0,0,0,20220621,20241231
+c_67227_b_77379_d_33,Year Round starting 6/21/22 (MSa),1,0,0,0,0,1,0,20220621,20241231
+c_67227_b_77379_d_32,Year Round starting 6/21/22 (Saturday only),0,0,0,0,0,1,0,20220621,20241231
+c_67227_b_77379_d_31,Year Round starting 6/21/22 (Weekday),1,1,1,1,1,0,0,20220621,20241231
+c_67227_b_77379_d_3,Year Round starting 6/21/22 (MTu),1,1,0,0,0,0,0,20220621,20241231
+c_67227_b_77379_d_2,Year Round starting 6/21/22 (Tuesday only),0,1,0,0,0,0,0,20220621,20241231
+c_67227_b_77379_d_16,Year Round starting 6/21/22 (Friday only),0,0,0,0,1,0,0,20220621,20241231
+c_67227_b_77379_d_15,Year Round starting 6/21/22 (MTuWTh),1,1,1,1,0,0,0,20220621,20241231
+c_67227_b_77379_d_14,Year Round starting 6/21/22 (TuWTh),0,1,1,1,0,0,0,20220621,20241231
+c_67227_b_77379_d_127,Year Round starting 6/21/22 (All days of week),1,1,1,1,1,1,1,20220621,20241231
+c_67227_b_77379_d_125,Year Round starting 6/21/22 (No Tuesday),1,0,1,1,1,1,1,20220621,20241231
+c_67227_b_77379_d_121,Year Round starting 6/21/22 (MThFSaSu),1,0,0,1,1,1,1,20220621,20241231
+c_67227_b_77379_d_12,Year Round starting 6/21/22 (WTh),0,0,1,1,0,0,0,20220621,20241231
+c_67227_b_77379_d_113,Year Round starting 6/21/22 (MFSaSu),1,0,0,0,1,1,1,20220621,20241231
+c_67227_b_77379_d_112,Year Round starting 6/21/22 (FSaSu),0,0,0,0,1,1,1,20220621,20241231
+c_67227_b_77379_d_105,Year Round starting 6/21/22 (MThSaSu),1,0,0,1,0,1,1,20220621,20241231
+c_67227_b_77379_d_1,Year Round starting 6/21/22 (Monday only),1,0,0,0,0,0,0,20220621,20241231

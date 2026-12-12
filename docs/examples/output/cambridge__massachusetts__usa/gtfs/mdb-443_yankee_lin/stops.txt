@@ -1,0 +1,4 @@
+stop_id,stop_code,stop_name,stop_desc,stop_lat,stop_lon,zone_id,stop_url,location_type,parent_station,stop_timezone,wheelchair_boarding,platform_code,tts_stop_name
+849838,,"Acton, MA - Rt. 119 & 2A (Behind Tedeschi's - 75 Great Rd.)",,42.477762,-71.411371,,,0,,America/New_York,0,,
+849839,,"Concord, MA - Crosby's Supermarket (211 Sudbury Rd.)",,42.454825,-71.356929,,,0,,America/New_York,0,,
+849840,,"Boston, MA - Copley Square (Corner of Clarendon St. & St. James Ave. in front of Trinity Church)",,42.349848,-71.075101,,,0,,America/New_York,0,,

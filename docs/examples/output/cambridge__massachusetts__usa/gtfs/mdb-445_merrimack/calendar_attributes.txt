@@ -1,0 +1,5 @@
+service_id,service_description
+1,"Monday, Tuesday, Wednesday, Friday"
+2,"Thursday"
+3,"Saturday"
+4,"Sunday"

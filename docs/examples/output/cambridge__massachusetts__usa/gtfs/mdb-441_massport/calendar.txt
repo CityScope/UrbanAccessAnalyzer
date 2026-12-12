@@ -1,0 +1,21 @@
+service_id,service_name,monday,tuesday,wednesday,thursday,friday,saturday,sunday,start_date,end_date
+c_72147_b_87620_d_96,Massport December 25th (Weekend),0,0,0,0,0,1,1,20261225,20261225
+c_72147_b_87620_d_79,Massport December 25th (MTuWThSu),1,1,1,1,0,0,1,20261225,20261225
+c_72147_b_87620_d_48,Massport December 25th (FSa),0,0,0,0,1,1,0,20261225,20261225
+c_72147_b_87620_d_31,Massport December 25th (Weekday),1,1,1,1,1,0,0,20261225,20261225
+c_72147_b_87620_d_127,Massport December 25th (All days of week),1,1,1,1,1,1,1,20261225,20261225
+c_72137_b_87604_d_96,Massport December 9th  (Weekend),0,0,0,0,0,1,1,20261209,20261209
+c_72137_b_87604_d_4,Massport December 9th  (Wednesday only),0,0,1,0,0,0,0,20261209,20261209
+c_72137_b_87604_d_31,Massport December 9th  (Weekday),1,1,1,1,1,0,0,20261209,20261209
+c_72137_b_87604_d_127,Massport December 9th  (All days of week),1,1,1,1,1,1,1,20261209,20261209
+c_72129_b_87593_d_96,Woburn – Christmas/New Year Weekends (Weekend),0,0,0,0,0,1,1,20261226,20270103
+c_72094_b_87289_d_96,Logan Express Starting 11/15/2026 (Weekend),0,0,0,0,0,1,1,20261116,20270228
+c_72094_b_87289_d_64,Logan Express Starting 11/15/2026 (Sunday only),0,0,0,0,0,0,1,20261116,20270228
+c_72094_b_87289_d_32,Logan Express Starting 11/15/2026 (Saturday only),0,0,0,0,0,1,0,20261116,20270228
+c_72094_b_87289_d_31,Logan Express Starting 11/15/2026 (Weekday),1,1,1,1,1,0,0,20261116,20270228
+c_72094_b_87289_d_127,Logan Express Starting 11/15/2026 (All days of week),1,1,1,1,1,1,1,20261116,20270228
+c_71756_b_87288_d_96,Massport ending 02/18/2027 (Weekend),0,0,0,0,0,1,1,20261015,20270218
+c_71756_b_87288_d_79,Massport ending 02/18/2027 (MTuWThSu),1,1,1,1,0,0,1,20261015,20270218
+c_71756_b_87288_d_48,Massport ending 02/18/2027 (FSa),0,0,0,0,1,1,0,20261015,20270218
+c_71756_b_87288_d_31,Massport ending 02/18/2027 (Weekday),1,1,1,1,1,0,0,20261015,20270218
+c_71756_b_87288_d_127,Massport ending 02/18/2027 (All days of week),1,1,1,1,1,1,1,20261015,20270218

@@ -1,0 +1,4 @@
+service_id,date,holiday_name,exception_type
+c_71769_b_86239_d_31,20261225,Christmas Day,2
+c_71769_b_86239_d_31,20261127,Thanksgiving Day,2
+c_71769_b_86239_d_31,20261112,Veterans Day,2
