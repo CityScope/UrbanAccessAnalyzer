@@ -1,5 +1,26 @@
 # UrbanAccessAnalyzer
 
+Street networks and access to points of interest.
+
+```bash
+pip install "urbanaccessanalyzer @ git+https://github.com/CityScope/UrbanAccessAnalyzer.git"
+```
+
+## Try it
+
+Nothing to install: each notebook installs the package and downloads its data on Google Colab.
+
+| Notebook | |
+|---|---|
+| Green Space Accessibility | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/CityScope/UrbanAccessAnalyzer/blob/main/examples/green_areas.ipynb) |
+| Access to Schools Walking, Cycling or Driving | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/CityScope/UrbanAccessAnalyzer/blob/main/examples/rural_schools.ipynb) |
+| Public Transport Level of Service | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/CityScope/UrbanAccessAnalyzer/blob/main/examples/transit_level_of_service_cambridge.ipynb) |
+| Walkability | [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/CityScope/UrbanAccessAnalyzer/blob/main/examples/walkability.ipynb) |
+
+Documentation and API reference: https://cityscope.github.io/UrbanAccessAnalyzer/
+
+---
+
 Build street networks from OpenStreetMap data and compute multi-tier
 accessibility (isochrone-style access scores) to points of interest —
 schools, transit stops, green space, groceries, or any other OSM feature —
