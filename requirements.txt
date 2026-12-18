@@ -3,52 +3,136 @@
 -e .
 affine==2.4.0
     # via rasterio
+arro3-core==0.8.2
+    # via h3ronpy
 attrs==25.4.0
-    # via rasterio
-certifi==2026.1.4
     # via
+    #   fiona
+    #   rasterio
+backports-zstd==1.7.0 ; python_full_version < '3.14'
+    # via py7zr
+branca==0.8.2
+    # via
+    #   folium
+    #   geohierarchy
+brotli==1.2.1 ; platform_python_implementation == 'CPython'
+    # via py7zr
+brotlicffi==1.2.1.0 ; platform_python_implementation == 'PyPy'
+    # via py7zr
+certifi==2026.11.20
+    # via
+    #   fiona
     #   pyogrio
     #   pyproj
     #   rasterio
     #   requests
+cffi==2.1.1
+    # via
+    #   brotlicffi
+    #   cryptography
 charset-normalizer==3.4.4
-    # via requests
+    # via
+    #   pdfminer-six
+    #   requests
 click==8.3.1
     # via
     #   click-plugins
     #   cligj
+    #   fiona
+    #   mercantile
     #   rasterio
-click-plugins==1.1.1.2 ; python_full_version < '3.12'
-    # via rasterio
+click-plugins==1.1.1.2
+    # via
+    #   fiona
+    #   rasterio
 cligj==0.7.2
-    # via rasterio
+    # via
+    #   fiona
+    #   rasterio
 colorama==0.4.6 ; sys_platform == 'win32'
     # via
     #   click
     #   tqdm
+contourpy==1.3.3
+    # via matplotlib
+cryptography==50.0.1
+    # via pdfminer-six
+cycler==0.12.1
+    # via matplotlib
 duckdb==1.5.5
     # via urbanaccessanalyzer
+et-xmlfile==2.0.0
+    # via openpyxl
+fiona==1.10.1
+    # via geohierarchy
+folium==0.20.0
+    # via geohierarchy
+fonttools==4.61.1
+    # via matplotlib
+freestiler==0.2.0
+    # via geohierarchy
 geographiclib==2.1
     # via geopy
+geohierarchy @ git+https://github.com/CityScope/geohierarchy.git@3929f4c564a188a4721089236ace52591cf093bb
+    # via
+    #   pycensus
+    #   urbanaccessanalyzer
 geopandas==1.1.2
-    # via urbanaccessanalyzer
-geopy==2.4.1
+    # via
+    #   freestiler
+    #   geohierarchy
+    #   pycensus
+    #   pygris
+    #   urbanaccessanalyzer
+geopy==2.5.0
     # via urbanaccessanalyzer
 h3==4.4.2
-    # via urbanaccessanalyzer
-idna==3.11
+    # via
+    #   geohierarchy
+    #   pycensus
+    #   urbanaccessanalyzer
+h3ronpy==0.22.0
+    # via geohierarchy
+idna==3.22
     # via requests
 imageio==2.37.2
     # via scikit-image
+inflate64==1.0.4
+    # via py7zr
+jellyfish==1.2.1
+    # via us
+jinja2==3.1.6
+    # via
+    #   branca
+    #   folium
+kiwisolver==1.4.9
+    # via matplotlib
 lazy-loader==0.4
     # via scikit-image
+mapbox-vector-tile==2.2.0
+    # via geohierarchy
+markupsafe==3.0.3
+    # via jinja2
+matplotlib==3.10.8
+    # via geohierarchy
+mercantile==1.2.1
+    # via geohierarchy
+multivolumefile==0.2.3
+    # via py7zr
 networkx==3.6.1
     # via scikit-image
 numpy==2.4.2
     # via
+    #   contourpy
+    #   folium
+    #   freestiler
+    #   geohierarchy
     #   geopandas
+    #   h3ronpy
     #   imageio
+    #   matplotlib
     #   pandas
+    #   pycensus
     #   pyogrio
     #   rasterio
     #   scikit-image
@@ -56,68 +140,150 @@ numpy==2.4.2
     #   shapely
     #   tifffile
     #   urbanaccessanalyzer
+openpyxl==3.1.5
+    # via pycensus
 osm2geojson==0.3.1
     # via urbanaccessanalyzer
-packaging==26.0
+packaging==26.4
     # via
     #   geopandas
     #   lazy-loader
+    #   matplotlib
     #   pyogrio
     #   scikit-image
 pandas==2.3.3
     # via
+    #   geohierarchy
     #   geopandas
+    #   pycensus
     #   urbanaccessanalyzer
-pillow==12.3.0
+pdfminer-six==20260107
+    # via pdfplumber
+pdfplumber==0.11.10
+    # via pycensus
+pillow==13.0.0
     # via
     #   imageio
+    #   matplotlib
+    #   pdfplumber
     #   scikit-image
+platformdirs==4.5.1
+    # via
+    #   pycensus
+    #   pygris
+pmtiles==3.7.0
+    # via geohierarchy
 polars==1.38.1
-    # via urbanaccessanalyzer
+    # via
+    #   geohierarchy
+    #   pycensus
+    #   urbanaccessanalyzer
 polars-runtime-32==1.38.1
     # via polars
+protobuf==6.33.5
+    # via mapbox-vector-tile
+psutil==7.2.2 ; sys_platform != 'cygwin'
+    # via py7zr
+py7zr==1.1.3
+    # via pycensus
+pyarrow==23.0.1
+    # via
+    #   geohierarchy
+    #   pycensus
+pybcj==1.0.8
+    # via py7zr
+pycensus @ git+https://github.com/CityScope/pyCensus.git@9ebb5029a7098f79de3e21fe9c3246353e0ffb24
+    # via urbanaccessanalyzer
+pyclipper==1.4.0
+    # via mapbox-vector-tile
+pycountry==24.6.1
+    # via
+    #   geohierarchy
+    #   pycensus
+pycparser==3.0 ; implementation_name != 'PyPy'
+    # via cffi
+pycryptodomex==3.23.0
+    # via py7zr
+pygris==0.2.1
+    # via pycensus
 pyogrio==0.12.1
     # via
     #   geopandas
     #   urbanaccessanalyzer
 pyparsing==3.3.2
-    # via rasterio
+    # via
+    #   matplotlib
+    #   rasterio
+pypdfium2==5.13.0
+    # via pdfplumber
+pyppmd==1.3.1
+    # via py7zr
 pyproj==3.7.2
     # via
+    #   freestiler
+    #   geohierarchy
     #   geopandas
     #   urbanaccessanalyzer
 python-dateutil==2.9.0.post0
-    # via pandas
+    # via
+    #   matplotlib
+    #   pandas
 pytz==2025.2
     # via pandas
 rapidfuzz==3.14.3
     # via urbanaccessanalyzer
 rasterio==1.4.4 ; python_full_version < '3.12'
-    # via urbanaccessanalyzer
-rasterio==1.5.0 ; python_full_version >= '3.12'
-    # via urbanaccessanalyzer
-requests==2.32.5
     # via
+    #   geohierarchy
+    #   pycensus
+    #   urbanaccessanalyzer
+rasterio==1.5.0 ; python_full_version >= '3.12'
+    # via
+    #   geohierarchy
+    #   pycensus
+    #   urbanaccessanalyzer
+requests==2.34.2
+    # via
+    #   folium
+    #   geohierarchy
     #   osm2geojson
+    #   pycensus
+    #   pygris
     #   urbanaccessanalyzer
 scikit-image==0.26.0
     # via urbanaccessanalyzer
 scipy==1.17.0
     # via
+    #   geohierarchy
     #   scikit-image
     #   urbanaccessanalyzer
 shapely==2.1.2
     # via
+    #   freestiler
+    #   geohierarchy
     #   geopandas
+    #   mapbox-vector-tile
     #   osm2geojson
+    #   pycensus
     #   urbanaccessanalyzer
 six==1.17.0
     # via python-dateutil
+texttable==1.7.0
+    # via py7zr
 tifffile==2026.1.28
     # via scikit-image
 tqdm==4.67.3
-    # via urbanaccessanalyzer
+    # via
+    #   geohierarchy
+    #   pycensus
+    #   urbanaccessanalyzer
+typing-extensions==4.15.0 ; python_full_version < '3.12'
+    # via arro3-core
 tzdata==2025.3
     # via pandas
-urllib3==2.6.3
+urllib3==2.8.1
     # via requests
+us==3.2.0
+    # via pycensus
+xyzservices==2025.11.0
+    # via folium
