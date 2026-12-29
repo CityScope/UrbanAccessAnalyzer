@@ -1,0 +1,56 @@
+{% extends "base.html" %}
+
+{% block extrahead %}
+  <style>:root { --ml-accent: {{ config.extra.accent }}; }</style>
+{% endblock %}
+
+{# The home page is a hero built from the front matter of index.md; the text of index.md follows it. #}
+{% block content %}
+{% if page.is_homepage %}
+{% set m = page.meta %}
+<div class="ml-home">
+
+  <section class="ml-hero">
+    <div class="ml-hero__text">
+      <p class="ml-kicker">{{ config.site_name }}</p>
+      <h1>{{ m.headline or config.site_name }}</h1>
+      <p class="ml-lead">{{ m.lead or config.site_description }}</p>
+      <p class="ml-actions">
+        {% if m.start %}<a class="ml-btn ml-btn--solid" href="{{ m.start | url }}">Get started</a>{% endif %}
+        {% if config.extra.api %}<a class="ml-btn" href="{{ 'api/' | url }}">API reference</a>{% endif %}
+        <a class="ml-btn" href="{{ config.repo_url }}">GitHub</a>
+      </p>
+    </div>
+    <div class="ml-mosaic" aria-hidden="true">
+      {% for i in range(56) %}<span class="c{{ (i * 7 + (i // 8) * 3 + (i // 5)) % 5 }}"></span>{% endfor %}
+    </div>
+  </section>
+
+  {% if m.steps %}
+  <section class="ml-section">
+    <h2>How it works</h2>
+    <div class="ml-steps">
+      {% for s in m.steps %}
+      <div class="ml-step c{{ loop.index0 % 5 }}"><b>0{{ loop.index }}</b><h3>{{ s.title }}</h3><p>{{ s.text }}</p><code>{{ s.code }}</code></div>
+      {% endfor %}
+    </div>
+  </section>
+  {% endif %}
+
+  {% if m.install %}
+  <section class="ml-section">
+    <h2>Use it</h2>
+    <div class="ml-use">
+      <div><h3>Install</h3><pre><code>{{ m.install | e }}</code></pre></div>
+      <div><h3>Run</h3><pre><code>{{ m.usage | e }}</code></pre></div>
+    </div>
+  </section>
+  {% endif %}
+
+  <section class="ml-section ml-body">{{ page.content }}</section>
+
+</div>
+{% else %}
+  {{ super() }}
+{% endif %}
+{% endblock %}

@@ -13,77 +13,48 @@ import polars as pl
 logger = logging.getLogger(__name__)
 
 
+def _score_ranks(poi_scores: np.ndarray, score_bins: Optional[int]) -> np.ndarray:
+    """Rank of each score (0 best); binned scores share their bucket's mean rank.
+
+    ``poi_scores`` is distinct and descending.
+    """
+    nonzero_mask = poi_scores != 0
+    n_nonzero = int(nonzero_mask.sum())
+    # Ranks of binned scores must not be renumbered to 0..n_bins-1: divided by max_idx they would all be close to 1.
+    rank = np.arange(len(poi_scores), dtype=float)
+    if score_bins is None or n_nonzero <= score_bins:
+        return rank
+    ascending = poi_scores[nonzero_mask][::-1]
+    quantile_edges = np.unique(np.quantile(ascending, np.linspace(0, 1, score_bins + 1)))
+    n_buckets = len(quantile_edges) - 1
+    bucket_idx_ascending = np.clip(np.searchsorted(quantile_edges, ascending, side="right") - 1, 0, n_buckets - 1)
+    orig_rank_ascending = np.arange(n_nonzero - 1, -1, -1, dtype=float)
+    # Mean ranks stay on the original scale: max_idx is on that scale too.
+    bucket_mean_rank = np.array([orig_rank_ascending[bucket_idx_ascending == b].mean() for b in range(n_buckets)])
+    rank[nonzero_mask] = bucket_mean_rank[bucket_idx_ascending][::-1].astype(float)
+    return rank
+
+
 def default_distance_matrix(
     poi: pl.DataFrame,
     distance_steps: Sequence[float],
     poi_score_col: str = "poi_score",
     score_bins: Optional[int] = None,
 ) -> tuple[pl.DataFrame, list[float]]:
-    """Build a diagonal poi-score x distance access-score matrix.
+    """Access score per POI score and distance step (both better is higher).
 
-    Higher poi_score and shorter distance both push the resulting
-    access_score towards 1.0; poi_score == 0 always yields access_score 0.
+    Score 0 gets access 0 and is left out of the matrix.
 
     Args:
-        poi: DataFrame with a ``poi_score_col`` column of POI quality/score
-            values in some numeric range.
-        distance_steps: Distance thresholds (e.g. ``[200, 400, 800, 1200]``
-            meters), best (shortest) first or any order — sorted internally.
-        poi_score_col: Column in ``poi`` holding the per-POI score.
-        score_bins: Optional number of quantile buckets used to collapse
-            *how many distinct rank positions* continuous ``poi_score``
-            values are spread across, before computing each row's access
-            score. Defaults to ``None``, which preserves the exact current
-            behavior: each distinct ``poi_score`` gets its own rank and thus
-            (generally) its own access-score tier. When POI scores are
-            continuous floats (e.g. a computed score in ``[0, 1]``), this can
-            produce dozens of near-duplicate tiers -- each requiring a full
-            network search in :func:`compute_node_access` /
-            :func:`exact_edge_access` -- for little accuracy benefit, since
-            nearly-identical scores yield nearly-identical access outcomes
-            anyway. Setting ``score_bins`` (``20``-``50`` is a reasonable
-            range) quantile-buckets the distinct nonzero scores into at most
-            that many rank groups (scores in the same bucket share one rank
-            and therefore one access-score value per distance step, so they
-            collapse into the same downstream tier), which can turn a step
-            that used to build ~90 tiers into ~10-20. The ``poi_score``
-            column of the returned matrix still contains the *original,
-            unbucketed* score values -- so it still joins correctly against
-            a ``points``/``poi`` table with continuous scores -- only the
-            *value assigned* to nearby scores is quantized, at the cost of a
-            small approximation error in the resulting access scores for
-            POIs whose scores fall in the same bucket. This parameter is
-            opt-in and ``score_bins=None`` leaves today's behavior bit-for-bit
-            unchanged.
-
-            Measured tradeoff (real Cambridge, MA street network + GTFS
-            stops, 866 distinct continuous ``stop_score`` values, distance
-            steps ``(400, 800, 1200)``, error measured on the ``[0, 1]``
-            per-node ``access_score`` scale vs. the ``score_bins=None``
-            baseline): ``score_bins=50`` -> mean abs error 0.0045, max error
-            0.010, ~2.9x speedup; ``score_bins=100`` -> mean abs error
-            0.0028, max error 0.005, ~2.6x speedup. See
-            ``transitlos.level_of_service.compute_level_of_service``'s
-            docstring for the full table across more bin counts -- that
-            function defaults to ``score_bins=50`` for transitLOS's public
-            pipeline (this library-level default stays ``None``).
-
-            Note: prior to a fix, the bucket-rank normalization here
-            re-ranked binned scores down to small contiguous integers while
-            the access-score formula's denominator (``max_idx``) stayed at
-            the *original* (unbucketed) scale -- this made every binned
-            access_score collapse toward the same value regardless of bin
-            count, with errors of 0.3-0.9 on realistic data instead of the
-            small quantization error described above. Bucket ranks now keep
-            their original-scale mean rank position instead of being
-            re-ranked to contiguous small integers.
+        poi: Table of POIs.
+        distance_steps: Distances in metres, any order.
+        poi_score_col: Score column of ``poi``.
+        score_bins: Most quantile groups of distinct scores that get their own
+            rank (fewer tiers to search, small error); None ranks every score.
 
     Returns:
-        distance_matrix: one row per distinct poi_score (excluding 0),
-            one column per distance step plus a ``poi_score`` column, values
-            are access scores in ``[0, 1]``.
-        access_score_values: sorted distinct access score values found
-            in the matrix, best first.
+        ``(matrix, access_score_values)``: ``poi_score`` plus one column per
+        distance, and the distinct access scores, best first.
     """
     poi_scores = poi[poi_score_col].drop_nulls().unique().to_numpy()
     poi_scores = np.unique(np.append(poi_scores, 0.0))
@@ -92,42 +63,7 @@ def default_distance_matrix(
 
     n_sq, n_dist = len(poi_scores), len(distance_steps)
 
-    # `rank[i]` is normally just `i` (each distinct poi_score gets its own
-    # rank, 0 = best). With `score_bins` set, nonzero scores are grouped by
-    # quantile into at most `score_bins` buckets and every score in a bucket
-    # shares the same rank -- collapsing many near-identical continuous
-    # scores onto a handful of ranks/tiers -- while `poi_scores` itself keeps
-    # every original distinct value so the matrix still joins exactly
-    # against the caller's raw per-POI scores.
-    nonzero_mask = poi_scores != 0
-    n_nonzero = int(nonzero_mask.sum())
-    rank = np.arange(n_sq, dtype=float)
-    if score_bins is not None and n_nonzero > score_bins:
-        nonzero_scores = poi_scores[nonzero_mask]  # descending, all distinct
-        ascending = nonzero_scores[::-1]
-        quantile_edges = np.unique(np.quantile(ascending, np.linspace(0, 1, score_bins + 1)))
-        n_buckets = len(quantile_edges) - 1
-        bucket_idx_ascending = np.clip(np.searchsorted(quantile_edges, ascending, side="right") - 1, 0, n_buckets - 1)
-        # Higher score -> lower (better) bucket rank; use each bucket's mean
-        # rank position among the original per-score ranks so spacing in the
-        # access-score formula below stays proportional to bucket population.
-        orig_rank_ascending = np.arange(n_nonzero - 1, -1, -1, dtype=float)  # descending scores get rank n-1..0 reversed to align w/ ascending order
-        bucket_mean_rank = np.array([orig_rank_ascending[bucket_idx_ascending == b].mean() for b in range(n_buckets)])
-        rank_ascending = bucket_mean_rank[bucket_idx_ascending]
-        rank_nonzero_descending = rank_ascending[::-1]
-        # IMPORTANT: keep `rank_nonzero_descending` at its original
-        # full-resolution scale (0..n_nonzero-1, just quantized to each
-        # bucket's mean position) rather than re-ranking it down to small
-        # contiguous bucket indices (0..n_buckets-1). `max_idx` below is
-        # computed from the *unbinned* rank scale (dominated by the zero-score
-        # entry, which always keeps its full-resolution rank), so plugging in
-        # small contiguous bucket ranks against that large-scale max_idx used
-        # to make every binned access_score collapse toward 1.0 (values were
-        # divided by a denominator ~n_sq while the numerator only ranged over
-        # ~n_buckets), producing errors of 0.3-0.9 on real/synthetic score
-        # distributions -- not the intended small quantization error. Keeping
-        # the mean-rank's original scale preserves proportional spacing.
-        rank[nonzero_mask] = rank_nonzero_descending.astype(float)
+    rank = _score_ranks(poi_scores, score_bins)
 
     max_idx = rank.max() + n_dist - 1 if n_sq else 1
 

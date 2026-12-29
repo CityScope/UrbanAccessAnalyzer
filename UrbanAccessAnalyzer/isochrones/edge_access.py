@@ -1,7 +1,7 @@
 """Access along the edges, exact and approximate."""
 from __future__ import annotations
 
-from typing import Optional
+from typing import Iterator, Optional
 import numpy as np
 import polars as pl
 import shapely
@@ -11,8 +11,6 @@ from .node_access import (
 )
 
 
-
-
 def exact_edge_access_reference(
     edges: pl.DataFrame,
     process_order: pl.DataFrame,
@@ -20,181 +18,152 @@ def exact_edge_access_reference(
     min_edge_length: float = 0.0,
     unreached_access_score: Optional[float] = 0.0,
 ) -> pl.DataFrame:
-    """Split edges at exact tier boundaries and assign an access_score to each piece.
-
-    For each tier from best to worst, the portion of every edge within that
-    tier's remaining distance of either endpoint (and not already claimed by
-    a better tier) is cut out with ``shapely.ops.substring`` and labeled with
-    that tier's ``access_score``. This reproduces sub-edge isochrone boundary
-    precision without node-level snapping artifacts.
+    """Slow row-by-row version of :func:`exact_edge_access`, same result.
 
     Args:
-        edges: Directed edge table (``u, v, length_m, geometry_wkb``, plus
-            any extra columns, which are copied onto every output piece).
-        process_order: Output of :func:`distance_matrix_to_processing_order`
-            (used for tier ranking, best first).
-        tier_tables: Per-tier ``node_id, remaining_dist`` tables from
-            :func:`compute_node_access`.
-        min_edge_length: Minimum sub-segment length to keep; shorter
-            fragments are dropped (their access_score effectively inherited
-            by the adjacent kept piece).
-        unreached_access_score: Access score given to the parts of the
-            network no tier reaches -- both whole edges outside every
-            isochrone and the un-covered middle of a partially-covered edge.
-            Defaults to ``0.0``: on a "higher is better" access score, ``0``
-            is a real, meaningful value ("this street exists, and has no
-            useful access"), whereas *omitting* the edge entirely (the
-            pre-2026-08-13 behaviour) silently shrank the analysed network
-            down to a halo around the POIs and made every downstream
-            consumer see a network cropped to POI range rather than to the
-            AOI. Pass ``None`` to restore that old drop-the-edge behaviour.
-            Ignored (treated as ``None``) when ``access_score`` is
-            categorical rather than numeric -- see
-            :func:`_numeric_access_scores`.
+        edges: ``u, v, length_m, geometry_wkb`` plus columns copied to every piece.
+        process_order: Output of :func:`distance_matrix_to_processing_order`.
+        tier_tables: ``node_id, remaining_dist`` per score, from :func:`compute_node_access`.
+        min_edge_length: Shorter pieces are dropped.
+        unreached_access_score: Score of the unreached parts; None drops them.
+            Ignored for non-numeric scores.
 
     Returns:
-        Polars DataFrame with the same columns as ``edges`` plus
-        ``access_score (f64)``, one row per kept sub-segment. With
-        ``unreached_access_score`` set (the default) every input edge is
-        represented, in full, by one or more output pieces; with it set to
-        ``None``, edges no tier reaches are dropped.
-
-    Performance note:
-        Per-tier, per-edge remaining-distance lookups (``rem_u``/``rem_v``)
-        are vectorized with NumPy (``np.searchsorted`` against a sorted
-        array of node ids, instead of a Python-level ``dict.get`` loop over
-        every edge for every tier). The final per-edge segment cut still
-        loops in Python because ``shapely.ops.substring`` has no vectorized
-        (array-in, array-out) form, but that loop is restricted to only the
-        edges with nonzero available length in the current tier (via
-        ``np.nonzero``) instead of iterating over every edge on every tier
-        regardless of whether it has anything left to cut.
+        ``edges`` columns plus ``access_score``, one row per piece.
     """
-    tiers = (
-        process_order.select("access_score", "rank").unique().sort("rank")["access_score"].to_list()
-    )
-    extra_cols = [c for c in edges.columns if c not in ("u", "v", "length_m", "geometry_wkb")]
-
-    n = edges.height
-    length = edges["length_m"].to_numpy().astype(float)
-    dist_u = np.zeros(n)
-    dist_v = np.zeros(n)
-    lines = shapely.from_wkb(edges["geometry_wkb"].to_numpy())
-    u_ids = edges["u"].to_numpy().astype(np.int64)
-    v_ids = edges["v"].to_numpy().astype(np.int64)
-
-    # Map node ids -> dense positions once, via sorted-array binary search,
-    # so per-tier remaining-distance lookups are pure NumPy fancy indexing
-    # instead of per-edge dict.get() calls.
-    all_node_ids = np.unique(np.concatenate([u_ids, v_ids])) if n else np.array([], dtype=np.int64)
-    u_pos = np.searchsorted(all_node_ids, u_ids)
-    v_pos = np.searchsorted(all_node_ids, v_ids)
-
+    state = _EdgeState(edges, process_order)
     out_rows: list[dict] = []
-    edges_named = list(edges.select(extra_cols).iter_rows(named=True)) if extra_cols else [{}] * n
+    edges_named = list(edges.select(state.extra_cols).iter_rows(named=True)) if state.extra_cols else [{}] * state.n
 
-    for tier in tiers:
-        table = tier_tables.get(tier)
-        if table is None:
-            continue
-        table_node_ids = table["node_id"].to_numpy().astype(np.int64)
-        table_rem = table["remaining_dist"].to_numpy().astype(float)
-        pos = np.searchsorted(all_node_ids, table_node_ids)
-        valid = (pos < len(all_node_ids)) & (all_node_ids[pos] == table_node_ids)
-        rem_dense = np.zeros(len(all_node_ids))
-        rem_dense[pos[valid]] = table_rem[valid]
+    for tier, avail_u, avail_v in state.tiers(tier_tables):
+        out_rows.extend(_tier_rows(state, edges_named, tier, avail_u, avail_v, min_edge_length))
+        state.claim(avail_u, avail_v)
 
-        rem_u = rem_dense[u_pos]
-        rem_v = rem_dense[v_pos]
-
-        avail_u = np.clip(rem_u - dist_u, 0, None)
-        avail_v = np.clip(rem_v - dist_v, 0, None)
-        remaining_len = np.clip(length - dist_u - dist_v, 0, None)
-        avail_u = np.minimum(avail_u, remaining_len)
-        avail_v = np.minimum(avail_v, np.clip(remaining_len - avail_u, 0, None))
-
-        # Only visit edges that actually have something to cut this tier
-        # (instead of every edge on every tier), but keep the interleaved
-        # u-then-v-per-edge row order of the original implementation --
-        # Polars' row-oriented DataFrame-from-dicts schema inference can
-        # otherwise misinfer a column's type (e.g. treat `v` as all-null)
-        # when many same-shaped rows are grouped together instead of mixed.
-        touched = np.nonzero((avail_u > min_edge_length) | (avail_v > min_edge_length))[0]
-        for i in touched:
-            if avail_u[i] > min_edge_length:
-                start, end = dist_u[i], dist_u[i] + avail_u[i]
-                seg = shapely.ops.substring(lines[i], start, end)
-                out_rows.append({"u": int(u_ids[i]), "v": None, "length_m": float(end - start),
-                                  "geometry_wkb": shapely.to_wkb(seg), "access_score": tier, **edges_named[i]})
-            if avail_v[i] > min_edge_length:
-                start, end = length[i] - dist_v[i] - avail_v[i], length[i] - dist_v[i]
-                seg = shapely.ops.substring(lines[i], start, end)
-                out_rows.append({"u": None, "v": int(v_ids[i]), "length_m": float(end - start),
-                                  "geometry_wkb": shapely.to_wkb(seg), "access_score": tier, **edges_named[i]})
-
-        dist_u = np.clip(dist_u + avail_u, 0, length)
-        dist_v = np.clip(dist_v + avail_v, 0, length)
-
-    # Whatever no tier reached is still part of the street network, and on a
-    # "higher is better" score its honest value is 0, not "missing". Emit the
-    # leftover middle of every partially-covered edge and the whole of every
-    # untouched edge as one more piece scored `unreached_access_score`, so the
-    # result covers the *entire* input network (see the arg's docstring).
-    fill_unreached = unreached_access_score is not None and _numeric_access_scores(process_order) and bool(n)
+    # Parts no tier reached: whole edges are sliced from the input at once,
+    # only partly covered edges are cut one by one.
     untouched_frame = None
-    if fill_unreached:
-        leftover = np.clip(length - dist_u - dist_v, 0, None)
-        # On a real city the overwhelming majority of unreached edges were not
-        # touched by *any* tier, so their leftover piece is the whole original
-        # edge: no `substring` call, no per-row Python dict (which at metro
-        # scale means millions of dicts and gigabytes of peak RSS). Those are
-        # taken straight off the input frame as one vectorized slice, and only
-        # the genuinely partially-covered edges go through the Python loop.
-        untouched = (dist_u <= 0) & (dist_v <= 0) & (leftover > min_edge_length)
-        partial = (~untouched) & (leftover > min_edge_length)
-        if untouched.any():
-            untouched_frame = edges.filter(pl.Series(untouched)).with_columns(
-                pl.lit(unreached_access_score).alias("access_score")
-            )
-        for i in np.nonzero(partial)[0]:
-            start, end = dist_u[i], length[i] - dist_v[i]
-            seg = shapely.ops.substring(lines[i], start, end)
-            out_rows.append(
-                {
-                    # Keep the real endpoint id on whichever side of the piece
-                    # is still the edge's own endpoint, `None` on a cut side.
-                    "u": int(u_ids[i]) if dist_u[i] <= 0 else None,
-                    "v": int(v_ids[i]) if dist_v[i] <= 0 else None,
-                    "length_m": float(end - start),
-                    "geometry_wkb": shapely.to_wkb(seg),
-                    "access_score": unreached_access_score,
-                    **edges_named[i],
-                }
-            )
+    if unreached_access_score is not None and _numeric_access_scores(process_order) and bool(state.n):
+        untouched_frame, partial = state.unreached(edges, min_edge_length, unreached_access_score)
+        out_rows.extend(_partial_rows(state, edges_named, partial, unreached_access_score))
 
-    out_schema = {
-        **{c: edges.schema[c] for c in ["u", "v", "length_m", "geometry_wkb"]},
-        **{c: edges.schema[c] for c in extra_cols},
-        "access_score": process_order.schema["access_score"],
-    }
+    out_schema = state.out_schema
     if untouched_frame is not None:
         untouched_frame = untouched_frame.select(list(out_schema)).cast(out_schema)  # type: ignore[arg-type]
     if not out_rows:
         return untouched_frame if untouched_frame is not None else pl.DataFrame(schema=out_schema)
-    # Explicit schema instead of relying on pl.DataFrame(list[dict]) row-oriented
-    # type inference: `u`/`v` alternate between real ints and None across rows
-    # (a u-side piece has v=None and vice versa), and with a long enough run of
-    # one-sided rows (beyond polars' default `infer_schema_length`), the
-    # inferred dtype for the all-None column becomes Null, which then raises
-    # `polars.ComputeError: could not append value ... make sure all rows have
-    # the same schema` the moment a real int shows up in a later row. Passing
-    # `schema=` makes construction independent of row order/interleaving.
+    # Explicit schema: inference fails when `u` or `v` starts with many nulls.
     result = pl.DataFrame(out_rows, schema=out_schema)
     if untouched_frame is not None:
         result = pl.concat([result, untouched_frame], how="vertical")
     return result
 
 
+def _tier_rows(
+    state: "_EdgeState", edges_named: list, tier: float, avail_u: np.ndarray, avail_v: np.ndarray, min_edge_length: float
+) -> list[dict]:
+    """The pieces of one tier as dicts: per edge the u side, then the v side."""
+    rows: list[dict] = []
+    # The interleaved u/v row order is part of the output.
+    touched = np.nonzero((avail_u > min_edge_length) | (avail_v > min_edge_length))[0]
+    dist_u, dist_v, length, lines = state.dist_u, state.dist_v, state.length, state.lines
+    for i in touched:
+        if avail_u[i] > min_edge_length:
+            start, end = dist_u[i], dist_u[i] + avail_u[i]
+            seg = shapely.ops.substring(lines[i], start, end)
+            rows.append({"u": int(state.u_ids[i]), "v": None, "length_m": float(end - start),
+                         "geometry_wkb": shapely.to_wkb(seg), "access_score": tier, **edges_named[i]})
+        if avail_v[i] > min_edge_length:
+            start, end = length[i] - dist_v[i] - avail_v[i], length[i] - dist_v[i]
+            seg = shapely.ops.substring(lines[i], start, end)
+            rows.append({"u": None, "v": int(state.v_ids[i]), "length_m": float(end - start),
+                         "geometry_wkb": shapely.to_wkb(seg), "access_score": tier, **edges_named[i]})
+    return rows
+
+
+def _partial_rows(state: "_EdgeState", edges_named: list, partial: np.ndarray, score: float) -> list[dict]:
+    """The unreached middle of partly covered edges, as dicts."""
+    rows: list[dict] = []
+    dist_u, dist_v = state.dist_u, state.dist_v
+    for i in np.nonzero(partial)[0]:
+        start, end = dist_u[i], state.length[i] - dist_v[i]
+        seg = shapely.ops.substring(state.lines[i], start, end)
+        rows.append(
+            {
+                # The endpoint id stays on an uncut side.
+                "u": int(state.u_ids[i]) if dist_u[i] <= 0 else None,
+                "v": int(state.v_ids[i]) if dist_v[i] <= 0 else None,
+                "length_m": float(end - start),
+                "geometry_wkb": shapely.to_wkb(seg),
+                "access_score": score,
+                **edges_named[i],
+            }
+        )
+    return rows
+
+
+class _EdgeState:
+    """Edge arrays and the length already claimed from each end."""
+
+    def __init__(self, edges: pl.DataFrame, process_order: pl.DataFrame) -> None:
+        self.order = process_order.select("access_score", "rank").unique().sort("rank")["access_score"].to_list()
+        self.extra_cols = [c for c in edges.columns if c not in ("u", "v", "length_m", "geometry_wkb")]
+        self.n = edges.height
+        self.length = edges["length_m"].to_numpy().astype(float)
+        self.dist_u = np.zeros(self.n)
+        self.dist_v = np.zeros(self.n)
+        self.lines = shapely.from_wkb(edges["geometry_wkb"].to_numpy())
+        self.u_ids = edges["u"].to_numpy().astype(np.int64)
+        self.v_ids = edges["v"].to_numpy().astype(np.int64)
+        # Dense node positions, so tier lookups are array indexing.
+        self.node_ids = (
+            np.unique(np.concatenate([self.u_ids, self.v_ids])) if self.n else np.array([], dtype=np.int64)
+        )
+        self.u_pos = np.searchsorted(self.node_ids, self.u_ids)
+        self.v_pos = np.searchsorted(self.node_ids, self.v_ids)
+        self.out_schema = {
+            **{c: edges.schema[c] for c in ["u", "v", "length_m", "geometry_wkb"]},
+            **{c: edges.schema[c] for c in self.extra_cols},
+            "access_score": process_order.schema["access_score"],
+        }
+
+    def tiers(self, tier_tables: dict[float, pl.DataFrame]) -> Iterator[tuple[float, np.ndarray, np.ndarray]]:
+        """Yield ``(score, length from u, length from v)`` newly reached, best tier first."""
+        all_node_ids = self.node_ids
+        for tier in self.order:
+            table = tier_tables.get(tier)
+            if table is None:
+                continue
+            table_node_ids = table["node_id"].to_numpy().astype(np.int64)
+            table_rem = table["remaining_dist"].to_numpy().astype(float)
+            pos = np.searchsorted(all_node_ids, table_node_ids)
+            valid = pos < len(all_node_ids)
+            valid[valid] = all_node_ids[pos[valid]] == table_node_ids[valid]
+            rem_dense = np.zeros(len(all_node_ids))
+            rem_dense[pos[valid]] = table_rem[valid]
+
+            avail_u = np.clip(rem_dense[self.u_pos] - self.dist_u, 0, None)
+            avail_v = np.clip(rem_dense[self.v_pos] - self.dist_v, 0, None)
+            remaining_len = np.clip(self.length - self.dist_u - self.dist_v, 0, None)
+            avail_u = np.minimum(avail_u, remaining_len)
+            avail_v = np.minimum(avail_v, np.clip(remaining_len - avail_u, 0, None))
+            yield tier, avail_u, avail_v
+
+    def claim(self, avail_u: np.ndarray, avail_v: np.ndarray) -> None:
+        """Mark the lengths of a tier as used."""
+        self.dist_u = np.clip(self.dist_u + avail_u, 0, self.length)
+        self.dist_v = np.clip(self.dist_v + avail_v, 0, self.length)
+
+    def unreached(
+        self, edges: pl.DataFrame, min_edge_length: float, score: float
+    ) -> tuple[Optional[pl.DataFrame], np.ndarray]:
+        """The wholly unreached edges and the mask of partly reached ones."""
+        leftover = np.clip(self.length - self.dist_u - self.dist_v, 0, None)
+        untouched = (self.dist_u <= 0) & (self.dist_v <= 0) & (leftover > min_edge_length)
+        partial = (~untouched) & (leftover > min_edge_length)
+        frame = None
+        if untouched.any():
+            frame = edges.filter(pl.Series(untouched)).with_columns(pl.lit(score).alias("access_score"))
+        return frame, partial
 
 
 def exact_edge_access(
@@ -204,154 +173,41 @@ def exact_edge_access(
     min_edge_length: float = 0.0,
     unreached_access_score: Optional[float] = 0.0,
 ) -> pl.DataFrame:
-    """Split edges at exact tier boundaries and assign an access_score to each piece.
+    """Cut edges at the exact tier limits and score every piece.
 
-    For each tier from best to worst, the portion of every edge within that
-    tier's remaining distance of either endpoint (and not already claimed by
-    a better tier) is cut out with ``shapely.ops.substring`` and labeled with
-    that tier's ``access_score``. This reproduces sub-edge isochrone boundary
-    precision without node-level snapping artifacts.
+    From the best tier down, each tier takes the length it still reaches from
+    either end of an edge.
 
     Args:
-        edges: Directed edge table (``u, v, length_m, geometry_wkb``, plus
-            any extra columns, which are copied onto every output piece).
-        process_order: Output of :func:`distance_matrix_to_processing_order`
-            (used for tier ranking, best first).
-        tier_tables: Per-tier ``node_id, remaining_dist`` tables from
-            :func:`compute_node_access`.
-        min_edge_length: Minimum sub-segment length to keep; shorter
-            fragments are dropped (their access_score effectively inherited
-            by the adjacent kept piece).
-        unreached_access_score: Access score given to the parts of the
-            network no tier reaches -- both whole edges outside every
-            isochrone and the un-covered middle of a partially-covered edge.
-            Defaults to ``0.0``: on a "higher is better" access score, ``0``
-            is a real, meaningful value ("this street exists, and has no
-            useful access"), whereas *omitting* the edge entirely (the
-            pre-2026-08-13 behaviour) silently shrank the analysed network
-            down to a halo around the POIs and made every downstream
-            consumer see a network cropped to POI range rather than to the
-            AOI. Pass ``None`` to restore that old drop-the-edge behaviour.
-            Ignored (treated as ``None``) when ``access_score`` is
-            categorical rather than numeric -- see
-            :func:`_numeric_access_scores`.
+        edges: ``u, v, length_m, geometry_wkb`` plus columns copied to every piece.
+        process_order: Output of :func:`distance_matrix_to_processing_order`.
+        tier_tables: ``node_id, remaining_dist`` per score, from :func:`compute_node_access`.
+        min_edge_length: Shorter pieces are dropped.
+        unreached_access_score: Score of the unreached parts; None drops them.
+            Ignored for non-numeric scores.
 
     Returns:
-        Polars DataFrame with the same columns as ``edges`` plus
-        ``access_score (f64)``, one row per kept sub-segment. With
-        ``unreached_access_score`` set (the default) every input edge is
-        represented, in full, by one or more output pieces; with it set to
-        ``None``, edges no tier reaches are dropped.
-
-    Performance note:
-        Per-tier, per-edge remaining-distance lookups (``rem_u``/``rem_v``)
-        are vectorized with NumPy (``np.searchsorted`` against a sorted
-        array of node ids, instead of a Python-level ``dict.get`` loop over
-        every edge for every tier). The final per-edge segment cut still
-        loops in Python because ``shapely.ops.substring`` has no vectorized
-        (array-in, array-out) form, but that loop is restricted to only the
-        edges with nonzero available length in the current tier (via
-        ``np.nonzero``) instead of iterating over every edge on every tier
-        regardless of whether it has anything left to cut.
+        ``edges`` columns plus ``access_score``, one row per piece. A piece has
+        ``u`` or ``v`` null on a cut side.
     """
-    tiers = (
-        process_order.select("access_score", "rank").unique().sort("rank")["access_score"].to_list()
-    )
-    extra_cols = [c for c in edges.columns if c not in ("u", "v", "length_m", "geometry_wkb")]
-
-    n = edges.height
-    length = edges["length_m"].to_numpy().astype(float)
-    dist_u = np.zeros(n)
-    dist_v = np.zeros(n)
-    lines = shapely.from_wkb(edges["geometry_wkb"].to_numpy())
-    u_ids = edges["u"].to_numpy().astype(np.int64)
-    v_ids = edges["v"].to_numpy().astype(np.int64)
-    cutter = _LineCutter(lines)
-
-    all_node_ids = np.unique(np.concatenate([u_ids, v_ids])) if n else np.array([], dtype=np.int64)
-    u_pos = np.searchsorted(all_node_ids, u_ids)
-    v_pos = np.searchsorted(all_node_ids, v_ids)
-
-    out_schema = {
-        **{c: edges.schema[c] for c in ["u", "v", "length_m", "geometry_wkb"]},
-        **{c: edges.schema[c] for c in extra_cols},
-        "access_score": process_order.schema["access_score"],
-    }
-    extra = edges.select(extra_cols) if extra_cols else None
+    state = _EdgeState(edges, process_order)
+    emit = _PieceEmitter(edges, state)
     pieces: list[pl.DataFrame] = []
 
-    def emit(edge_idx, side, start, end, score, u_val, v_val):
-        """One frame for the cut pieces (row order = given order); the geometry of every piece is cut in one vectorized call."""
-        geoms = cutter.cut(edge_idx, start, end)
-        cols = {
-            "u": pl.Series("u", u_val, dtype=out_schema["u"]), "v": pl.Series("v", v_val, dtype=out_schema["v"]),
-            "length_m": pl.Series("length_m", (end - start).astype(float), dtype=out_schema["length_m"]),
-            "geometry_wkb": pl.Series("geometry_wkb", shapely.to_wkb(geoms), dtype=out_schema["geometry_wkb"]),
-        }
-        frame = pl.DataFrame(cols)
-        if extra is not None:
-            frame = pl.concat([frame, extra[edge_idx]], how="horizontal")
-        return frame.with_columns(pl.lit(score).cast(out_schema["access_score"]).alias("access_score")).select(list(out_schema))
+    for tier, avail_u, avail_v in state.tiers(tier_tables):
+        frame = emit.tier(tier, avail_u, avail_v, min_edge_length)
+        if frame is not None:
+            pieces.append(frame)
+        state.claim(avail_u, avail_v)
 
-    for tier in tiers:
-        table = tier_tables.get(tier)
-        if table is None:
-            continue
-        table_node_ids = table["node_id"].to_numpy().astype(np.int64)
-        table_rem = table["remaining_dist"].to_numpy().astype(float)
-        pos = np.searchsorted(all_node_ids, table_node_ids)
-        valid = (pos < len(all_node_ids)) & (all_node_ids[pos] == table_node_ids)
-        rem_dense = np.zeros(len(all_node_ids))
-        rem_dense[pos[valid]] = table_rem[valid]
-
-        rem_u = rem_dense[u_pos]
-        rem_v = rem_dense[v_pos]
-
-        avail_u = np.clip(rem_u - dist_u, 0, None)
-        avail_v = np.clip(rem_v - dist_v, 0, None)
-        remaining_len = np.clip(length - dist_u - dist_v, 0, None)
-        avail_u = np.minimum(avail_u, remaining_len)
-        avail_v = np.minimum(avail_v, np.clip(remaining_len - avail_u, 0, None))
-
-        # pieces in the original order: for each touched edge its u-side piece, then its v-side piece
-        has_u = avail_u > min_edge_length
-        has_v = avail_v > min_edge_length
-        iu, iv = np.nonzero(has_u)[0], np.nonzero(has_v)[0]
-        if len(iu) or len(iv):
-            edge_idx = np.concatenate([iu, iv])
-            side = np.concatenate([np.zeros(len(iu), np.int8), np.ones(len(iv), np.int8)])
-            order = np.argsort(edge_idx * 2 + side, kind="stable")
-            edge_idx, side = edge_idx[order], side[order]
-            is_u = side == 0
-            start = np.where(is_u, dist_u[edge_idx], length[edge_idx] - dist_v[edge_idx] - avail_v[edge_idx])
-            end = np.where(is_u, dist_u[edge_idx] + avail_u[edge_idx], length[edge_idx] - dist_v[edge_idx])
-            pieces.append(emit(edge_idx, side, start, end, tier, np.where(is_u, u_ids[edge_idx], 0), np.where(is_u, 0, v_ids[edge_idx])).with_columns(
-                pl.when(pl.Series(~is_u)).then(pl.col("v")).otherwise(None).cast(out_schema["v"]).alias("v"),
-                pl.when(pl.Series(is_u)).then(pl.col("u")).otherwise(None).cast(out_schema["u"]).alias("u"),
-            ).select(list(out_schema)))
-
-        dist_u = np.clip(dist_u + avail_u, 0, length)
-        dist_v = np.clip(dist_v + avail_v, 0, length)
-
-    fill_unreached = unreached_access_score is not None and _numeric_access_scores(process_order) and bool(n)
     untouched_frame = None
-    if fill_unreached:
-        leftover = np.clip(length - dist_u - dist_v, 0, None)
-        untouched = (dist_u <= 0) & (dist_v <= 0) & (leftover > min_edge_length)
-        partial = (~untouched) & (leftover > min_edge_length)
-        if untouched.any():
-            untouched_frame = edges.filter(pl.Series(untouched)).with_columns(
-                pl.lit(unreached_access_score).alias("access_score")
-            )
+    if unreached_access_score is not None and _numeric_access_scores(process_order) and bool(state.n):
+        untouched_frame, partial = state.unreached(edges, min_edge_length, unreached_access_score)
         ip = np.nonzero(partial)[0]
         if len(ip):
-            frame = emit(ip, None, dist_u[ip], length[ip] - dist_v[ip], unreached_access_score, np.where(dist_u[ip] <= 0, u_ids[ip], 0), np.where(dist_v[ip] <= 0, v_ids[ip], 0))
-            frame = frame.with_columns(
-                pl.when(pl.Series(dist_u[ip] <= 0)).then(pl.col("u")).otherwise(None).cast(out_schema["u"]).alias("u"),
-                pl.when(pl.Series(dist_v[ip] <= 0)).then(pl.col("v")).otherwise(None).cast(out_schema["v"]).alias("v"),
-            ).select(list(out_schema))
-            pieces.append(frame)
+            pieces.append(emit.partial(ip, unreached_access_score))
 
+    out_schema = state.out_schema
     if untouched_frame is not None:
         untouched_frame = untouched_frame.select(list(out_schema)).cast(out_schema)  # type: ignore[arg-type]
     if not pieces:
@@ -360,6 +216,66 @@ def exact_edge_access(
     if untouched_frame is not None:
         result = pl.concat([result, untouched_frame], how="vertical")
     return result
+
+
+class _PieceEmitter:
+    """Builds frames of cut pieces, cutting all geometries of a tier at once."""
+
+    def __init__(self, edges: pl.DataFrame, state: _EdgeState) -> None:
+        self.state = state
+        self.cutter = _LineCutter(state.lines)
+        self.extra = edges.select(state.extra_cols) if state.extra_cols else None
+
+    def _frame(
+        self, edge_idx: np.ndarray, start: np.ndarray, end: np.ndarray, score: float,
+        u_val: np.ndarray, v_val: np.ndarray,
+    ) -> pl.DataFrame:
+        """Pieces in the given order."""
+        out_schema = self.state.out_schema
+        geoms = self.cutter.cut(edge_idx, start, end)
+        cols = {
+            "u": pl.Series("u", u_val, dtype=out_schema["u"]), "v": pl.Series("v", v_val, dtype=out_schema["v"]),
+            "length_m": pl.Series("length_m", (end - start).astype(float), dtype=out_schema["length_m"]),
+            "geometry_wkb": pl.Series("geometry_wkb", shapely.to_wkb(geoms), dtype=out_schema["geometry_wkb"]),
+        }
+        frame = pl.DataFrame(cols)
+        if self.extra is not None:
+            frame = pl.concat([frame, self.extra[edge_idx]], how="horizontal")
+        return frame.with_columns(pl.lit(score).cast(out_schema["access_score"]).alias("access_score")).select(list(out_schema))
+
+    def tier(
+        self, score: float, avail_u: np.ndarray, avail_v: np.ndarray, min_edge_length: float
+    ) -> Optional[pl.DataFrame]:
+        """Pieces of one tier: per edge the u side, then the v side."""
+        s = self.state
+        has_u = avail_u > min_edge_length
+        has_v = avail_v > min_edge_length
+        iu, iv = np.nonzero(has_u)[0], np.nonzero(has_v)[0]
+        if not (len(iu) or len(iv)):
+            return None
+        edge_idx = np.concatenate([iu, iv])
+        side = np.concatenate([np.zeros(len(iu), np.int8), np.ones(len(iv), np.int8)])
+        # u then v per edge: the row order callers have always had.
+        order = np.argsort(edge_idx * 2 + side, kind="stable")
+        edge_idx, side = edge_idx[order], side[order]
+        is_u = side == 0
+        start = np.where(is_u, s.dist_u[edge_idx], s.length[edge_idx] - s.dist_v[edge_idx] - avail_v[edge_idx])
+        end = np.where(is_u, s.dist_u[edge_idx] + avail_u[edge_idx], s.length[edge_idx] - s.dist_v[edge_idx])
+        frame = self._frame(edge_idx, start, end, score, np.where(is_u, s.u_ids[edge_idx], 0), np.where(is_u, 0, s.v_ids[edge_idx]))
+        return frame.with_columns(
+            pl.when(pl.Series(~is_u)).then(pl.col("v")).otherwise(None).cast(s.out_schema["v"]).alias("v"),
+            pl.when(pl.Series(is_u)).then(pl.col("u")).otherwise(None).cast(s.out_schema["u"]).alias("u"),
+        ).select(list(s.out_schema))
+
+    def partial(self, ip: np.ndarray, score: float) -> pl.DataFrame:
+        """The unreached middle of the edges ``ip``."""
+        s = self.state
+        u_end, v_end = s.dist_u[ip] <= 0, s.dist_v[ip] <= 0
+        frame = self._frame(ip, s.dist_u[ip], s.length[ip] - s.dist_v[ip], score, np.where(u_end, s.u_ids[ip], 0), np.where(v_end, s.v_ids[ip], 0))
+        return frame.with_columns(
+            pl.when(pl.Series(u_end)).then(pl.col("u")).otherwise(None).cast(s.out_schema["u"]).alias("u"),
+            pl.when(pl.Series(v_end)).then(pl.col("v")).otherwise(None).cast(s.out_schema["v"]).alias("v"),
+        ).select(list(s.out_schema))
 
 
 class _LineCutter:
@@ -435,17 +351,9 @@ def _densify_node_access(
     process_order: pl.DataFrame,
     unreached_access_score: float,
 ) -> pl.DataFrame:
-    """Give every graph node a row, scoring unreached ones ``unreached_access_score``.
+    """Give every graph node a row; unreached ones score ``unreached_access_score``, so they are not dropped or null.
 
-    :func:`compute_node_access` only emits the nodes some tier actually
-    reached. A node that exists in the network but no POI can reach has a
-    perfectly well-defined access score -- ``0``, "no useful access" -- and
-    leaving it out (or ``null``) makes every downstream consumer either drop
-    a real piece of the city or propagate a null through arithmetic that
-    should have seen a zero. ``rank`` gets one worse than the worst real tier
-    and ``remaining_dist`` stays ``null``, since a *distance* has no
-    meaningful zero for an unreached node (see :func:`compute_node_access`'s
-    own note).
+    Their ``rank`` is one worse than the worst tier and ``remaining_dist`` null.
     """
     if "node_id" not in nodes.columns:
         return node_access

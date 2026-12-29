@@ -7,16 +7,18 @@ authors = [
 description = "Use graphs and OSM data to compute isochrones and accessibility to services"
 readme = "README.md"
 requires-python = ">=3.11"
+license = "EUPL-1.2"
 
 dependencies = [
     "geohierarchy @ git+https://github.com/CityScope/geohierarchy.git",
+    "pygeofeatures @ git+https://github.com/CityScope/pyGeoFeatures.git",
+    "fancymaps @ git+https://github.com/CityScope/fancymaps.git",
     "pycensus @ git+https://github.com/CityScope/pyCensus.git",
     "duckdb>=1.1.0",
     "geopandas>=1.0.0",
     "geopy>=2.4.1",
     "h3>=4.3.1",
     "numpy>=1.22",
-    "osm2geojson>=0.2.6",
     "pandas>=2.2.0",
     "polars>=1.25.0",
     "pyogrio>=0.9.0",
@@ -45,7 +47,13 @@ census = [
 ]
 
 # Compiled-search helpers (csr_network.edge_cell_records): vectorised H3 indexing
-flex = [
+h3index = [
+    "h3ronpy>=0.21.0",
+]
+
+# Street-network centrality per node and per H3 cell (centrality.py): compiled parallel searches
+centrality = [
+    "numba>=0.59",
     "h3ronpy>=0.21.0",
 ]
 
@@ -72,16 +80,19 @@ dev = [
 ]
 
 docs = [
-    "sphinx>=7.3.0",
-    "myst-parser>=3.0.1",
-    "furo>=2024.8.0",
+    "mkdocs>=1.6",
+    "mkdocs-material>=9.5",
+    "mkdocstrings[python]>=1.0",
+    "mkdocs-jupyter>=0.25",
+    "mkdocs-gen-files>=0.5",
+    "mkdocs-literate-nav>=0.6",
 ]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
 
 [build-system]
-requires = ["setuptools>=61.0", "wheel"]
+requires = ["setuptools>=77.0", "wheel"]
 build-backend = "setuptools.build_meta"
 
 [tool.setuptools.packages.find]

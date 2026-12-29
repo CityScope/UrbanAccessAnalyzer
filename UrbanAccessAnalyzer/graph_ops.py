@@ -1,43 +1,12 @@
-"""Street-graph topology operations on Polars node/edge tables.
+"""Street-graph topology on Polars tables, without networkx.
 
-Replaces the previous networkx/osmnx-backed ``graph_processing.py``. The
-graph is represented purely as two Polars DataFrames:
+``nodes``: ``node_id, x, y`` (projected metres). ``edges``: ``u, v, length_m, geometry_wkb`` plus any attributes.
+Geometry is WKB, handled with vectorised shapely.
 
-- ``nodes``: ``node_id (i64), x (f64), y (f64)`` (projected, meters).
-- ``edges``: ``u (i64), v (i64), length_m (f64), geometry_wkb (binary)``,
-  plus whatever extra attribute columns (``highway``, ...) the caller kept.
-
-Geometry itself has no Polars-native representation, so it is stored as WKB
-bytes and manipulated with vectorized `shapely
-<https://shapely.readthedocs.io/en/stable/manual.html>`_ array functions
-(``shapely.STRtree`` for nearest-neighbor/nearest-edge queries,
-``shapely.line_locate_point``/``shapely.ops.substring`` for projecting points
-onto edges and splitting them). This is real geometric computation, not a
-graph library, so it stays even though networkx/geopandas do not.
-
-Methodology:
-
-- **Projection**: nodes/edges are projected to a local UTM CRS with
-  ``pyproj.Transformer`` so that ``length_m`` and all distance thresholds are
-  true meters, not degrees.
-- **Chain contraction (simplification)**: an OSM way is frequently split into
-  many short edges at every intersection-irrelevant vertex OSM happened to
-  record. A node of undirected degree exactly 2 that is not "protected" (e.g.
-  a snapped point of interest) carries no routing information -- it can be
-  merged into a single edge spanning its two neighbors. This is done
-  iteratively (each pass contracts one layer of degree-2 chains) with a
-  Polars self-join, and geometries are merged with ``shapely.line_merge``.
-- **Point snapping**: a query point is assigned to its nearest edge via an
-  STRtree nearest-neighbor query, then projected onto that edge
-  (``shapely.line_locate_point``) and the edge is split there
-  (``shapely.ops.substring``) into two new edges plus a new node, exactly like
-  osmnx's ``add_points_to_graph`` did previously but computed vectorized
-  instead of via the WKT-string edge-splitting code in the old
-  ``graph_processing.py``.
-
-Source for the degree-2 contraction concept: standard graph-simplification
-technique used by OSM routing engines (e.g. osmnx's ``simplify_graph``,
-https://osmnx.readthedocs.io).
+* Projection to local UTM, so lengths and thresholds are metres.
+* Simplification: unprotected nodes of degree 2 are merged away, one layer of chains per pass, as
+  ``osmnx.simplify_graph`` does.
+* Snapping: a point goes to its nearest edge (STRtree), which is split there.
 """
 
 from __future__ import annotations
@@ -162,74 +131,8 @@ def connected_component_labels(nodes: pl.DataFrame, edges: pl.DataFrame) -> pl.D
     return nodes.with_columns(pl.Series("_component", labels))
 
 
-def crop_by_aoi_connected(
-    nodes: pl.DataFrame,
-    edges: pl.DataFrame,
-    aoi: gpd.GeoDataFrame | gpd.GeoSeries,
-    all_nodes: Optional[pl.DataFrame] = None,
-    all_edges: Optional[pl.DataFrame] = None,
-) -> tuple[pl.DataFrame, pl.DataFrame]:
-    """`crop_by_aoi`, but guarantees a connected graph for every SIMPLE polygon of `aoi`.
-
-    2026-09-02, explicit user request: "make sure we have a complete
-    connected graph per unique polygon of the aoi... so no multipolygon,
-    per simple polygon... include [a non-pedestrian road] if really needed
-    for connectivity of the graph then... consider the road walkable."
-    Plain `crop_by_aoi` only filters by geometric intersection -- a
-    pedestrian-only (or otherwise road-type-restricted) network can come
-    out of that crop genuinely fragmented into disconnected islands (e.g.
-    a residential cluster whose only real link to the rest of the network
-    is a road type the profile excluded), which silently makes some
-    origin/destination pairs unroutable even though a real path exists on
-    the ground.
-
-    `aoi` is exploded into its individual (non-multi) polygons first --
-    each is cropped and repaired independently, then the results are
-    concatenated (deduplicated on `node_id`/`(u, v)` for nodes shared
-    across adjacent polygons). Two real AOI polygons are not assumed to be
-    connected to each other at all (they may be genuinely separate, e.g.
-    two disjoint districts) -- only connectivity WITHIN each one is
-    guaranteed.
-
-    Repair strategy per polygon:
-      1. Crop `nodes`/`edges` to the polygon (`crop_by_aoi`).
-      2. Label connected components (`connected_component_labels`). If
-         there's only one, this polygon's graph is already fine.
-      3. Otherwise, if a wider-profile graph is available (`all_nodes`/
-         `all_edges`, e.g. built with `network_type="all"`), crop THAT to
-         the same polygon. If the wider graph is itself connected (the
-         normal case -- OSM's full road network, unlike its pedestrian
-         subset, is almost always contiguous within a real developed
-         area), it fully replaces this polygon's edges/nodes: every road
-         that was needed for connectivity is now included and is treated
-         as walkable, exactly the "include it and consider it walkable"
-         request, not a penalized/avoided edge.
-      4. If still disconnected (no wider graph given, or the wider graph
-         is ALSO fragmented -- e.g. a real island with no bridge), fall
-         back to keeping only the largest connected component -- the
-         standard routing-graph practice of dropping genuinely-isolated
-         islands rather than leaving unroutable dead-end fragments in.
-
-    Args:
-        nodes: Node table (already the road-type-filtered, e.g. `"walk"`,
-            profile), `node_id` + coordinate columns.
-        edges: Edge table (same profile), `u`, `v`, `geometry_wkb` (CRS
-            consistent with `aoi`).
-        aoi: AOI geometry -- may be a single polygon, a MultiPolygon, or a
-            GeoDataFrame/GeoSeries with several rows; every constituent
-            simple polygon is handled independently.
-        all_nodes: Optional wider-profile node table (e.g.
-            `network_type="all"`) covering at least the same extent as
-            `nodes`, used only as a source of bridging edges/nodes.
-        all_edges: Optional wider-profile edge table, paired with
-            `all_nodes`.
-
-    Returns:
-        Tuple `(nodes, edges)`, each polygon's contribution unioned
-        together, deduplicated.
-    """
-    if isinstance(aoi, gpd.GeoSeries):
-        aoi = gpd.GeoDataFrame(geometry=aoi)
+def _simple_polygons(aoi: gpd.GeoDataFrame) -> list:
+    """The single polygons of ``aoi``; other geometry types are skipped."""
     polygons = []
     for geom in aoi.geometry:
         if geom is None or geom.is_empty:
@@ -238,79 +141,93 @@ def crop_by_aoi_connected(
             polygons.extend(list(geom.geoms))
         elif geom.geom_type == "Polygon":
             polygons.append(geom)
-        # Any other geometry type (e.g. a GeometryCollection) is not a
-        # meaningful "AOI polygon" for this purpose and is skipped rather
-        # than guessed at.
+    return polygons
+
+
+def _largest_component_ids(labeled: pl.DataFrame) -> set:
+    """Node ids of the biggest ``_component``."""
+    sizes = labeled.group_by("_component").len().sort("len", descending=True)
+    largest = sizes["_component"][0]
+    return set(labeled.filter(pl.col("_component") == largest)["node_id"].to_list())
+
+
+def _keep_nodes(nodes: pl.DataFrame, edges: pl.DataFrame, ids: set) -> tuple[pl.DataFrame, pl.DataFrame]:
+    """The subgraph on ``ids``."""
+    return (
+        nodes.filter(pl.col("node_id").is_in(ids)),
+        edges.filter(pl.col("u").is_in(ids) & pl.col("v").is_in(ids)),
+    )
+
+
+# The wider network is rarely one component, so its largest one is always preferred: requiring a single component
+# silently fell back to small islands of the narrow network.
+def _connect_polygon(
+    nodes: pl.DataFrame,
+    edges: pl.DataFrame,
+    poly_gdf: gpd.GeoDataFrame,
+    all_nodes: Optional[pl.DataFrame],
+    all_edges: Optional[pl.DataFrame],
+) -> Optional[tuple[pl.DataFrame, pl.DataFrame]]:
+    """One connected graph for one polygon, or None if it has no edges."""
+    poly_nodes, poly_edges = crop_by_aoi(nodes, edges, poly_gdf)
+    if poly_edges.height == 0:
+        return None
+    labeled = connected_component_labels(poly_nodes, poly_edges)
+    n_components = labeled["_component"].n_unique()
+
+    if n_components > 1 and all_edges is not None and all_nodes is not None:
+        wide_nodes, wide_edges = crop_by_aoi(all_nodes, all_edges, poly_gdf)
+        if wide_edges.height > 0:
+            # The wider graph is rarely one single component, so take its
+            # largest one and use it if it is at least as big.
+            wide_labeled = connected_component_labels(wide_nodes, wide_edges)
+            wide_nodes_kept, wide_edges_kept = _keep_nodes(
+                wide_nodes, wide_edges, _largest_component_ids(wide_labeled)
+            )
+            if wide_nodes_kept.height >= poly_nodes.height:
+                poly_nodes, poly_edges = wide_nodes_kept, wide_edges_kept
+                n_components = 1
+
+    if n_components > 1:
+        poly_nodes, poly_edges = _keep_nodes(poly_nodes, poly_edges, _largest_component_ids(labeled))
+    return poly_nodes, poly_edges
+
+
+def crop_by_aoi_connected(
+    nodes: pl.DataFrame,
+    edges: pl.DataFrame,
+    aoi: gpd.GeoDataFrame | gpd.GeoSeries,
+    all_nodes: Optional[pl.DataFrame] = None,
+    all_edges: Optional[pl.DataFrame] = None,
+) -> tuple[pl.DataFrame, pl.DataFrame]:
+    """:func:`crop_by_aoi`, keeping one connected graph per single polygon of ``aoi``.
+
+    A fragmented polygon takes the largest component of the wider graph
+    (``all_nodes``/``all_edges``) if it has at least as many nodes, else the
+    largest component of its own.
+
+    Args:
+        nodes: Node table.
+        edges: Edge table, ``geometry_wkb`` in the CRS of ``aoi``.
+        aoi: One or more (multi)polygons.
+        all_nodes: Nodes of a wider network, e.g. ``network_type="all"``.
+        all_edges: Edges of that network.
+
+    Returns:
+        ``(nodes, edges)`` of all polygons, without duplicates.
+    """
+    if isinstance(aoi, gpd.GeoSeries):
+        aoi = gpd.GeoDataFrame(geometry=aoi)
 
     out_nodes: list[pl.DataFrame] = []
     out_edges: list[pl.DataFrame] = []
-    for poly in polygons:
+    for poly in _simple_polygons(aoi):
         poly_gdf = gpd.GeoDataFrame(geometry=[poly], crs=aoi.crs)
-        poly_nodes, poly_edges = crop_by_aoi(nodes, edges, poly_gdf)
-        if poly_edges.height == 0:
+        part = _connect_polygon(nodes, edges, poly_gdf, all_nodes, all_edges)
+        if part is None:
             continue
-        labeled = connected_component_labels(poly_nodes, poly_edges)
-        n_components = labeled["_component"].n_unique()
-
-        if n_components > 1 and all_edges is not None and all_nodes is not None:
-            wide_nodes, wide_edges = crop_by_aoi(all_nodes, all_edges, poly_gdf)
-            if wide_edges.height > 0:
-                wide_labeled = connected_component_labels(wide_nodes, wide_edges)
-                # Bug fix (2026-09-04, live: Andorra's walk-only graph
-                # collapsed from ~4,400 nodes to 252 once trunk/primary
-                # roads were excluded by default). This used to require
-                # the wider graph to be a PERFECT single component
-                # (`n_unique() == 1`) before adopting it -- real OSM data
-                # essentially never is (Andorra's real "all roads" crop:
-                # 158 components, but the largest is 135,657 of 139,992
-                # nodes -- 97%, the rest is ordinary noise like isolated
-                # parking-lot loops and disconnected service tracks). That
-                # strict check failed, so the wider graph was silently
-                # never adopted at all, and the code fell through to the
-                # largest-component fallback below applied to the
-                # NARROW (walk-only) graph's own fragmented components --
-                # exactly the small-village-sized island the wider
-                # profile exists to bridge past. Fixed: always prefer the
-                # wider graph's own largest connected component over the
-                # narrow graph's, whenever a wider graph is available --
-                # by construction it can only be a superset of the narrow
-                # graph's connectivity (more road types = more edges),
-                # never a worse choice, so there's no case where checking
-                # for "perfectly single component" first was actually
-                # buying extra safety.
-                wide_sizes = wide_labeled.group_by("_component").len().sort("len", descending=True)
-                wide_largest = wide_sizes["_component"][0]
-                wide_keep_ids = set(
-                    wide_labeled.filter(pl.col("_component") == wide_largest)["node_id"].to_list()
-                )
-                wide_nodes_kept = wide_nodes.filter(pl.col("node_id").is_in(wide_keep_ids))
-                wide_edges_kept = wide_edges.filter(
-                    pl.col("u").is_in(wide_keep_ids) & pl.col("v").is_in(wide_keep_ids)
-                )
-                if wide_nodes_kept.height >= poly_nodes.height:
-                    # The wider graph's best connected piece covers at
-                    # least as much as the narrow graph did -- every edge
-                    # in it is now a real, used routing edge, i.e.
-                    # genuinely "considered walkable", not a special-cased
-                    # bridge.
-                    poly_nodes, poly_edges = wide_nodes_kept, wide_edges_kept
-                    n_components = 1
-
-        if n_components > 1:
-            # Fall back to the largest connected component -- standard
-            # routing-graph practice; a smaller island stays out rather
-            # than becoming an unroutable dead end. `mode(keep=True)`-style
-            # tie-break (first-seen largest) is fine here: which of two
-            # exactly-equal-size components survives is not meaningful.
-            sizes = labeled.group_by("_component").len().sort("len", descending=True)
-            largest = sizes["_component"][0]
-            keep_ids = labeled.filter(pl.col("_component") == largest)["node_id"]
-            keep_ids_set = set(keep_ids.to_list())
-            poly_nodes = poly_nodes.filter(pl.col("node_id").is_in(keep_ids_set))
-            poly_edges = poly_edges.filter(pl.col("u").is_in(keep_ids_set) & pl.col("v").is_in(keep_ids_set))
-
-        out_nodes.append(poly_nodes)
-        out_edges.append(poly_edges)
+        out_nodes.append(part[0])
+        out_edges.append(part[1])
 
     if not out_nodes:
         return nodes.clear(), edges.clear()
@@ -328,26 +245,11 @@ def grid_cluster_labels(
     y_col: str = "y",
     protected_ids: Optional[set] = None,
 ) -> pl.DataFrame:
-    """Two-offset-grid clustering: bounds every cluster to ~`cell_size`, no chaining.
+    """Cluster points on two square grids offset by half a cell; a cluster spans at most about ``cell_size``.
 
-    Overlays two square grids of `cell_size` over the point set, the second
-    offset by half a cell in both axes, so every point falls into exactly
-    one cell of *each* grid -- two candidate clusters. Each point joins
-    whichever of its two candidate cells has the nearer mean position, then
-    (since membership just changed) that mean is implicitly recomputed the
-    next time a caller aggregates by the returned `_cluster` label (e.g.
-    `points.join(labels).group_by("_cluster").agg(pl.col(x_col).mean(),
-    ...)`) -- a single further group-by, not an iterative/converging
-    k-means. The two-grid overlap (vs. a single hard grid) avoids the
-    artifact where two points a meter apart, straddling one grid line,
-    would otherwise never cluster together.
-
-    Unlike chaining nearby points transitively (e.g. connected components
-    over a graph of short edges), a cluster here can never span more than
-    roughly `cell_size` regardless of how many points or how long a chain
-    of short links connects them -- which is what "chain" clustering can
-    do on a curvy street built from many short segments, collapsing a much
-    longer real-world span into one point.
+    Each point has one cell in each grid and joins the one whose mean position is nearer, so close points on either side of
+    a grid line still meet, and chains of short links cannot collapse a long curved street into one cluster (as connected
+    components would). Average the coordinates by ``_cluster`` to get cluster positions.
 
     Args:
         points: Table with `id_col`, `x_col`, `y_col` (projected, meters).
@@ -394,51 +296,66 @@ def grid_cluster_labels(
     return pl.concat([free.select(id_col, "_cluster"), protected_rows])
 
 
+def _straightest_per_pair(edges: pl.DataFrame) -> pl.DataFrame:
+    """Per pair of clusters, the ``edge_uid`` closest in length to the straight line."""
+    straight_dist = (
+        (pl.col("new_u_x") - pl.col("new_v_x")) ** 2 + (pl.col("new_u_y") - pl.col("new_v_y")) ** 2
+    ).sqrt()
+    edges = edges.with_columns((pl.col("length_m") - straight_dist).abs().alias("_straightness"))
+
+    pair_key = pl.when(pl.col("new_u") < pl.col("new_v")).then(pl.col("new_u")).otherwise(pl.col("new_v")).alias("_pair_a")
+    pair_key2 = pl.when(pl.col("new_u") < pl.col("new_v")).then(pl.col("new_v")).otherwise(pl.col("new_u")).alias("_pair_b")
+    edges = edges.with_columns(pair_key, pair_key2)
+
+    best_uid = (
+        edges.group_by("_pair_a", "_pair_b")
+        .agg(pl.col("edge_uid").sort_by("_straightness").first().alias("_best_uid"))
+    )
+    return edges.join(best_uid, on=["_pair_a", "_pair_b"]).filter(pl.col("edge_uid") == pl.col("_best_uid"))
+
+
+def _move_edge_ends(edges: pl.DataFrame) -> pl.DataFrame:
+    """Put each line's end points on the cluster centroids and redo its length."""
+    lines = shapely.from_wkb(edges["geometry_wkb"].to_numpy())
+    coords, index = shapely.get_coordinates(lines, return_index=True)
+    first_mask = np.concatenate(([True], index[1:] != index[:-1]))
+    last_mask = np.concatenate((index[:-1] != index[1:], [True]))
+    coords[first_mask, 0] = edges["new_u_x"].to_numpy()
+    coords[first_mask, 1] = edges["new_u_y"].to_numpy()
+    coords[last_mask, 0] = edges["new_v_x"].to_numpy()
+    coords[last_mask, 1] = edges["new_v_y"].to_numpy()
+    lines = shapely.transform(lines, lambda c: c)  # copy before in-place set_coordinates
+    shapely.set_coordinates(lines, coords)
+
+    return edges.with_columns(
+        pl.Series("geometry_wkb", shapely.to_wkb(lines), dtype=pl.Binary),
+        pl.Series("length_m", shapely.length(lines)),
+        pl.col("new_u").alias("u"),
+        pl.col("new_v").alias("v"),
+    ).drop("new_u", "new_v", "new_u_x", "new_u_y", "new_v_x", "new_v_y", "_straightness", "_pair_a", "_pair_b", "_best_uid")
+
+
 def simplify(
     nodes: pl.DataFrame,
     edges: pl.DataFrame,
     cluster_distance: float,
     protected_node_ids: Optional[list[int]] = None,
 ) -> tuple[pl.DataFrame, pl.DataFrame]:
-    """Cluster nearby nodes and collapse the graph onto the cluster centroids.
+    """Merge the nodes of each grid cell and keep one edge per pair of cells.
 
-    Two-step, fully vectorized simplification designed for very large graphs
-    (no per-edge/per-node Python loop):
-
-    1. **Clustering**: nodes are grid-clustered (:func:`grid_cluster_labels`,
-       `cell_size=cluster_distance`) -- every cluster's extent is bounded to
-       roughly `cluster_distance`, unlike chaining nodes transitively through
-       a sequence of short edges (which has no such bound: a long curvy
-       street built from many short segments could otherwise collapse
-       entirely into one point). Each cluster collapses to a single node at
-       the mean coordinate of its members. ``protected_node_ids`` (e.g.
-       nodes a POI was snapped to) never merge into a cluster with another
-       node -- they stay singleton clusters.
-    2. **Edge reduction**: every edge's endpoints are remapped to their
-       cluster's representative node. Edges whose two endpoints land in the
-       same cluster are dropped (internal edges). Among edges left connecting
-       the same two clusters, only the straightest one is kept: the one
-       minimizing ``|real_edge_length - straight_line_distance_between_cluster_centroids|``.
-       The kept edge's geometry has its first/last coordinate snapped to the
-       new cluster centroid (interior vertices untouched) so the linestring
-       stays continuous and valid, and its length is recomputed from that
-       adjusted geometry.
+    The kept edge is the straightest one; its end points move to the merged
+    nodes.
 
     Args:
-        nodes: Node table (``node_id, x, y``, projected CRS).
-        edges: Directed edge table (``u, v, length_m, geometry_wkb,
-            edge_uid``, plus any extra attribute columns), as produced by
-            :func:`UrbanAccessAnalyzer.osm_io.load_pbf` + :func:`project`.
-            ``edge_uid`` must be shared between the forward/backward rows of
-            the same original two-way segment so they're kept or dropped
-            together.
-        cluster_distance: Grid cell size used to cluster nodes (meters) --
-            see :func:`grid_cluster_labels`.
-        protected_node_ids: Node ids to keep as their own singleton cluster.
+        nodes: ``node_id, x, y``, projected.
+        edges: ``u, v, length_m, geometry_wkb, edge_uid`` plus any columns;
+            both directions of a segment share ``edge_uid``.
+        cluster_distance: Grid cell size in metres.
+        protected_node_ids: Nodes never merged.
 
     Returns:
-        Tuple ``(nodes, edges)``: one row per cluster in ``nodes``, and the
-        reduced, geometry-corrected edge table.
+        ``(nodes, edges)``: one node per cluster (the lowest member id) that
+        has an edge, or all cluster nodes if no edge is left.
     """
     protected = set(int(p) for p in (protected_node_ids or []))
     clusters = grid_cluster_labels(nodes, cluster_distance, protected_ids=protected)
@@ -463,41 +380,7 @@ def simplify(
 
     edges = edges.join(new_nodes.rename({"node_id": "new_u", "x": "new_u_x", "y": "new_u_y"}), on="new_u")
     edges = edges.join(new_nodes.rename({"node_id": "new_v", "x": "new_v_x", "y": "new_v_y"}), on="new_v")
-
-    straight_dist = (
-        (pl.col("new_u_x") - pl.col("new_v_x")) ** 2 + (pl.col("new_u_y") - pl.col("new_v_y")) ** 2
-    ).sqrt()
-    edges = edges.with_columns((pl.col("length_m") - straight_dist).abs().alias("_straightness"))
-
-    pair_key = pl.when(pl.col("new_u") < pl.col("new_v")).then(pl.col("new_u")).otherwise(pl.col("new_v")).alias("_pair_a")
-    pair_key2 = pl.when(pl.col("new_u") < pl.col("new_v")).then(pl.col("new_v")).otherwise(pl.col("new_u")).alias("_pair_b")
-    edges = edges.with_columns(pair_key, pair_key2)
-
-    best_uid = (
-        edges.group_by("_pair_a", "_pair_b")
-        .agg(pl.col("edge_uid").sort_by("_straightness").first().alias("_best_uid"))
-    )
-    edges = edges.join(best_uid, on=["_pair_a", "_pair_b"]).filter(pl.col("edge_uid") == pl.col("_best_uid"))
-
-    # Snap first/last coordinate of each kept edge's geometry to its new
-    # cluster centroids; interior vertices are left untouched.
-    lines = shapely.from_wkb(edges["geometry_wkb"].to_numpy())
-    coords, index = shapely.get_coordinates(lines, return_index=True)
-    first_mask = np.concatenate(([True], index[1:] != index[:-1]))
-    last_mask = np.concatenate((index[:-1] != index[1:], [True]))
-    coords[first_mask, 0] = edges["new_u_x"].to_numpy()
-    coords[first_mask, 1] = edges["new_u_y"].to_numpy()
-    coords[last_mask, 0] = edges["new_v_x"].to_numpy()
-    coords[last_mask, 1] = edges["new_v_y"].to_numpy()
-    lines = shapely.transform(lines, lambda c: c)  # copy before in-place set_coordinates
-    shapely.set_coordinates(lines, coords)
-
-    edges = edges.with_columns(
-        pl.Series("geometry_wkb", shapely.to_wkb(lines), dtype=pl.Binary),
-        pl.Series("length_m", shapely.length(lines)),
-        pl.col("new_u").alias("u"),
-        pl.col("new_v").alias("v"),
-    ).drop("new_u", "new_v", "new_u_x", "new_u_y", "new_v_x", "new_v_y", "_straightness", "_pair_a", "_pair_b", "_best_uid")
+    edges = _move_edge_ends(_straightest_per_pair(edges))
 
     used_ids = pl.concat([edges.select(pl.col("u").alias("node_id")), edges.select(pl.col("v").alias("node_id"))]).unique()
     new_nodes = new_nodes.join(used_ids, on="node_id", how="inner")

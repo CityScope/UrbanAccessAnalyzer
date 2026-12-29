@@ -1572,7 +1572,7 @@ wheels = [
 [[package]]
 name = "geohierarchy"
 version = "1.0.0"
-source = { git = "https://github.com/CityScope/geohierarchy.git#3929f4c564a188a4721089236ace52591cf093bb" }
+source = { git = "https://github.com/CityScope/geohierarchy.git#535b81a42075f4f6f5b00ce1cfa9c0c5889a292f" }
 dependencies = [
     { name = "branca" },
     { name = "fiona" },
@@ -3685,8 +3685,8 @@ wheels = [
 
 [[package]]
 name = "pycensus"
-version = "1.0.0"
-source = { git = "https://github.com/CityScope/pyCensus.git#9ebb5029a7098f79de3e21fe9c3246353e0ffb24" }
+version = "1.1.0"
+source = { git = "https://github.com/CityScope/pyCensus.git#3e39c0ae5daecab146092e7ed82161150492569b" }
 dependencies = [
     { name = "geohierarchy" },
     { name = "geopandas" },
@@ -3695,7 +3695,6 @@ dependencies = [
     { name = "openpyxl" },
     { name = "pandas" },
     { name = "pdfplumber" },
-    { name = "platformdirs" },
     { name = "polars" },
     { name = "py7zr" },
     { name = "pyarrow" },
@@ -5137,6 +5136,10 @@ dependencies = [
 census = [
     { name = "pycensus" },
 ]
+centrality = [
+    { name = "h3ronpy" },
+    { name = "numba" },
+]
 dev = [
     { name = "black" },
     { name = "pre-commit" },
@@ -5149,7 +5152,7 @@ docs = [
     { name = "sphinx", version = "9.0.4", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version < '3.12'" },
     { name = "sphinx", version = "9.1.0", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version >= '3.12'" },
 ]
-flex = [
+h3index = [
     { name = "h3ronpy" },
 ]
 geohierarchy = [
@@ -5185,11 +5188,13 @@ requires-dist = [
     { name = "geopandas", specifier = ">=1.0.0" },
     { name = "geopy", specifier = ">=2.4.1" },
     { name = "h3", specifier = ">=4.3.1" },
-    { name = "h3ronpy", marker = "extra == 'flex'", specifier = ">=0.21.0" },
+    { name = "h3ronpy", marker = "extra == 'centrality'", specifier = ">=0.21.0" },
+    { name = "h3ronpy", marker = "extra == 'h3index'", specifier = ">=0.21.0" },
     { name = "ipyleaflet", marker = "extra == 'plot'", specifier = ">=0.19.0" },
     { name = "mapclassify", marker = "extra == 'plot'", specifier = ">=2.10.0" },
     { name = "matplotlib", marker = "extra == 'plot'", specifier = ">=3.10.7" },
     { name = "myst-parser", marker = "extra == 'docs'", specifier = ">=3.0.1" },
+    { name = "numba", marker = "extra == 'centrality'", specifier = ">=0.59" },
     { name = "numpy", specifier = ">=1.22" },
     { name = "osm2geojson", specifier = ">=0.2.6" },
     { name = "pandas", specifier = ">=2.2.0" },
@@ -5210,7 +5215,7 @@ requires-dist = [
     { name = "sphinx", marker = "extra == 'docs'", specifier = ">=7.3.0" },
     { name = "tqdm", specifier = ">=4.0.0" },
 ]
-provides-extras = ["gpu", "rapids", "census", "flex", "geohierarchy", "plot", "dev", "docs"]
+provides-extras = ["gpu", "rapids", "census", "h3index", "centrality", "geohierarchy", "plot", "dev", "docs"]
 
 [[package]]
 name = "urllib3"

@@ -1,17 +1,89 @@
 site_name: UrbanAccessAnalyzer
-site_description: Street networks and access to points of interest
 site_url: https://cityscope.github.io/UrbanAccessAnalyzer/
+site_description: "Street networks and access to points of interest."
 repo_url: https://github.com/CityScope/UrbanAccessAnalyzer
-docs_dir: docs
+repo_name: CityScope/UrbanAccessAnalyzer
+edit_uri: edit/main/docs/
 exclude_docs: |
   gen_api.py
+  requirements.txt
+  *.local.md
+
 theme:
   name: material
+  custom_dir: overrides
+  font:
+    text: Inter
+    code: JetBrains Mono
+  favicon: assets/favicon.svg
+  icon:
+    repo: fontawesome/brands/github
+    logo: material/walk
+  palette:
+    scheme: default
+    primary: white
+    accent: red
   features:
+    - navigation.tabs
     - navigation.sections
+    - navigation.indexes
     - navigation.top
-    - content.code.copy
+    - navigation.footer
+    - toc.follow
     - search.suggest
+    - search.highlight
+    - content.code.copy
+    - content.code.annotate
+    - content.tabs.link
+
+extra_css:
+  - stylesheets/extra.css
+
+extra_javascript:
+  - javascripts/mathjax.js
+  - https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-mml-chtml.js
+
+markdown_extensions:
+  - abbr
+  - admonition
+  - attr_list
+  - md_in_html
+  - tables
+  - footnotes
+  - toc:
+      permalink: true
+  - pymdownx.details
+  - pymdownx.highlight:
+      anchor_linenums: true
+  - pymdownx.inlinehilite
+  - pymdownx.snippets:
+      base_path: ["."]
+      check_paths: true
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_code_format
+  - pymdownx.tabbed:
+      alternate_style: true
+  - pymdownx.arithmatex:
+      generic: true
+  - pymdownx.emoji:
+      emoji_index: !!python/name:material.extensions.emoji.twemoji
+      emoji_generator: !!python/name:material.extensions.emoji.to_svg
+
+extra:
+  accent: "#2E7D4F"
+  api:
+    package: UrbanAccessAnalyzer
+    src: .
+    topics:
+      Main: [api]
+      Streets: [osm_io, graph_ops, csr_network, routing, centrality]
+      Access: [isochrones, scoring, grading, population]
+      Geometry and H3: [geometry_ops, geometry_levels, h3_ops, raster_ops]
+      Maps and utilities: [plotting, basemap, cache, utils]
+
 plugins:
   - search
   - gen-files:
@@ -20,34 +92,56 @@ plugins:
   - literate-nav:
       nav_file: SUMMARY.md
   - mkdocs-jupyter:
+      include: ["*.ipynb"]
       include_source: true
       ignore_h1_titles: true
   - mkdocstrings:
       handlers:
         python:
           paths: [.]
+          inventories:
+            - https://docs.python.org/3/objects.inv
           options:
             docstring_style: google
+            docstring_section_style: table
             docstring_options:
-              warn_missing_types: false   # parameters are described in words; a type annotation is not required
-            show_source: false
+              warn_missing_types: false
+              warn_unknown_params: false
             show_root_heading: false
-            members_order: source
-            filters: ["!^_"]
+            show_root_full_path: false
+            show_symbol_type_heading: true
+            show_symbol_type_toc: true
+            show_source: true
+            show_signature_annotations: true
+            separate_signature: true
+            signature_crossrefs: true
             merge_init_into_class: true
-            show_if_no_docstring: false
-markdown_extensions:
-  - admonition
-  - tables
-  - toc:
-      permalink: true
-  - pymdownx.superfences
-  - pymdownx.highlight
+            members_order: source
+            summary: true
+            filters: ["!^_"]
+            heading_level: 2
+
 nav:
   - Home: index.md
+  - Getting started:
+      - Installation: getting-started/installation.md
+      - Quickstart: getting-started/quickstart.md
+  - User guide:
+      - Workflow: guide/workflow.md
+  - How it works:
+      - theory/index.md
+      - Accessibility: theory/accessibility.md
+      - Street graphs: theory/street-graphs.md
+      - Isochrones: theory/isochrones.md
+      - Walking and decay: theory/walking.md
+      - Population within reach: theory/population.md
+      - Level of service: theory/level-of-service.md
+      - Equity: theory/equity.md
   - Examples:
-      - examples/green_areas.ipynb
-      - examples/rural_schools.ipynb
-      - examples/transit_level_of_service_cambridge.ipynb
-      - examples/walkability.ipynb
+      - "Walkability: map": examples/walkability_map.md
+      - Walkability: examples/walkability.ipynb
+      - Access to parks: examples/access_to_parks.ipynb
+      - Access to schools: examples/access_to_schools.ipynb
   - API reference: api/
+  - References: theory/references.md
+  - Contributing: https://github.com/CityScope/UrbanAccessAnalyzer/blob/main/CONTRIBUTING.md

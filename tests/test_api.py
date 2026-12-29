@@ -70,19 +70,19 @@ def test_accessibility_analyzer_end_to_end(street_network):
 
 
 def test_compute_accessibility_pools_multiple_poi_kinds(monkeypatch, sample_pbf_path, sample_aoi):
-    # Stub out the network-dependent geocoding/Overpass calls so this stays a
+    # Stub out the network-dependent geocoding call and the POIs so this stays a
     # fast, deterministic, network-free test -- exercises compute_accessibility's
     # own wiring (AOI -> network -> pooled POIs -> analyzer.run -> to_gdf).
     monkeypatch.setattr(
         api.AreaOfInterest, "from_name", classmethod(lambda cls, name, buffer=0.0: cls(sample_aoi))
     )
 
-    def fake_from_overpass(cls, kind, bounds):
+    def fake_from_osm(cls, kind, bounds, pbf_path=None):
         xs, ys = [-0.235, -0.230], [51.765, 51.767]
         df = pl.DataFrame({"geometry": shapely.to_wkb(shapely.points(xs, ys)), "kind": [kind, kind]})
         return cls(df)
 
-    monkeypatch.setattr(api.PointsOfInterest, "from_overpass", classmethod(fake_from_overpass))
+    monkeypatch.setattr(api.PointsOfInterest, "from_osm", classmethod(fake_from_osm))
 
     gdf, aoi, points = api.compute_accessibility(
         place="ignored",

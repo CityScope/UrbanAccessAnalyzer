@@ -1,21 +1,10 @@
 """Public API: AreaOfInterest, StreetNetwork, PointsOfInterest, AccessibilityAnalyzer.
 
-This is the single consolidated user-facing surface for the package,
-replacing the previous ``UrbanAccess.py`` and the divergent, partially
-duplicate ``objects.py`` (whose census-linked classes, ``MultiresPolygonData``
-and ``AccessScore``, are dropped along with the census module -- this
-package now only produces results as a street-edges GeoDataFrame or an H3
-Polars table, per its scope as a general OSM accessibility engine).
-
-Pipeline these classes wire together, all internally Polars/scipy/shapely
-(see the module docstrings of :mod:`osm_io`, :mod:`graph_ops`,
-:mod:`routing`, :mod:`isochrones`, :mod:`h3_ops` for the methodology of each
-stage):
+Results are a street-edges GeoDataFrame or an H3 Polars table:
 
     AreaOfInterest -> StreetNetwork (osm_io + graph_ops)
-                    -> PointsOfInterest (osm_io + scoring)
-    StreetNetwork + PointsOfInterest -> AccessibilityAnalyzer (isochrones)
-                                      -> .to_gdf() / .to_h3()
+                   -> PointsOfInterest (osm_io + scoring)
+    StreetNetwork + PointsOfInterest -> AccessibilityAnalyzer (isochrones) -> .to_gdf() / .to_h3()
 """
 
 from __future__ import annotations
@@ -28,7 +17,15 @@ import numpy as np
 import polars as pl
 import shapely
 
+from pygeofeatures.osm import download_geofabrik
+
 from . import geometry_levels, graph_ops, h3_ops, isochrones, osm_io, routing, scoring, utils
+
+from typing import TYPE_CHECKING
+
+if TYPE_CHECKING:
+    from typing import Any
+    import folium
 
 
 class AreaOfInterest:
@@ -66,7 +63,7 @@ class AreaOfInterest:
         return cls(gdf)
 
     @classmethod
-    def from_file(cls, path: str, bounds=None) -> "AreaOfInterest":
+    def from_file(cls, path: str, bounds: object = None) -> "AreaOfInterest":
         """Load an AOI from any vector file format.
 
         Args:
@@ -82,7 +79,7 @@ class AreaOfInterest:
 
         return cls(geometry_ops.read_geofile(path, bounds=bounds))
 
-    def plot(self, m=None, **kwargs):
+    def plot(self, m: Optional[folium.Map] = None, **kwargs: Any) -> folium.Map:
         """Draw this AOI's outline on a Folium map.
 
         Args:
@@ -124,13 +121,14 @@ class StreetNetwork:
         simplify_distance: Optional[float] = None,
         ignore_oneway: bool = False,
         crop_buffer_m: float = 500.0,
+        connected: bool = True,
     ) -> "StreetNetwork":
         """Build a street network from a local (or Geofabrik-downloaded) PBF file.
 
         Args:
             pbf_path: Path to a ``.osm.pbf`` file. If it doesn't exist and
                 ``aoi`` is given, it's downloaded from Geofabrik first
-                (:func:`UrbanAccessAnalyzer.osm_io.download_geofabrik`).
+                (:func:`pygeofeatures.osm.download_geofabrik`).
             aoi: AOI used both for downloading (if needed) and for bbox
                 prefiltering during load.
             network_type: One of ``"walk"``, ``"bike"``, ``"drive"``,
@@ -145,18 +143,9 @@ class StreetNetwork:
                 unconditionally; this only matters for other profiles
                 (e.g. ``"all"``) used for walking-access purposes.
             crop_buffer_m: Metres to buffer ``aoi`` by before cropping the
-                network to it (2026-09-04, explicit user request: "crop_by_
-                aoi_connected here you should use the aoi with a buffer" --
-                a buffer is only ever for avoiding a stop-cropping/network-
-                boundary effect, never for anything population-related,
-                which stays on the real unbuffered AOI elsewhere in the
-                pipeline). Cropping a street network to the EXACT AOI edge
-                can cut a real street mid-block right at the boundary,
-                producing an artificial dead end and, in the worst case,
-                stranding an otherwise-real stop/destination just outside
-                the crop -- a small buffer keeps a margin of real network
-                around the AOI so nothing legitimate right at the edge gets
-                severed. Set to ``0`` for the old exact-AOI behavior.
+                network to it. A street cut exactly at the edge leaves dead
+                ends and can strand a stop or destination just outside; 0 cuts
+                at the area itself. Only for the network, never population.
 
         Returns:
             A new :class:`StreetNetwork`, projected to a local UTM CRS.
@@ -164,50 +153,21 @@ class StreetNetwork:
         if not os.path.isfile(pbf_path):
             if aoi is None:
                 raise ValueError("aoi is required to download a PBF when pbf_path does not exist.")
-            pbf_path = osm_io.download_geofabrik(aoi.gdf, output_folder=os.path.dirname(pbf_path) or ".")
+            pbf_path = download_geofabrik(aoi.gdf, output_folder=os.path.dirname(pbf_path) or ".")
 
         nodes, edges = osm_io.load_pbf(
             pbf_path, aoi=aoi.gdf if aoi else None, network_type=network_type, ignore_oneway=ignore_oneway
         )
         nodes, edges, crs = graph_ops.project(nodes, edges)
         if aoi is not None:
-            # 2026-09-04: this briefly built a separate wider "all roads"
-            # graph here specifically to bridge a restricted `"walk"`
-            # profile's connectivity gaps -- reverted the same day
-            # (explicit user request: "delete this idea of excluding
-            # highway and only include edges really needed for the graph.
-            # Include all public roads regardless if they are walk or
-            # not"). `network_type` defaults to `"all"` again (see
-            # `transitlos.network.prepare_street_network`), so `nodes`/
-            # `edges` already ARE the widest available graph -- no
-            # separate wider-profile fallback needed; `crop_by_aoi_connected`
-            # still repairs connectivity per simple polygon (falling back
-            # to each polygon's largest connected component) even without
-            # a wider profile to bridge from.
-            # `crop_by_aoi_connected` (not plain `crop_by_aoi`): repairs any
-            # connectivity fragmentation the crop introduces, per simple
-            # polygon of `aoi` (a real, isolated island stays isolated; a
-            # spurious cut from cropping does not). Buffered by
-            # `crop_buffer_m` -- see that parameter's docstring.
-            # Dissolve `aoi.gdf`'s rows into one geometry FIRST. `aoi.gdf`
-            # is often several rows (e.g. one per municipality) whose
-            # polygons individually fragment further into many slivers
-            # (Concepcion: 11 municipality rows, ~992 constituent polygons
-            # once exploded) -- if those were handed to
-            # `crop_by_aoi_connected` as-is, each row/sliver would be
-            # treated as an independent connectivity domain even where two
-            # rows share a real border (e.g. Penco touching Concepcion,
-            # Talcahuano, Tome), silently dropping real streets near every
-            # such internal seam once they end up in a smaller-than-largest
-            # component with no wider profile left to rescue them (bug
-            # found live 2026-09-04: Penco streets missing on the map).
-            # Union first so only genuinely disjoint pieces of the AOI
-            # (real islands/exclaves) remain separate polygons after the
-            # explode step inside `crop_by_aoi_connected`.
+            # `crop_by_aoi_connected` keeps connectivity per simple polygon of the
+            # area. Its rows are dissolved first: otherwise each municipality or
+            # sliver is its own connectivity domain and real streets along shared
+            # borders are dropped.
             crop_aoi_gdf = gpd.GeoDataFrame(geometry=[aoi.gdf.to_crs(crs).union_all()], crs=crs)
             if crop_buffer_m:
                 crop_aoi_gdf["geometry"] = crop_aoi_gdf.geometry.buffer(crop_buffer_m)
-            nodes, edges = graph_ops.crop_by_aoi_connected(nodes, edges, crop_aoi_gdf)
+            nodes, edges = (graph_ops.crop_by_aoi_connected if connected else graph_ops.crop_by_aoi)(nodes, edges, crop_aoi_gdf)   # connected=False: keep every street of the area (an area whose pieces join only outside it, e.g. a county with a margin)
         if simplify_distance:
             nodes, edges = graph_ops.simplify(nodes, edges, cluster_distance=simplify_distance)
         return cls(nodes, edges, crs)
@@ -225,7 +185,7 @@ class StreetNetwork:
         nodes, edges = graph_ops.simplify(self.nodes, self.edges, cluster_distance, protected_node_ids)
         return StreetNetwork(nodes, edges, self.crs)
 
-    def crop(self, aoi: AreaOfInterest, crop_buffer_m: float = 500.0) -> "StreetNetwork":
+    def crop(self, aoi: AreaOfInterest, crop_buffer_m: float = 500.0, connected: bool = True) -> "StreetNetwork":
         """Crop this network to an AOI; see :func:`UrbanAccessAnalyzer.graph_ops.crop_by_aoi_connected`.
 
         Args:
@@ -235,6 +195,7 @@ class StreetNetwork:
                 only ever for avoiding a network-boundary effect, never for
                 anything population-related). ``0`` for the exact-AOI
                 behavior.
+            connected: True (default) keeps, per simple polygon of the AOI, its largest connected street component; False keeps every street inside.
         """
         # See the matching comment in `from_pbf`: union `aoi.gdf`'s rows
         # into one geometry before buffering/exploding, so touching rows
@@ -243,16 +204,16 @@ class StreetNetwork:
         crop_aoi_gdf = gpd.GeoDataFrame(geometry=[aoi.gdf.to_crs(self.crs).union_all()], crs=self.crs)
         if crop_buffer_m:
             crop_aoi_gdf["geometry"] = crop_aoi_gdf.geometry.buffer(crop_buffer_m)
-        nodes, edges = graph_ops.crop_by_aoi_connected(self.nodes, self.edges, crop_aoi_gdf)
+        nodes, edges = (graph_ops.crop_by_aoi_connected if connected else graph_ops.crop_by_aoi)(self.nodes, self.edges, crop_aoi_gdf)
         return StreetNetwork(nodes, edges, self.crs)
 
-    def snap_points(self, points: "PointsOfInterest", max_dist: Optional[float] = None, min_edge_length: float = 1.0):
+    def snap_points(self, points: "PointsOfInterest", max_dist: Optional[float] = None, min_edge_length: float = 1.0) -> tuple[StreetNetwork, PointsOfInterest]:
         """Snap POI points onto this network, splitting edges as needed.
 
         Args:
             points: Points to snap. Reprojected to this network's CRS first
                 if ``points.crs`` is set and differs from it (e.g. POIs
-                fetched via :meth:`PointsOfInterest.from_overpass`, which are
+                fetched via :meth:`PointsOfInterest.from_osm`, which are
                 always EPSG:4326, snapped onto a network in a projected UTM
                 CRS).
             max_dist: Maximum snap distance.
@@ -267,6 +228,38 @@ class StreetNetwork:
         nodes, edges, node_ids = graph_ops.snap_points(self.nodes, self.edges, geoms, max_dist, min_edge_length)
         df = points.df.with_columns(pl.Series("node_id", node_ids))
         return StreetNetwork(nodes, edges, self.crs), PointsOfInterest(df, crs=self.crs)
+
+    def centrality_h3(
+        self,
+        resolution: int = 10,
+        radii: Sequence[float] = (1000.0,),
+        measures: Sequence[str] = ("betweenness", "harmonic", "length", "nodes"),
+        cells: Optional[Sequence[str]] = None,
+        sample: Optional[int] = None,
+        fill_m: float = 100.0,
+        seed: int = 0,
+    ) -> pl.DataFrame:
+        """Street-network centrality per H3 cell: the value of the best node inside each cell.
+
+        Local betweenness, harmonic closeness and reach within each radius (see :mod:`UrbanAccessAnalyzer.centrality`; needs the ``centrality`` extra).
+        Resample the cells to larger units with the population-weighted mean of the cells.
+
+        Args:
+            resolution: H3 resolution of the cells.
+            radii: Radii in metres, one column per measure and radius (``<measure>_<radius>m``).
+            measures: Any of ``betweenness``, ``harmonic``, ``length``, ``nodes`` (intersections: nodes with at least 3 edges).
+            cells: H3 cell ids to give values to (default: every cell holding a node).
+            sample: Searches from this many random nodes only (an estimate of betweenness; harmonic and reach only at those nodes).
+            fill_m: A cell with no node takes the nearest node's value within this distance (m); 0 turns it off.
+            seed: Seed of the sample.
+
+        Returns:
+            Polars frame with ``h3_cell`` and the centrality columns.
+        """
+        from .centrality import h3_centrality
+        from .csr_network import CsrNetwork
+
+        return h3_centrality(CsrNetwork(self.nodes, self.edges, self.crs), resolution, radii, measures, cells, sample, fill_m, seed)
 
     def to_gdf(self) -> gpd.GeoDataFrame:
         """Export edges as a GeoDataFrame."""
@@ -303,7 +296,7 @@ class StreetNetwork:
             crs = f.read().strip()
         return cls(nodes, edges, crs)
 
-    def plot(self, m=None, **kwargs):
+    def plot(self, m: Optional[folium.Map] = None, **kwargs: Any) -> folium.Map:
         """Draw this network's edges on a Folium map.
 
         Args:
@@ -340,8 +333,8 @@ class PointsOfInterest:
         self.crs = crs
 
     @classmethod
-    def from_overpass(cls, kind: str, bounds: gpd.GeoDataFrame) -> "PointsOfInterest":
-        """Fetch a named OSM POI category via Overpass.
+    def from_osm(cls, kind: str, bounds: gpd.GeoDataFrame, pbf_path: Optional[str] = None) -> "PointsOfInterest":
+        """A named OSM POI category, read from the ``.osm.pbf`` extract of the area.
 
         Args:
             kind: One of the convenience functions in
@@ -350,10 +343,12 @@ class PointsOfInterest:
                 ``"restaurants"``, ``"libraries"``, ``"pharmacies"``,
                 ``"gyms"``, ``"cinemas"``, ``"bus_stops"``, ``"green_areas"``.
             bounds: AOI GeoDataFrame defining the query extent.
+            pbf_path: The ``.osm.pbf`` file; None finds the extract of the
+                area in the shared cache, downloaded once if missing.
 
         Returns:
             A new :class:`PointsOfInterest`, with geometry in EPSG:4326 (see
-            :func:`UrbanAccessAnalyzer.osm_io.overpass_query`).
+            :func:`UrbanAccessAnalyzer.osm_io.load_pois`).
 
         Raises:
             ValueError: For an unrecognized ``kind``.
@@ -361,7 +356,7 @@ class PointsOfInterest:
         fn = getattr(osm_io, kind, None)
         if fn is None:
             raise ValueError(f"Unknown POI kind {kind!r}; see UrbanAccessAnalyzer.osm_io for available queries.")
-        return cls(fn(bounds), crs="EPSG:4326")
+        return cls(fn(bounds, pbf_path=pbf_path), crs="EPSG:4326")
 
     def assign_score_by_values(self, column: str, value_priority: list, out_column: str = "poi_score") -> "PointsOfInterest":
         """Assign a ``[0, 1]`` score from a categorical column; see :func:`UrbanAccessAnalyzer.scoring.score_by_values`.
@@ -397,17 +392,9 @@ class PointsOfInterest:
 
 
 def _reproject_points(points: "PointsOfInterest", target_crs: str) -> "PointsOfInterest":
-    """Reproject a :class:`PointsOfInterest`'s geometry to ``target_crs`` if needed.
+    """Reproject points to ``target_crs``; unchanged if they have no CRS or are already in it.
 
-    Every routing/snapping step below (:func:`UrbanAccessAnalyzer.graph_ops.snap_points`,
-    :func:`UrbanAccessAnalyzer.isochrones.graph`) works on raw x/y coordinates
-    with no CRS awareness of its own, so a mismatch between POI geometry
-    (typically EPSG:4326 straight out of :meth:`PointsOfInterest.from_overpass`)
-    and a network in a projected metric CRS would silently snap/measure
-    distances against the wrong scale instead of raising. This is a no-op
-    when ``points.crs`` is unset (the caller is assumed to already have
-    matched CRSes, as in hand-built test fixtures) or already equal to
-    ``target_crs``.
+    Snapping and routing use raw x/y, so a CRS mismatch would give wrong distances without an error.
 
     Args:
         points: Points to (maybe) reproject.
@@ -442,7 +429,7 @@ class AccessibilityAnalyzer:
         distance_steps: Sequence[float],
         poi_score_col: str = "poi_score",
         score_bins: Optional[int] = None,
-    ):
+    ) -> tuple[pl.DataFrame, list[float]]:
         """See :func:`UrbanAccessAnalyzer.isochrones.default_distance_matrix`.
 
         Args:
@@ -457,7 +444,7 @@ class AccessibilityAnalyzer:
 
     def run(
         self,
-        distance_matrix,
+        distance_matrix: Union[pl.DataFrame, Sequence[float]],
         poi_score_col: Optional[str] = "poi_score",
         access_score_values: Optional[Sequence] = None,
         min_edge_length: float = 1.0,
@@ -489,8 +476,7 @@ class AccessibilityAnalyzer:
                 POI reaches. Defaults to ``0.0`` so both returned tables cover
                 the *whole* network -- every node and every edge, scored ``0``
                 where there is no access instead of being omitted. Set to
-                ``None`` to get only the reached subset (the pre-2026-08-13
-                behaviour); automatically ignored for categorical access-score
+                ``None`` to get only the reached subset; automatically ignored for categorical access-score
                 labels, which have no meaningful zero. See
                 :func:`UrbanAccessAnalyzer.isochrones.exact_edge_access`.
             chunk_h3_resolution: If set, computes node access in
@@ -567,7 +553,7 @@ class AccessibilityAnalyzer:
         id_col: str,
         edge_access: Optional[pl.DataFrame] = None,
         columns: Optional[list] = None,
-        agg=None,
+        agg: object = None,
     ) -> gpd.GeoDataFrame:
         """Aggregate the last (or given) edge-access result onto an arbitrary polygon layer.
 
@@ -662,13 +648,13 @@ def compute_accessibility(
     :class:`AccessibilityAnalyzer` for the common case: one place name, one
     (or a few) OSM POI kind(s), every POI counted as an equally-weighted
     single tier (``poi_score_col=None``, mirroring the pattern used in
-    ``examples/rural_schools.ipynb``). Skip this and wire the classes up
+    ``examples/access_to_schools.ipynb``). Skip this and wire the classes up
     directly for anything more custom (per-POI scoring, cached/pre-built
     networks, multiple runs against the same network, etc.).
 
     Args:
         place: Place name/query geocoded via :meth:`AreaOfInterest.from_name`.
-        poi_kind: One or more of :meth:`PointsOfInterest.from_overpass`'s
+        poi_kind: One or more of :meth:`PointsOfInterest.from_osm`'s
             ``kind`` values (e.g. ``"schools"``, or
             ``["schools", "groceries", "shops"]``). When several are given,
             their POIs are pooled into a single undifferentiated set (only
@@ -698,9 +684,11 @@ def compute_accessibility(
     """
     aoi = AreaOfInterest.from_name(place, buffer=buffer)
     kinds = [poi_kind] if isinstance(poi_kind, str) else list(poi_kind)
-    poi_dfs = [PointsOfInterest.from_overpass(kind, aoi.gdf).df.select("geometry") for kind in kinds]
+    if not os.path.isfile(pbf_path):
+        pbf_path = download_geofabrik(aoi.gdf, output_folder=os.path.dirname(pbf_path) or ".")   # streets and places from one file
+    poi_dfs = [PointsOfInterest.from_osm(kind, aoi.gdf, pbf_path).df.select("geometry") for kind in kinds]
     combined = pl.concat(poi_dfs) if len(poi_dfs) > 1 else poi_dfs[0]
-    # from_overpass can return way/relation polygons alongside nodes (e.g.
+    # from_osm can return way/relation polygons alongside nodes (e.g.
     # a school building footprint); collapse everything to a representative
     # point since routing/snapping needs Point geometries.
     geoms = shapely.from_wkb(combined["geometry"].to_numpy())

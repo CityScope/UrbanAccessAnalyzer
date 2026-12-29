@@ -1,31 +1,7 @@
-"""Shortest-path routing core: multi-source Dijkstra for isochrones.
+"""Multi-source shortest paths: the distance from the nearest of several sources to every node, up to a cutoff.
 
-Polars has no graph primitives, and implementing Dijkstra as iterative
-join/group-by relaxation rounds in Polars would need one full-table pass per
-network hop (a 15-minute, ~1200 m walk isochrone over ~100 m edges needs
-20-40+ hop rounds through real, non-grid street topology), which is both slow
-and only Bellman-Ford-equivalent, not true Dijkstra. Instead this module
-converts the Polars edge table into a SciPy sparse CSR adjacency matrix once
-and delegates the actual shortest-path search to
-:func:`scipy.sparse.csgraph.dijkstra`, a compiled, well-tested Fibonacci-heap
-Dijkstra implementation that natively supports multiple sources and a distance
-cutoff in a single call. SciPy is a NumPy/Polars-adjacent numerical library,
-not a graph-modeling framework like networkx, so using it here does not
-reintroduce the dependency this refactor removes. Polars is used for all data
-prep and result assembly around that one call.
-
-Methodology:
-    Multi-source Dijkstra computes, for a set of source nodes, the shortest
-    (weighted) distance from *any* source to every reachable node, which is
-    exactly the node set of a street-network isochrone: "all points reachable
-    within N meters of travel from these origins." This is equivalent to
-    adding a virtual super-source node connected to every real source with
-    zero-weight edges and running single-source Dijkstra from it; SciPy's
-    ``indices`` parameter does this internally without materializing the
-    virtual node.
-
-Source: SciPy docs,
-https://docs.scipy.org/doc/scipy/reference/generated/scipy.sparse.csgraph.dijkstra.html
+The Polars edge table becomes a SciPy CSR matrix once, and :func:`scipy.sparse.csgraph.dijkstra` does the search (all
+sources in one call, as if joined by zero-length edges to a virtual node).
 """
 
 from __future__ import annotations

@@ -10,11 +10,19 @@ rest of the package treating geopandas as an I/O/display boundary rather than
 an internal representation.
 """
 
+from __future__ import annotations
+
 import geopandas as gpd
 from typing import Optional
 from shapely.geometry import shape
 
-from geohierarchy.maps.general_map import TOOLTIP_KWDS, TOOLTIP_STYLE, _format_value, general_map  # noqa: F401  (one implementation, in geohierarchy)
+from fancymaps.map.general import general_map  # noqa: F401  (one implementation, in fancymaps)
+from fancymaps.map.general_style import TOOLTIP_KWDS, TOOLTIP_STYLE, format_value  # noqa: F401
+
+from typing import TYPE_CHECKING
+
+if TYPE_CHECKING:
+    import ipyleaflet
 
 
 
@@ -51,7 +59,7 @@ def popup_js(labels: dict, decimals: int = 1, categories: Optional[dict] = None)
 
 
 
-def ipyleaflet_drawable_map(m=None, center=[0, 0], zoom=11, height="800px"):
+def ipyleaflet_drawable_map(m: Optional[ipyleaflet.Map] = None, center: list[float] = [0, 0], zoom: int = 11, height: str = "800px") -> Optional[gpd.GeoDataFrame]:
     """
     Creates an interactive ipyleaflet map with drawing controls.
 

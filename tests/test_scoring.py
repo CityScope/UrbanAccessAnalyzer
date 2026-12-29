@@ -1,5 +1,7 @@
 import numpy as np
+import geopandas as gpd
 import pytest
+import shapely
 
 from UrbanAccessAnalyzer import scoring
 
@@ -56,3 +58,16 @@ def test_build_adaptive_grids_respects_delta():
     grid = grids[0]
     diffs = np.abs(np.diff(f(grid)))
     assert diffs.max() <= 1.0 + 1e-6
+
+
+def test_score_by_area_is_the_share_of_thresholds_met():
+    boxes = gpd.GeoSeries([shapely.box(500000, 4400000, 500000 + w, 4400010) for w in (15, 500, 2000)], crs=32630)
+    assert scoring.score_by_area(boxes, [100, 1000, 10000]) == [0.333, 0.667, 1.0]
+    assert scoring.score_by_area(boxes, [100, 1000, 10000], large_is_better=False) == [0.667, 0.333, 0.0]
+
+
+def test_elasticity_score_is_continuous_at_bounds():
+    pieces = [[None, -0.5], [200, -2.0]]
+    out = scoring.elasticity_based_score(np.array([0.0, 50.0, 199.999, 200.001]), 100, pieces)
+    assert out[0] > out[1] > 1.0 > out[2]
+    assert out[2] == pytest.approx(out[3], rel=1e-4)

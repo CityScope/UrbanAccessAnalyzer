@@ -1,35 +1,16 @@
-"""General vector-geometry utilities: file I/O, area, spatial joins, aggregation.
+"""Vector-geometry utilities: file reading, area, spatial joins and aggregation by id.
 
-File I/O (:func:`read_geofile`) and the spatial-predicate join
-(:func:`source_ids_to_dst_geometry`) stay on geopandas/pyogrio/shapely: file
-format support (shapefile, GeoPackage, KML, ...) and spatial-predicate joins
-are exactly what those libraries are for, and this module is the package's
-sanctioned geometry I/O boundary (see module docstrings of
-:mod:`UrbanAccessAnalyzer.osm_io` and :mod:`UrbanAccessAnalyzer.graph_ops` for
-the same boundary on the OSM/graph side).
-
-:func:`aggregate` is the one piece of this module that used to be duplicated
-almost verbatim between the old ``geometry_utils.py`` (pandas, keyed by an
-arbitrary id column) and ``h3_utils.py``/``h3_polars.py`` (keyed by H3 cell).
-It is now a single generic Polars implementation keyed by any id column
-(scalar or list-valued, for one-to-many source-to-destination assignments);
-:func:`UrbanAccessAnalyzer.h3_ops.aggregate` is a thin wrapper around it.
-
-Methodology:
-
-- **Geodesic area** (:func:`geodesic_area`): for AOIs too large for a single
-  UTM zone to stay accurate (:func:`is_utm_reasonable` checks width/height
-  against configurable thresholds), area is computed on the ellipsoid
-  directly via ``pyproj.Geod.geometry_area_perimeter`` rather than a
-  projected approximation.
-- **Containment/join modes** shared across :func:`source_ids_to_dst_geometry`
-  and :mod:`UrbanAccessAnalyzer.h3_ops` (``center``, ``full``, ``overlap``,
-  ``bbox_overlap``, ``centroid``, ``center_overlap``) follow the same
-  semantics everywhere in the package: ``center_overlap`` tries strict
-  centroid-in-polygon first and falls back to any-overlap only for sources
-  that matched nothing (e.g. a destination cell smaller than a source
-  feature's centroid-exclusion sliver).
+* :func:`read_geofile` and :func:`source_ids_to_dst_geometry` use geopandas / pyogrio / shapely.
+* :func:`aggregate` is Polars, keyed by any id column (scalar, or a list for one-to-many);
+  :func:`UrbanAccessAnalyzer.h3_ops.aggregate` wraps it.
+* :func:`geodesic_area` measures on the ellipsoid, for areas too wide for one UTM zone
+  (:func:`is_utm_reasonable`).
+* Containment modes (``center, full, overlap, bbox_overlap, centroid, center_overlap``) mean the same here and in
+  ``h3_ops``. ``center_overlap`` tries centroid-in-polygon and falls back to any overlap for sources that matched
+  nothing.
 """
+
+from __future__ import annotations
 
 from typing import Dict, List, Literal, Optional, Union
 from pathlib import Path
@@ -46,7 +27,7 @@ from geohierarchy.utils import area, geodesic_area, is_utm_reasonable  # noqa: F
 ContainMode = Literal["center", "full", "overlap", "bbox_overlap", "centroid", "center_overlap"]
 
 
-def read_geofile(path, bounds=None) -> gpd.GeoDataFrame:
+def read_geofile(path: Union[str, Path], bounds: object = None) -> gpd.GeoDataFrame:
     """Load a vector geo file, auto-detecting format and pushing down a bbox filter.
 
     Tries GeoParquet first (fastest, with true bbox pushdown via
@@ -162,7 +143,7 @@ def intersects_all_with_all(G: Union[gpd.GeoDataFrame, gpd.GeoSeries], g: Union[
     return shapely.intersects(_G, _g).transpose()
 
 
-def intersects_xy_all_with_all(G: Union[gpd.GeoDataFrame, gpd.GeoSeries], x, y=None) -> np.ndarray:
+def intersects_xy_all_with_all(G: Union[gpd.GeoDataFrame, gpd.GeoSeries], x: object, y: object = None) -> np.ndarray:
     """Vectorized intersection test between geometries and many point coordinates.
 
     Args:
@@ -284,66 +265,12 @@ def source_ids_to_dst_geometry(
     return dst_gdf
 
 
-def aggregate(
-    df: pl.DataFrame,
-    id_column: str,
-    columns: Optional[List[str]] = None,
-    value_order: Optional[Union[List, Dict[str, List]]] = None,
-    method: Union[str, Dict[str, str]] = "max",
-) -> pl.DataFrame:
-    """Explode a list-valued (or scalar) id column and aggregate values per id.
-
-    Generic Polars group-by-and-reduce used by both plain geometry-to-geometry
-    resampling (:func:`resample_gdf`) and H3 rasterization
-    (:func:`UrbanAccessAnalyzer.h3_ops.aggregate`, a thin wrapper around this
-    function).
-
-    Args:
-        df: DataFrame with an ``id_column`` (scalar or ``list[...]``) plus
-            attribute columns to aggregate.
-        id_column: Column to group by (exploded first if list-valued).
-        columns: Columns to aggregate; defaults to every other column.
-        value_order: Explicit category ordering for non-numeric columns
-            (needed for ``first``/``last``/``min``/``max`` to be meaningful),
-            either one list shared by all ``columns`` or a
-            ``{column: order}`` dict.
-        method: Aggregation method per column: ``first``, ``last``, ``min``,
-            ``max``, ``mean``, ``sum``, ``density`` (requires an ``area``
-            column in m², total-preserving), or ``distribute`` (splits a
-            value evenly across every id a row maps to, total-preserving).
-
-    Returns:
-        Polars DataFrame with one row per distinct ``id_column`` value.
-    """
-    columns = columns or [c for c in df.columns if c != id_column]
-    if not columns:
-        df = df.with_columns(pl.lit(0).alias("_count"))
-        columns = ["_count"]
-
-    df = df.filter(~pl.all_horizontal([pl.col(c).is_null() for c in columns]))
-
-    if not isinstance(value_order, dict):
-        value_order = {col: value_order for col in columns}
-    value_order = {col: value_order.get(col) for col in columns}
-    if not isinstance(method, dict):
-        method = {col: method for col in columns}
-
-    mapped_cols: Dict[str, str] = {}
-    select_cols = [id_column]
-    for col in columns:
-        order = value_order.get(col)
-        if order:
-            mapping = {v: i for i, v in enumerate(order)}
-            df = df.with_columns(pl.col(col).replace_strict(mapping, default=None).alias(f"_{col}_int"))
-            mapped_cols[col] = f"_{col}_int"
-            select_cols.append(f"_{col}_int")
-        else:
-            select_cols.append(col)
-
+def _reducers(
+    df: pl.DataFrame, id_column: str, method: Dict[str, str], mapped_cols: Dict[str, str], list_valued: bool
+) -> tuple[pl.DataFrame, Dict[str, pl.Expr], Dict[str, float]]:
+    """Prepared frame, one aggregation expression per column and ``density`` totals."""
     agg_dict: Dict[str, pl.Expr] = {}
     col_totals: Dict[str, float] = {}
-    list_valued = df.schema[id_column].base_type() == pl.List
-
     for col, m in method.items():
         target = mapped_cols.get(col, col)
         if m == "first":
@@ -376,6 +303,62 @@ def aggregate(
             agg_dict[target] = pl.sum(target)
         else:
             raise NotImplementedError(f"Aggregation method '{m}' not implemented")
+
+    return df, agg_dict, col_totals
+
+
+def aggregate(
+    df: pl.DataFrame,
+    id_column: str,
+    columns: Optional[List[str]] = None,
+    value_order: Optional[Union[List, Dict[str, List]]] = None,
+    method: Union[str, Dict[str, str]] = "max",
+) -> pl.DataFrame:
+    """Explode an id column and reduce the other columns per id.
+
+    Args:
+        df: ``id_column`` (scalar or list) plus value columns.
+        id_column: Column to group by.
+        columns: Columns to reduce; default all others.
+        value_order: Category order of non-numeric columns, one list or ``{column: list}``.
+        method: ``first``, ``last``, ``min``, ``max``, ``mean``, ``sum``,
+            ``density`` (per ``area`` m2, rescaled to the input total) or
+            ``distribute`` (split across a row's ids), or ``{column: method}``.
+
+    Returns:
+        One row per id that has a value.
+
+    Raises:
+        ValueError: ``density`` without an ``area`` column.
+        NotImplementedError: Unknown method.
+    """
+    columns = columns or [c for c in df.columns if c != id_column]
+    if not columns:
+        df = df.with_columns(pl.lit(0).alias("_count"))
+        columns = ["_count"]
+
+    df = df.filter(~pl.all_horizontal([pl.col(c).is_null() for c in columns]))
+
+    if not isinstance(value_order, dict):
+        value_order = {col: value_order for col in columns}
+    value_order = {col: value_order.get(col) for col in columns}
+    if not isinstance(method, dict):
+        method = {col: method for col in columns}
+
+    mapped_cols: Dict[str, str] = {}
+    select_cols = [id_column]
+    for col in columns:
+        order = value_order.get(col)
+        if order:
+            mapping = {v: i for i, v in enumerate(order)}
+            df = df.with_columns(pl.col(col).replace_strict(mapping, default=None).alias(f"_{col}_int"))
+            mapped_cols[col] = f"_{col}_int"
+            select_cols.append(f"_{col}_int")
+        else:
+            select_cols.append(col)
+
+    list_valued = df.schema[id_column].base_type() == pl.List
+    df, agg_dict, col_totals = _reducers(df, id_column, method, mapped_cols, list_valued)
 
     df = df.select(list(dict.fromkeys(select_cols)))
     if list_valued:

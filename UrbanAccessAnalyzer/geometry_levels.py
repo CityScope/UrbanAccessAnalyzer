@@ -1,18 +1,8 @@
-"""Bridge from UAA's Polars edge results to geohierarchy's any-polygon aggregation.
+"""Aggregate UAA's edge results onto any polygon layer (H3 grid, boundaries) with ``geohierarchy.edges_to_level``.
 
-UAA represents street-network edges (and their per-edge access scores) as a
-Polars DataFrame with a WKB geometry column, while the ``geohierarchy``
-package works with GeoPandas GeoDataFrames and aggregates line data onto an
-arbitrary polygon layer (an H3 grid, administrative boundaries, or any other
-polygon ``GeoDataFrame``) via its ``edges_to_level`` helper. This module does
-the small amount of glue work in between: converting UAA's Polars/WKB edge
-table into a GeoDataFrame (the same conversion :meth:`AccessibilityAnalyzer
-.to_h3` already did before this refactor) and handling columns that aren't
-plain numeric quantities -- e.g. categorical access-score labels -- which
-``geohierarchy``'s aggregation strategies (``Max``/``Min``) don't natively
-support since they call Polars numeric-only operations internally. This is an
-optional dependency of UAA: ``geohierarchy`` is only imported when a function
-in this module is actually called, behind the ``geohierarchy`` extra.
+Converts the Polars / WKB edge table to a GeoDataFrame and handles non-numeric columns, which geohierarchy's
+``Max`` / ``Min`` cannot take. ``geohierarchy`` is an optional dependency (extra ``geohierarchy``), imported only when
+a function here is called.
 """
 
 from __future__ import annotations
@@ -48,25 +38,13 @@ def edges_to_level(
     level_gdf: gpd.GeoDataFrame,
     id_col: str,
     columns: Union[str, List[str]],
-    agg=None,
+    agg: object = None,
     geometry_col: str = "geometry",
-    crs=None,
+    crs: object = None,
 ) -> gpd.GeoDataFrame:
-    """Aggregate columns from a Polars WKB edge table onto a polygon level.
+    """Aggregate columns of a Polars WKB edge table onto polygons, weighted by length (``geohierarchy.edges_to_level``).
 
-    Converts ``edges_df`` (a Polars DataFrame with a WKB-encoded
-    ``geometry_col``, as produced throughout UAA) into a GeoDataFrame, then
-    delegates to :func:`geohierarchy.edges_to_level` to length-weight the
-    requested ``columns`` onto ``level_gdf``.
-
-    Non-numeric columns (e.g. categorical access-score labels) can't be
-    aggregated by ``geohierarchy``'s ``Max``/``Min`` strategies directly,
-    since those call Polars numeric-only expressions internally. For any
-    column resolved to a ``Max``/``Min`` strategy that isn't already
-    numeric, this function encodes it to integer codes ordered the same way
-    Polars would sort the raw values (so the numeric max/min matches the
-    string max/min UAA previously produced), aggregates, then decodes the
-    result back to the original labels.
+    Non-numeric columns under ``Max`` / ``Min`` are encoded as sorted integer codes and decoded back, so labels work.
 
     Args:
         edges_df: Polars DataFrame with a WKB ``geometry_col`` column plus

@@ -93,7 +93,7 @@ def query_from_file(path: str, name_column: Optional[str] = None) -> Callable:
 def fetch_pois(
     specs: Sequence[dict],
     bounds: gpd.GeoDataFrame,
-    crs,
+    crs: object,
     max_retries: int = 3,
     retry_wait: float = 5.0,
 ) -> dict[str, gpd.GeoDataFrame]:
@@ -103,7 +103,7 @@ def fetch_pois(
         specs: POI configs (see module docstring).
         bounds: Download area.
         crs: CRS to project the results to (normally ``network.crs``).
-        max_retries: Attempts per query (public Overpass servers are often busy).
+        max_retries: Attempts per query (a first download can fail).
         retry_wait: Seconds between attempts.
 
     Returns:

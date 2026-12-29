@@ -1,24 +1,12 @@
-"""Raster I/O, reprojection, rasterization/vectorization, and DEM tools.
+"""Raster reading, reprojection, rasterising, vectorising and elevation (DEM) tools.
 
-This is the raster-side counterpart to :mod:`UrbanAccessAnalyzer.geometry_ops`.
-Raster processing stays on ``rasterio``/``scipy.ndimage``/``skimage`` --
-these are the correct, mature tools for grid data and there is no
-polars-native raster representation to migrate to. The one interface change
-from the previous ``raster_utils.py`` is :func:`vectorize`, which now returns
-a Polars DataFrame with a WKB ``geometry`` column instead of a GeoDataFrame,
-so it composes directly with :mod:`UrbanAccessAnalyzer.h3_ops` /
-:mod:`UrbanAccessAnalyzer.geometry_ops` without an intermediate geopandas
-round-trip.
-
-Also folds in DEM-specific helpers (:func:`download_dem`, :func:`contours`,
-previously ``dem_tools.py``) since they are thematically raster I/O and were
-otherwise an orphan two-function module.
-
-Sources:
-
-- OpenTopography Global DEM API: https://portal.opentopography.org/apidocs/#/Public/getGlobalDem
-- rasterio reprojection/masking: https://rasterio.readthedocs.io
+Grids use ``rasterio`` / ``scipy.ndimage`` / ``skimage``. :func:`vectorize` returns a Polars DataFrame with WKB
+``geometry``, ready for :mod:`UrbanAccessAnalyzer.h3_ops` and :mod:`UrbanAccessAnalyzer.geometry_ops`.
+:func:`download_dem` uses the OpenTopography Global DEM API
+(https://portal.opentopography.org/apidocs/#/Public/getGlobalDem).
 """
+
+from __future__ import annotations
 
 import geopandas as gpd
 from pathlib import Path
@@ -50,12 +38,17 @@ from scipy.ndimage import convolve
 from skimage.morphology import disk, square # For density_raster kernel
 from rasterio.mask import mask
 
+from typing import TYPE_CHECKING
+
+if TYPE_CHECKING:
+    from typing import Sequence
+
 
 # Define a common WGS84 CRS object for convenience
 WGS84_CRS = CRS.from_epsg(4326)
 
 
-def validate_crs(src:rio.io.DatasetReader|rio.io.DatasetWriter|dict|CRS|str|int):
+def validate_crs(src:rio.io.DatasetReader|rio.io.DatasetWriter|dict|CRS|str|int) -> Union[int, str, CRS]:
     """The CRS of a raster source, dict, CRS, string or EPSG code, as a rasterio ``CRS``.
 
     Args:
@@ -148,7 +141,7 @@ def reproject(
     crs: CRS,
     src_nodata: Optional[Union[int, float]] = None,
     dst_nodata: Optional[float] = np.nan,
-    dst_transform = None,
+    dst_transform: Optional[Affine] = None,
     dst_crs: Optional[Union[CRS,int,str]] = 'utm',
     width:int|None=None,
     height:int|None=None
@@ -393,6 +386,42 @@ def read_raster(path: Union[str, Path], aoi: Optional[Union[gpd.GeoDataFrame, gp
     return data, transform, crs
 
 
+def _valid_pixels(
+    raster_array: np.ndarray, dtype_kind: str, nodata: Optional[Union[float, int, str]], keep_nodata: bool
+) -> np.ndarray:
+    """Mask of the pixels to vectorize."""
+    if keep_nodata:
+        return np.ones(raster_array.shape, dtype=bool)
+    if dtype_kind in {"U", "S", "O"}:  # string
+        if nodata is None:
+            mask_nan = np.isnan(raster_array)
+        else:
+            mask_nan = raster_array == nodata if nodata is not np.nan else np.zeros_like(raster_array, dtype=bool)
+
+        mask_empty = raster_array == ""  # always nodata
+        return ~(mask_nan | mask_empty)
+    if nodata is None:
+        return ~np.isnan(raster_array)
+    return (raster_array != nodata) & ~np.isnan(raster_array)
+
+
+def _null_nodata(pixel_values: np.ndarray, dtype_kind: str, nodata: Optional[Union[float, int, str]]) -> np.ndarray:
+    """Replace nodata values with None."""
+    mask = np.zeros_like(pixel_values, dtype=bool)
+
+    if dtype_kind == "f":
+        mask |= np.isnan(pixel_values)
+    elif dtype_kind in {"U", "S", "O"}:
+        mask |= pixel_values == ""
+        if isinstance(nodata, str):
+            mask |= pixel_values == nodata
+    else:
+        if nodata is not None:
+            mask |= pixel_values == nodata
+
+    return np.where(mask, None, pixel_values)
+
+
 def vectorize(
     raster_array: np.ndarray,
     transform: Affine,
@@ -401,28 +430,22 @@ def vectorize(
     keep_nodata: bool = False,
     nodata: Optional[Union[float, int, str]] = None,
 ) -> pl.DataFrame:
-    """
-    Vectorizes a raster numpy array (float, int, or str), returning a Polars DataFrame of pixel
-    polygons (WKB, EPSG:4326) with their corresponding raster values.
+    """One polygon (WKB, EPSG:4326) and value per pixel.
 
-    Nodata handling rules:
-    - float arrays: nodata defaults to np.nan
-    - int arrays: nodata can be np.nan (array cast to float internally)
-    - str arrays: nodata defaults to np.nan, BUT '' is always treated as nodata regardless
+    NaN is nodata, and so is ``""`` in string arrays.
 
     Args:
-        raster_array (np.ndarray): The input raster data array. Can be float, int, or str.
-        transform (Affine): The affine transform of the raster_array.
-        crs (CRS): The CRS of the raster_array.
-        aoi (Optional[gpd.GeoDataFrame | gpd.GeoSeries], optional): Area of interest. If provided, only pixels intersecting the AOI are included.
-        keep_nodata (bool, default=False): If True, nodata pixels (NaN, explicit nodata, or '') are included with value=None.
-        nodata (float | int | str, optional): Explicit nodata value (overrides defaults, except '' is *always* nodata for str).
+        raster_array: Float, int or string array.
+        transform: Affine transform of the array.
+        crs: CRS of the array.
+        aoi: Only pixels whose centre (shifted half a pixel) intersects it.
+        keep_nodata: Keep nodata pixels, with a null value.
+        nodata: Extra nodata value.
 
     Returns:
-        gpd.GeoDataFrame: GeoDataFrame with columns:
-            - 'id': unique pixel identifier
-            - 'geometry': pixel polygon in EPSG:4326
-            - 'value': raster value or None"""
+        ``id, value, geometry``. With an ``aoi`` that selects nothing, an empty
+        GeoDataFrame instead.
+    """
     dtype_kind = raster_array.dtype.kind
 
     # Normalize int arrays → float so np.nan works
@@ -437,24 +460,7 @@ def vectorize(
         elif dtype_kind in {"U", "S", "O"}:  # string-like
             nodata = np.nan  # but '' is always nodata too
 
-    rows, cols = np.indices(raster_array.shape)
-
-    # Base mask (exclude nodata unless keep_nodata)
-    if keep_nodata:
-        valid_mask = np.ones_like(rows, dtype=bool)
-    else:
-        if dtype_kind in {"U", "S", "O"}:  # string
-            if nodata is None:
-                mask_nan = np.isnan(raster_array)
-            else:
-                mask_nan = raster_array == nodata if nodata is not np.nan else np.zeros_like(raster_array, dtype=bool)
-            
-            mask_empty = raster_array == ""  # always nodata
-            valid_mask = ~(mask_nan | mask_empty)
-        elif nodata is None:
-            valid_mask = ~np.isnan(raster_array) 
-        else:  # numeric (already cast ints to float, handled above)
-            valid_mask = (raster_array != nodata) & ~np.isnan(raster_array)
+    valid_mask = _valid_pixels(raster_array, dtype_kind, nodata, keep_nodata)
 
     valid_rows, valid_cols = np.where(valid_mask)
     if valid_rows.size == 0:
@@ -486,19 +492,7 @@ def vectorize(
     pixel_values = raster_array[valid_rows, valid_cols]
 
     if keep_nodata:
-        mask = np.zeros_like(pixel_values, dtype=bool)
-
-        if dtype_kind == "f":
-            mask |= np.isnan(pixel_values)
-        elif dtype_kind in {"U", "S", "O"}:
-            mask |= pixel_values == ""
-            if isinstance(nodata, str):
-                mask |= pixel_values == nodata
-        else:
-            if nodata is not None:
-                mask |= pixel_values == nodata
-
-        pixel_values = np.where(mask, None, pixel_values)
+        pixel_values = _null_nodata(pixel_values, dtype_kind, nodata)
 
     return pl.DataFrame(
         {"id": pixel_ids, "value": pixel_values, "geometry": shapely.to_wkb(polygons)}
@@ -559,7 +553,7 @@ def download_dem(
     return elevation, transform, crs
 
 
-def contours(dem: np.ndarray, height: float, transform: Affine, crs, min_pixels: int = 0) -> gpd.GeoDataFrame:
+def contours(dem: np.ndarray, height: float, transform: Affine, crs: object, min_pixels: int = 0) -> gpd.GeoDataFrame:
     """Extract polygons of DEM area above a given elevation threshold.
 
     Args:
@@ -596,33 +590,105 @@ def contours(dem: np.ndarray, height: float, transform: Affine, crs, min_pixels:
     return gpd.GeoDataFrame({"height": values}, geometry=geoms, crs=crs)
 
 
+def _rasterize_numeric(
+    gdf: gpd.GeoDataFrame, value_column: str, transform: Affine, shape: tuple[int, int],
+    value_order: Optional[list], background_value: Union[int, float, str], all_touched: bool,
+) -> np.ndarray:
+    """:func:`rasterize` of a numeric column."""
+    dtype = np.float32 if gdf[value_column].dtype.kind == 'f' else np.int32
+    if value_order is not None:
+        raster = np.zeros(shape, dtype=dtype)
+        for val in value_order:
+            subset = gdf[gdf[value_column] == val]
+            if subset.empty:
+                continue
+            tmp_raster = rio_rasterize(
+                ((geom, val) for geom in subset.geometry),
+                out_shape=shape,
+                transform=transform,
+                fill=0,
+                all_touched=all_touched,
+                dtype=dtype
+            )
+            mask = raster == 0
+            raster[mask & (tmp_raster != 0)] = tmp_raster[mask & (tmp_raster != 0)]
+    else:
+        raster = rio_rasterize(
+            ((geom, val) for geom, val in zip(gdf.geometry, gdf[value_column])),
+            out_shape=shape,
+            transform=transform,
+            fill=0,
+            all_touched=all_touched,
+            dtype=dtype
+        )
+    if background_value != 0:
+        raster[raster == 0] = background_value
+    return raster
+
+
+def _rasterize_categorical(
+    gdf: gpd.GeoDataFrame, value_column: str, transform: Affine, shape: tuple[int, int],
+    value_order: Optional[list], background_value: Union[int, float, str], all_touched: bool,
+) -> np.ndarray:
+    """:func:`rasterize` of a string column; empty pixels are a text ``background_value``, else ``""``."""
+    if value_order is None:
+        value_order = list(gdf[value_column].astype(str).unique())
+    value_to_int = {v: i+1 for i, v in enumerate(value_order)}
+    int_to_value = {i+1: v for i, v in enumerate(value_order)}
+
+    placeholder_bg = -1
+    raster_int = np.full(shape, placeholder_bg, dtype=np.int32)
+
+    for val in value_order:
+        subset = gdf[gdf[value_column] == val]
+        if subset.empty:
+            continue
+        geom_value_pairs = ((geom, value_to_int[val]) for geom in subset.geometry)
+        tmp_raster = rio_rasterize(
+            geom_value_pairs,
+            out_shape=shape,
+            transform=transform,
+            fill=placeholder_bg,
+            all_touched=all_touched,
+            dtype=np.int32
+        )
+        mask = raster_int == placeholder_bg
+        raster_int[mask & (tmp_raster != placeholder_bg)] = tmp_raster[mask & (tmp_raster != placeholder_bg)]
+
+    # Convert integer raster back to strings
+    empty = background_value if isinstance(background_value, str) else ''
+    max_len = max(len(str(v)) for v in [*value_order, empty])
+    raster_final = np.full(shape, empty, dtype=f'<U{max_len}')
+    for i_val, orig_val in int_to_value.items():
+        raster_final[raster_int == i_val] = orig_val
+
+    return raster_final
+
+
 def rasterize(
     gdf: gpd.GeoDataFrame,
     transform: Affine,
     shape: tuple[int, int],
-    crs,
+    crs: object,
     value_column: Optional[str] = None,
     value_order: Optional[List[Union[int, float, str]]] = None,
     background_value: Union[int, float, str] = 0,
     all_touched: bool = True,
 ) -> np.ndarray:
-    """
-    Rasterize a GeoDataFrame into a numpy array using a given raster transform and shape.
-    Supports int, float, or str rasters. Automatically handles value_order priority and
-    string categorical rasters.
+    """Burn geometries into an array.
 
     Args:
         gdf: Geometries to burn.
         transform: Affine transform of the output grid.
-        shape: ``(height, width)`` of the output, or an array of that shape.
-        crs: CRS of the output grid (the geometries are reprojected to it).
-        value_column: Column burnt into the pixels; ``None`` = 1 where any geometry is.
-        value_order: Values from highest to lowest priority where geometries overlap.
-        background_value: Value of pixels with no geometry.
-        all_touched: Burn every pixel a geometry touches (not only those whose centre it covers).
+        shape: ``(height, width)``, or an array of that shape.
+        crs: CRS of the grid.
+        value_column: Burnt column; None burns 1 where any geometry is.
+        value_order: Values from highest to lowest priority.
+        background_value: Value of empty pixels (not used without ``value_column``).
+        all_touched: Burn every touched pixel, not only covered centres.
 
     Returns:
-        The raster array.
+        int32, float32 or string array.
     """
     # Handle shape if numpy array passed
     if isinstance(shape, np.ndarray):
@@ -657,72 +723,9 @@ def rasterize(
     except (ValueError, TypeError):
         is_numeric = False
 
-    # Numeric rasterization
     if is_numeric:
-        dtype = np.float32 if gdf[value_column].dtype.kind == 'f' else np.int32
-        if value_order is not None:
-            raster = np.zeros(shape, dtype=dtype)
-            for val in value_order:
-                subset = gdf[gdf[value_column] == val]
-                if subset.empty:
-                    continue
-                tmp_raster = rio_rasterize(
-                    ((geom, val) for geom in subset.geometry),
-                    out_shape=shape,
-                    transform=transform,
-                    fill=0,
-                    all_touched=all_touched,
-                    dtype=dtype
-                )
-                mask = raster == 0
-                raster[mask & (tmp_raster != 0)] = tmp_raster[mask & (tmp_raster != 0)]
-        else:
-            raster = rio_rasterize(
-                ((geom, val) for geom, val in zip(gdf.geometry, gdf[value_column])),
-                out_shape=shape,
-                transform=transform,
-                fill=0,
-                all_touched=all_touched,
-                dtype=dtype
-            )
-        if background_value != 0:
-            raster[raster == 0] = background_value
-        return raster
-
-    # Non-numeric (string/categorical) rasterization
-    if value_order is None:
-        value_order = list(gdf[value_column].astype(str).unique())
-    value_to_int = {v: i+1 for i, v in enumerate(value_order)}
-    int_to_value = {i+1: v for i, v in enumerate(value_order)}
-
-    placeholder_bg = -1 if not isinstance(background_value, str) else background_value
-    raster_int = np.full(shape, placeholder_bg, dtype=np.int32)
-
-    for val in value_order:
-        subset = gdf[gdf[value_column] == val]
-        if subset.empty:
-            continue
-        geom_value_pairs = ((geom, value_to_int[val]) for geom in subset.geometry)
-        tmp_raster = rio_rasterize(
-            geom_value_pairs,
-            out_shape=shape,
-            transform=transform,
-            fill=placeholder_bg,
-            all_touched=all_touched,
-            dtype=np.int32
-        )
-        mask = raster_int == placeholder_bg
-        raster_int[mask & (tmp_raster != placeholder_bg)] = tmp_raster[mask & (tmp_raster != placeholder_bg)]
-
-    # Convert integer raster back to strings
-    max_len = max(len(str(v)) for v in value_order)
-    raster_final = np.full(shape, '', dtype=f'<U{max_len}')  # empty string for background
-    for i_val, orig_val in int_to_value.items():
-        raster_final[raster_int == i_val] = orig_val
-
-    return raster_final
-
-
+        return _rasterize_numeric(gdf, value_column, transform, shape, value_order, background_value, all_touched)
+    return _rasterize_categorical(gdf, value_column, transform, shape, value_order, background_value, all_touched)
 
 
 def buffer_mean(
@@ -799,7 +802,7 @@ def buffer_mean(
         return pop_density
 
 
-def merge(input_paths, bounds: gpd.GeoSeries = None, method='max'):
+def merge(input_paths: Sequence[str], bounds: gpd.GeoSeries = None, method: str = 'max') -> tuple:
     # Open all input GeoTIFF files
     """Mosaic several rasters into one, optionally limited to ``bounds``.
 

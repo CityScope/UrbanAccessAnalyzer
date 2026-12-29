@@ -7,6 +7,8 @@ boundary polygons via Nominatim's ``polygon_geojson=1`` parameter.
 Source: Nominatim search API, https://nominatim.org/release-docs/latest/api/Search/
 """
 
+from __future__ import annotations
+
 import os
 from rapidfuzz import process, fuzz
 import geopandas as gpd
@@ -15,7 +17,12 @@ import requests
 from geohierarchy.naming import normalize_text, sanitize_filename  # noqa: F401  (one implementation, in geohierarchy)
 from geohierarchy.geocoding import get_city_geometry, get_geographic_suggestions_from_aoi, get_geographic_suggestions_from_string  # noqa: F401  (one implementation, in geohierarchy)
 
-def geocode(q, results:int=1, buffer:float=0):
+from typing import TYPE_CHECKING
+
+if TYPE_CHECKING:
+    from typing import Optional
+
+def geocode(q: str, results:int=1, buffer:float=0) -> Optional[tuple]:
     """Look a place up on OpenStreetMap Nominatim and return its boundary (or point), optionally buffered.
 
     Args:
@@ -99,7 +106,7 @@ def get_folder(path: str) -> str | None:
 
 
 
-def gdf_fuzzy_match(gdf, city_name, column="NAMEUNIT"):
+def gdf_fuzzy_match(gdf: gpd.GeoDataFrame, city_name: str, column: str = "NAMEUNIT") -> gpd.GeoDataFrame:
     # Normalize input city name
     """The row whose name best matches ``city_name``: an exact match after removing accents and case, else the closest
     fuzzy match.

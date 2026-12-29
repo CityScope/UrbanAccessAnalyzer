@@ -1,32 +1,12 @@
-"""POI quality scoring: from raw attributes to a calibrated [0, 1] access score.
+"""Scores for points of interest.
 
-Consolidates three previously separate, duplicated modules: ``scoring.py`` and
-``quality.py`` were byte-for-byte near-duplicates (a "POI scoring" vs.
-"transit stop quality" naming fork of the same elasticity/calibration code),
-and ``poi_utils.py`` internally duplicated ``score_by_values``/
-``score_by_area`` under both "quality_*" and "score_*" names. Per the
-package's naming convention, everything here is called ``score``/
-``access_score`` -- never "quality".
-
-Methodology:
-
-- :func:`score_by_values` and :func:`score_by_area` produce a simple
-  ``[0, 1]`` ordinal score from a categorical value or a continuous area,
-  respectively, given an explicit priority ordering.
-- :func:`elasticity_based_score` computes a continuous decay score using the
-  economic notion of elasticity: score(v) = (v / reference) ** elasticity for
-  constant elasticity, or the exponential of the integral of
-  ``elasticity(x)/x`` for a value- or interval-dependent elasticity (matching
-  how price elasticity of demand extends to non-constant elasticities). This
-  gives a principled decay curve (e.g. for distance or headway) instead of an
-  arbitrary hand-picked shape.
-- :func:`build_adaptive_grids` builds a non-uniform grid per input variable
-  so that adjacent grid points never differ by more than ``delta`` in a given
-  (possibly expensive/non-vectorizable) score function -- used to precompute
-  a lookup table instead of recomputing the function per row.
-- :func:`calibrate_scoring_func` linearly rescales an arbitrary score
-  function's output range to a target ``[min_score, max_score]`` given
-  calibration anchor points.
+* :func:`score_by_values`: ``[0, 1]`` score of a categorical value, by priority.
+* :func:`score_by_area`: share of area thresholds met.
+* :func:`elasticity_based_score`: decay curve ``(v / reference) ** elasticity``, or ``exp`` of the integral of
+  ``elasticity(x) / x`` for an elasticity that varies.
+* :func:`build_adaptive_grids`: grids fine enough that a function changes at most ``delta`` between points, to
+  tabulate expensive functions.
+* :func:`calibrate_scoring_func`: rescale a function to ``[min_score, max_score]`` between two anchor points.
 """
 
 from itertools import product
@@ -129,37 +109,21 @@ def score_by_values(values: Union[list, pd.Series], value_priority: list) -> lis
 
 
 def score_by_area(gdf: Union[gpd.GeoDataFrame, gpd.GeoSeries], area_steps: list[float], large_is_better: bool = True) -> list:
-    """Score geometries by which area threshold bin they fall into.
+    """Score geometries by the share of area thresholds they meet.
 
     Args:
-        gdf: Input geometries (any CRS; reprojected to local UTM to measure
-            area).
-        area_steps: Area breakpoints (m²), any order (sorted internally).
-        large_is_better: If ``True``, larger area -> higher score.
+        gdf: Geometries in any CRS; area is measured in local UTM.
+        area_steps: Thresholds in m2, any order.
+        large_is_better: A threshold is met by a larger area, else by an area
+            not above it.
 
     Returns:
-        List of scores in ``[0, 1]``, one per input geometry. This is a
-        "higher is better" score: geometries that don't clear any threshold
-        (never assigned a bucket) score ``0.0`` rather than ``None`` -- see
-        :func:`score_by_values` for the package's None-vs-0 convention.
+        One score in ``[0, 1]`` per geometry: thresholds met / thresholds.
     """
-    gdf = gdf.copy()
-    gdf = gdf.to_crs(gdf.estimate_utm_crs())
-    gdf["area"] = gdf.geometry.area
-    area_steps = np.unique(area_steps)
-    gdf["_score"] = np.nan
-
-    for i in range(len(area_steps)):
-        j = len(area_steps) - i - 1
-        if large_is_better:
-            gdf.loc[gdf.geometry.area > area_steps[i], "_score"] = j + 1
-        else:
-            gdf.loc[gdf.geometry.area > area_steps[j], "_score"] = i + 1
-
-    gdf["_score"] = list(gdf["_score"].max() + 1 - gdf["_score"])
-    gdf["_score"] = list(gdf["_score"] / gdf["_score"].max())
-    gdf["_score"] = gdf["_score"].fillna(0.0)  # never cleared a threshold -> worst score, not NaN
-    return list(gdf["_score"].round(3))
+    area = gdf.to_crs(gdf.estimate_utm_crs()).geometry.area.to_numpy()[:, None]
+    steps = np.unique(area_steps)
+    met = area > steps if large_is_better else area <= steps
+    return [float(x) for x in np.round(met.sum(axis=1) / len(steps), 3)]
 
 
 def polygons_to_points(poi: gpd.GeoDataFrame, street_edges: gpd.GeoDataFrame) -> gpd.GeoDataFrame:
@@ -255,6 +219,21 @@ def elasticity_from_linear_decay(decay: float, point: float) -> float:
     return -abs(decay) * point / (1 - abs(decay) * point)
 
 
+def _piecewise_log_score(v: np.ndarray, reference: float, elasticity: List[Sequence[float]]) -> np.ndarray:
+    """Integral of ``e(x)/x`` from ``reference`` to ``v`` for ``[lower_bound, e]`` pairs."""
+    processed = np.array([(-np.inf if lb is None else lb, e) for lb, e in elasticity], dtype=float)
+    processed = processed[np.argsort(processed[:, 0])]
+    lbs, es = processed[:, 0], processed[:, 1]
+    knots = np.log(np.maximum(lbs[1:], 1e-300))
+    steps = np.diff(es)
+
+    def antiderivative(x: np.ndarray) -> np.ndarray:
+        u = np.log(np.maximum(x, 1e-300))[:, None]
+        return es[0] * u[:, 0] + (np.maximum(u - knots, 0.0) * steps).sum(axis=1)
+
+    return antiderivative(v) - antiderivative(np.array([reference], dtype=float))
+
+
 def elasticity_based_score(
     value: Union[float, List[float], np.ndarray],
     reference: float,
@@ -272,8 +251,10 @@ def elasticity_based_score(
         steps: Integration steps, used only for the callable case.
 
     Returns:
-        Score(s) in ``(0, 1]``, decreasing as ``value`` moves away from
-        ``reference``.
+        ``exp(integral of e(x)/x from reference to value)``: 1 at
+        ``reference``, above 1 on its better side (cap or calibrate if
+        needed). The first piecewise elasticity also applies below its lower
+        bound.
 
     Raises:
         TypeError: If ``elasticity`` is not a float, callable, or piecewise list.
@@ -290,14 +271,7 @@ def elasticity_based_score(
         return q if np.ndim(value) > 0 else q[0]
 
     if isinstance(elasticity, (list, tuple)):
-        processed = np.array([(-np.inf if lb is None else lb, e) for lb, e in elasticity])
-        processed = processed[np.argsort(processed[:, 0])]
-        lbs, es = processed[:, 0], processed[:, 1]
-        result = np.empty_like(v)
-        for i, val in enumerate(v):
-            idx = np.searchsorted(lbs, val, side="right") - 1
-            result[i] = (val / reference) ** es[idx]
-        q[mask] = result
+        q[mask] = np.exp(_piecewise_log_score(v, reference, elasticity))
         return q if np.ndim(value) > 0 else q[0]
 
     if callable(elasticity):

@@ -7,7 +7,7 @@ repos:
   - repo: local
     hooks:
       - id: check-large-files
-        name: check large files (over 10 MB refused once, over 50 MB never)
+        name: check large files (over 10 MB refused once, over 49 MB never)
         entry: python3 tools/check_large_files.py
         language: system
         pass_filenames: false

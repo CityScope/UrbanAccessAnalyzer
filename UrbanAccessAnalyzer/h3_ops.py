@@ -1,49 +1,20 @@
-"""H3-specific utilities: point/polygon rasterization, raster ingest, and cell resampling, in Polars.
+"""Points, polygons and rasters to H3 cells, cell aggregation and resampling, in Polars.
 
-Consolidates the previous ``h3_utils.py`` (pandas/geopandas, mature but slow)
-and ``h3_polars.py`` (an incomplete polars port whose ``cells_in_geometry``
-was pandas code with only the type hint changed, and which was never
-imported anywhere else in the package) into one correct implementation.
+:func:`cells_in_geometry`, :func:`from_df` and :func:`from_raster` fill cells; :func:`resample` moves cell data to
+another resolution; :func:`to_gdf` builds the hexagons. Street edges to any polygon layer (H3 or not) go through
+:mod:`UrbanAccessAnalyzer.geometry_levels` and ``AccessibilityAnalyzer.to_level`` / ``to_h3`` (``geohierarchy``).
 
-Edge-to-any-polygon aggregation (the street-edges-to-H3 path previously
-covered by :func:`from_df` from :class:`AccessibilityAnalyzer`) now lives in
-the optional ``geohierarchy`` dependency, wired in through
-:mod:`UrbanAccessAnalyzer.geometry_levels` and
-:meth:`UrbanAccessAnalyzer.api.AccessibilityAnalyzer.to_level`/``to_h3`` --
-that path works against *any* polygon layer, not just H3 grids. This module
-keeps the remaining H3-specific pieces that have no ``geohierarchy``
-equivalent: rasterizing points/polygons/rasters directly into H3 cells
-(:func:`cells_in_geometry`, :func:`from_df`, :func:`from_raster`, used e.g. by
-:class:`UrbanAccessAnalyzer.api.PointsOfInterest`), re-aggregating H3 data
-onto a coarser resolution's parent cells (:func:`resample`), and building H3
-hexagon boundary geometries (:func:`to_gdf`).
-
-Methodology / sources:
-
-- H3 is Uber's hexagonal hierarchical spatial index:
-  https://h3geo.org/docs. Cell ids are opaque 64-bit strings; each
-  resolution (0-15) subdivides the previous one into ~7 children.
-- Polygon-to-cell rasterization (:func:`cells_in_geometry`) uses
-  ``h3.h3shape_to_cells`` (stable "center-of-cell-inside-polygon" containment)
-  and ``h3.h3shape_to_cells_experimental`` (H3's newer, still-experimental
-  API: https://h3geo.org/docs/library/experimental) for the ``full``,
-  ``overlap``, ``bbox_overlap`` and ``center_overlap`` containment
-  strategies, since H3 itself has no stable API for those.
-  H3 has no bulk/vectorized polyfill entry point, so this step is a
-  Python loop over input geometries -- fine here because POI/polygon counts
-  are orders of magnitude smaller than the street-graph edge counts the
-  rest of the package optimizes for.
-- :func:`aggregate` is fully vectorized Polars (explode + group_by/agg
-  expression chains): supports ``first/last/min/max/mean/sum`` and two
-  spatial-specific reducers, ``density`` (value normalized by cell area in
-  m^2, via ``h3.cell_area``) and ``distribute`` (a value split evenly across
-  every cell a source geometry overlaps).
+* Cell ids are 64-bit; each resolution (0-15) splits a cell into about 7 (https://h3geo.org/docs).
+* ``center`` containment uses ``h3.h3shape_to_cells``; ``full``, ``overlap``, ``bbox_overlap`` and ``center_overlap``
+  use H3's experimental polyfill (https://h3geo.org/docs/library/experimental). Both loop over the geometries.
+* :func:`aggregate` supports ``first/last/min/max/mean/sum``, ``density`` (value per m2 of cell) and ``distribute``
+  (a value split evenly over the cells its geometry overlaps).
 """
 
 from __future__ import annotations
 
 import warnings
-from typing import Dict, List, Literal, Optional, Union
+from typing import TYPE_CHECKING, Dict, List, Literal, Optional, Union
 
 import h3
 import math
@@ -53,6 +24,9 @@ import polars as pl
 import shapely
 
 from . import geometry_ops, raster_ops
+
+if TYPE_CHECKING:
+    from geohierarchy import AggregationStrategy
 
 POLYGON_TYPES = ("Polygon", "MultiPolygon")
 POINT_TYPES = ("Point",)
@@ -220,14 +194,14 @@ def from_df(
 
 def from_raster(
     raster: Union[np.ndarray, str],
-    aoi=None,
+    aoi: object = None,
     resolution: int = 10,
     contain: ContainMode = "center_overlap",
     method: Union[str, Dict[str, str]] = "distribute",
     value_order: Optional[List] = None,
-    transform=None,
-    crs=None,
-    nodata=None,
+    transform: object = None,
+    crs: object = None,
+    nodata: object = None,
 ) -> pl.DataFrame:
     """Rasterize a raster dataset into aggregated H3 cells.
 
@@ -260,92 +234,8 @@ def from_raster(
     return from_df(vec, resolution=resolution, columns=["value"], value_order=order, contain=contain, method=method)
 
 
-def from_raster_centroid(
-    raster_path: str,
-    aoi=None,
-    resolution: int = 10,
-    agg: Union[str, "AggregationStrategy"] = "sum",
-    row_chunk: int = 500,
-) -> pl.DataFrame:
-    """Map each raster pixel's *center* straight to its H3 cell, in bounded-size row-bands.
-
-    A much cheaper alternative to :func:`from_raster` for rasters whose
-    pixels are comparable to or larger than the target H3 resolution's
-    cells (e.g. a ~100m WorldPop pixel vs. an H3 resolution-10 cell, ~140m
-    across): :func:`from_raster` -> :func:`UrbanAccessAnalyzer.raster_ops.vectorize`
-    turns *every pixel* into an explicit Shapely polygon before H3-
-    polyfilling it, which scales with total pixel count and can exhaust
-    memory on a large AOI (confirmed via repeated real OOM kills on a
-    full-metro WorldPop crop at resolution 10). This instead computes each
-    pixel's center coordinate via plain affine arithmetic on NumPy arrays
-    (no geometry objects at all) and maps it to an H3 cell with
-    ``h3ronpy.vector.coordinates_to_cells`` -- one vectorized, Arrow-native
-    call per row-band.
-
-    For a summable ``agg`` (the population use case), a pixel is never
-    mapped straight to ``resolution`` if that would be coarser than the
-    pixel itself. Centroid-only assignment has a real error mode: a pixel
-    whose *center* falls in cell A but whose square footprint partially
-    overlaps neighbor cell B contributes 100% of its value to A and 0% to
-    B. That error's *absolute* size scales with the assignment
-    resolution's cell size, so assigning directly at a coarse target
-    resolution (a big cell) can distort that cell's density by more than a
-    couple percent. Instead, this picks the H3 resolution whose average
-    cell area (:func:`h3.average_hexagon_area`) is closest to the pixel's
-    own area, assigns pixels there (bounding the mismatch to that much
-    smaller cell size), then aggregates up to ``resolution`` via
-    :func:`resample` (``method="sum"``) -- an exact, purely index-based
-    parent/child rollup with no additional approximation, so every target
-    cell's total is the sum of exactly the fine cells nested under it.
-    ``sum(value)`` is therefore identical whether pixels are assigned
-    directly at ``resolution`` or via this finer intermediate step; only
-    the *per-cell* distribution (density) accuracy improves.
-
-    Args:
-        raster_path: Path to a raster file (cropped to ``aoi`` internally
-            via :func:`UrbanAccessAnalyzer.raster_ops.read_raster`, which
-            uses an exact polygon mask, not just a bounding-box crop, and
-            reprojected to a metric CRS so pixel area is measured in true
-            m^2 rather than degrees).
-        aoi: Area of interest to crop the raster to.
-        resolution: Target H3 resolution.
-        agg: Aggregation across pixels landing in the same cell -- a
-            :class:`~geohierarchy.aggregation.AggregationStrategy` (e.g.
-            ``Sum()``, ``Mean()``, ``Max()``) if the optional
-            ``geohierarchy`` dependency is installed, or one of the plain
-            string reducers polars' ``group_by(...).agg`` understands
-            (``"sum"``, ``"mean"``, ``"max"``, ...) otherwise. Only a sum
-            (the default) gets the pixel-matched-resolution treatment
-            above -- summing nests exactly across resolutions, but a mean
-            or max computed at a fine resolution is not equivalent to the
-            same reducer computed directly at a coarser one, so non-sum
-            aggregations are assigned directly at ``resolution``.
-        row_chunk: Number of raster rows processed per batch. Bounds peak
-            memory to one row-band's worth of pixel coordinates/H3 cells
-            regardless of the overall raster size.
-
-    Returns:
-        Polars DataFrame with ``h3_cell`` and ``value`` columns, one row
-        per H3 cell within ``resolution``'s grid with at least one
-        contributing pixel.
-    """
-    import h3
-    import h3ronpy
-    import h3ronpy.vector as h3v
-    import pyproj
-
-    # `projected=False` (the default) is required for correctness, not just
-    # convenience: `projected=True` reprojects the *data array itself*, which
-    # resamples/interpolates pixel values and does not exactly preserve their
-    # sum (confirmed: a real run dropped from 4,969,238 to 4,447,181 total
-    # population purely from that reprojection step). Pixel area for the
-    # resolution-matching below is instead computed geodesically from the
-    # untouched raster's degree-sized transform, never touching `array`.
-    array, transform, crs = raster_ops.read_raster(raster_path, aoi=aoi)
-    height, width = array.shape[-2], array.shape[-1]
-    to_wgs84 = pyproj.Transformer.from_crs(crs, "EPSG:4326", always_xy=True)
-    agg_expr = _resolve_pixel_agg(agg)
-
+def _is_sum_agg(agg: Union[str, "AggregationStrategy"]) -> bool:
+    """Whether ``agg`` is a sum (string or ``geohierarchy.Sum``)."""
     is_sum = isinstance(agg, str) and agg == "sum"
     try:
         from geohierarchy import Sum as _Sum
@@ -353,68 +243,102 @@ def from_raster_centroid(
         is_sum = is_sum or isinstance(agg, _Sum)
     except ImportError:
         pass
+    return is_sum
 
-    # `max(resolution, best_matching)` only ever picks a *finer* assign resolution
-    # than requested (handling "target cells bigger than the pixel" by assigning
-    # fine-then-summing-up, which `resample` can do exactly). It silently did
-    # nothing for the opposite, equally real case -- a target resolution *finer*
-    # than the pixel itself (e.g. a ~97m WorldPop pixel vs. an H3 res-11 cell,
-    # ~46m across) -- where it degenerated to plain centroid assignment: every
-    # pixel landed in whichever single fine cell contained its center, leaving
-    # every *other* fine cell physically under that same pixel with zero
-    # population. Those cells then failed the "has population" test used
-    # elsewhere to decide which cells even appear on the map, so real,
-    # populated, street-adjacent areas silently vanished. `oversample_n`
-    # subdivides each such pixel into an n x n sub-point grid (population split
-    # evenly, so the total is still exact) instead of collapsing it to one point.
+
+def _sum_assignment(transform, crs, height: int, width: int, resolution: int) -> tuple[int, int]:
+    """``(resolution to assign pixels at, sub-points per pixel side)`` for a sum."""
+    import h3
+
+    pixel_area_m2 = _pixel_area_m2(transform, crs, height, width)
+    best_res = _best_matching_resolution(pixel_area_m2)
+    if best_res > resolution:
+        # Pixels smaller than the target cells: assign finer, sum up later.
+        return best_res, 1
+    # Pixels larger than the cells: split them into n x n sub-points, or cells
+    # under a pixel but away from its centre get no population.
+    target_area_m2 = h3.average_hexagon_area(resolution, unit="m^2")
+    return resolution, max(1, math.ceil(math.sqrt(pixel_area_m2 / target_area_m2)))
+
+
+def _block_cells(
+    block: np.ndarray, row_off: int, transform, to_wgs84, resolution: int, oversample_n: int
+) -> Optional[pl.DataFrame]:
+    """``h3_cell, value`` of every finite pixel (or sub-point) of a row band."""
+    import h3ronpy
+    import h3ronpy.vector as h3v
+
+    finite = np.isfinite(block)
+    if not finite.any():
+        return None
+
+    rows, cols = np.nonzero(finite)
+    values = block[rows, cols]
+    if oversample_n > 1:
+        n = oversample_n
+        sub = (np.arange(n) + 0.5) / n
+        off_r, off_c = np.meshgrid(sub, sub, indexing="ij")
+        off_r, off_c = off_r.ravel(), off_c.ravel()
+        rows = np.repeat(rows, n * n) + np.tile(off_r, len(values))
+        cols = np.repeat(cols, n * n) + np.tile(off_c, len(values))
+        values = np.repeat(values, n * n) / (n * n)
+    else:
+        rows = rows + 0.5
+        cols = cols + 0.5
+    px = transform.a * cols + transform.b * (rows + row_off) + transform.c
+    py = transform.d * cols + transform.e * (rows + row_off) + transform.f
+    lon, lat = to_wgs84.transform(px, py)
+
+    cells = h3v.coordinates_to_cells(np.asarray(lat), np.asarray(lon), resolution)
+    # .to_pylist() is needed: wrapping the arro3 array directly in polars used
+    # many GB and crashed in group_by.
+    cell_list = h3ronpy.cells_to_string(cells).to_pylist()
+    return pl.DataFrame({"h3_cell": cell_list, "value": values})
+
+
+def from_raster_centroid(
+    raster_path: str,
+    aoi: object = None,
+    resolution: int = 10,
+    agg: Union[str, "AggregationStrategy"] = "sum",
+    row_chunk: int = 500,
+) -> pl.DataFrame:
+    """Put each raster pixel in the H3 cell of its centre, without polygons.
+
+    Cheaper than :func:`from_raster` when pixels are not much smaller than the
+    cells. For a sum, pixels smaller than the cells are assigned at a finer
+    resolution and rolled up, and larger pixels are split into sub-points.
+
+    Args:
+        raster_path: Raster file.
+        aoi: Area the raster is cropped to.
+        resolution: H3 resolution of the result.
+        agg: ``geohierarchy`` strategy or polars reducer name.
+        row_chunk: Raster rows per batch (bounds memory).
+
+    Returns:
+        ``h3_cell, value``, one row per cell with data.
+    """
+    import pyproj
+
+    # Not projected=True: resampling the array would not keep its sum.
+    array, transform, crs = raster_ops.read_raster(raster_path, aoi=aoi)
+    height, width = array.shape[-2], array.shape[-1]
+    to_wgs84 = pyproj.Transformer.from_crs(crs, "EPSG:4326", always_xy=True)
+    agg_expr = _resolve_pixel_agg(agg)
+
     assign_resolution = resolution
     oversample_n = 1
-    if is_sum:
-        pixel_area_m2 = _pixel_area_m2(transform, crs, height, width)
-        best_res = _best_matching_resolution(pixel_area_m2)
-        if best_res > resolution:
-            assign_resolution = best_res
-        else:
-            target_area_m2 = h3.average_hexagon_area(resolution, unit="m^2")
-            oversample_n = max(1, math.ceil(math.sqrt(pixel_area_m2 / target_area_m2)))
+    if _is_sum_agg(agg):
+        assign_resolution, oversample_n = _sum_assignment(transform, crs, height, width, resolution)
 
     parts: List[pl.DataFrame] = []
     for row_off in range(0, height, row_chunk):
         row_end = min(row_off + row_chunk, height)
         block = array[..., row_off:row_end, :]
-        finite = np.isfinite(block)
-        if not finite.any():
-            continue
-
-        rows, cols = np.nonzero(finite)
-        values = block[rows, cols]
-        # Pixel-center coordinates in the raster's own (projected) CRS, via plain
-        # affine arithmetic on NumPy arrays -- no per-pixel geometry of any kind.
-        if oversample_n > 1:
-            n = oversample_n
-            sub = (np.arange(n) + 0.5) / n
-            off_r, off_c = np.meshgrid(sub, sub, indexing="ij")
-            off_r, off_c = off_r.ravel(), off_c.ravel()
-            rows = np.repeat(rows, n * n) + np.tile(off_r, len(values))
-            cols = np.repeat(cols, n * n) + np.tile(off_c, len(values))
-            values = np.repeat(values, n * n) / (n * n)
-        else:
-            rows = rows + 0.5
-            cols = cols + 0.5
-        px = transform.a * cols + transform.b * (rows + row_off) + transform.c
-        py = transform.d * cols + transform.e * (rows + row_off) + transform.f
-        lon, lat = to_wgs84.transform(px, py)
-
-        cells = h3v.coordinates_to_cells(np.asarray(lat), np.asarray(lon), assign_resolution)
-        # `h3ronpy`'s output is an arro3 Array; wrapping it directly in a `pl.Series`/
-        # DataFrame looks fine on the surface but triggers pathological (multi-GB,
-        # thread-pool-breaking) memory blowup the moment it hits a threaded polars
-        # operation like `group_by` (confirmed via a minimal 80,974-point repro:
-        # >12GB and a crash raw, vs. 104MB and 8ms materialized). `.to_pylist()`
-        # first avoids whatever zero-copy/foreign-buffer path causes that.
-        cell_list = h3ronpy.cells_to_string(cells).to_pylist()
-        part = pl.DataFrame({"h3_cell": cell_list, "value": values})
-        parts.append(part.group_by("h3_cell").agg(agg_expr))
+        part = _block_cells(block, row_off, transform, to_wgs84, assign_resolution, oversample_n)
+        if part is not None:
+            parts.append(part.group_by("h3_cell").agg(agg_expr))
 
     if not parts:
         return pl.DataFrame({"h3_cell": [], "value": []}, schema={"h3_cell": pl.Utf8, "value": pl.Float64})
@@ -425,6 +349,7 @@ def from_raster_centroid(
     return resample(fine, target_resolution=resolution, columns=["value"], method="sum")
 
 
+# Pixel area is computed geodesically: reprojecting the array (projected=True) resamples it and changes its sum.
 def _pixel_area_m2(transform, crs, height: int, width: int) -> float:
     """Approximate area of one raster pixel in m^2, without reprojecting/touching the data array.
 
