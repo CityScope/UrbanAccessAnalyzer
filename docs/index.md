@@ -3,6 +3,8 @@ title: UrbanAccessAnalyzer
 headline: "What can each street reach?"
 lead: "Access from every street and H3 cell to schools, stops, parks or any OpenStreetMap feature."
 start: getting-started/installation/
+examples: examples/walkability_map/
+art: "Streets within 5, 10 and 15 minutes on foot of Central Square"
 steps:
   - title: Area
     text: "A place name or a file."

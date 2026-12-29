@@ -17,13 +17,12 @@
       <p class="ml-lead">{{ m.lead or config.site_description }}</p>
       <p class="ml-actions">
         {% if m.start %}<a class="ml-btn ml-btn--solid" href="{{ m.start | url }}">Get started</a>{% endif %}
-        {% if config.extra.api %}<a class="ml-btn" href="{{ 'api/' | url }}">API reference</a>{% endif %}
+        {% if m.examples %}<a class="ml-btn" href="{{ m.examples | url }}">Examples</a>{% endif %}
+        {% if m.api %}<a class="ml-btn" href="{{ m.api | url }}">API reference</a>{% elif config.extra.api %}<a class="ml-btn" href="{{ 'api/' | url }}">API reference</a>{% endif %}
         <a class="ml-btn" href="{{ config.repo_url }}">GitHub</a>
       </p>
     </div>
-    <div class="ml-mosaic" aria-hidden="true">
-      {% for i in range(56) %}<span class="c{{ (i * 7 + (i // 8) * 3 + (i // 5)) % 5 }}"></span>{% endfor %}
-    </div>
+    <div><img class="ml-art" src="{{ 'assets/hero.svg' | url }}" alt="{{ m.art or '' }}" width="800" height="600"></div>
   </section>
 
   {% if m.steps %}

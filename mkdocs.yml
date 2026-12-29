@@ -20,9 +20,20 @@ theme:
     repo: fontawesome/brands/github
     logo: material/walk
   palette:
-    scheme: default
-    primary: white
-    accent: red
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: white
+      accent: red
+      toggle:
+        icon: material/weather-night
+        name: Dark mode
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: black
+      accent: red
+      toggle:
+        icon: material/weather-sunny
+        name: Light mode
   features:
     - navigation.tabs
     - navigation.sections
