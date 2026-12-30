@@ -6,7 +6,7 @@ authors = [
 ]
 description = "Use graphs and OSM data to compute isochrones and accessibility to services"
 readme = "README.md"
-requires-python = ">=3.11"
+requires-python = ">=3.11.5"
 license = "EUPL-1.2"
 
 dependencies = [

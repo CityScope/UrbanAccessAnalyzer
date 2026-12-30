@@ -402,8 +402,8 @@ def snap_points(
             matching ``edges``).
         edges: Directed edge table (``u, v, length_m, geometry_wkb``, plus
             extra attribute columns).
-        point_geoms: Array of shapely ``Point`` geometries, in the same CRS
-            as ``nodes``/``edges``.
+        point_geoms: Array of shapely geometries, in the same CRS as
+            ``nodes``/``edges``; lines and polygons use a point on them.
         max_dist: Maximum snap distance; points farther than this from every
             edge are not snapped (returned as ``None``).
         min_edge_length: If the projected point falls within this distance of
@@ -416,6 +416,7 @@ def snap_points(
         length as ``point_geoms`` giving the node id each point was snapped
         to (``None`` where no edge was within ``max_dist``).
     """
+    point_geoms = shapely.point_on_surface(point_geoms)  # places may be lines or polygons
     if len(point_geoms) == 0:
         return nodes, edges, []
 
@@ -493,7 +494,8 @@ def nearest_nodes(nodes: pl.DataFrame, point_geoms: np.ndarray, max_dist: Option
 
     Args:
         nodes: Node table (``node_id, x, y``), projected CRS.
-        point_geoms: Array of shapely ``Point`` geometries in the same CRS.
+        point_geoms: Array of shapely geometries in the same CRS; lines and
+            polygons use a point on them.
         max_dist: Maximum search distance; points with no node within this
             distance return ``None``.
 
@@ -501,6 +503,7 @@ def nearest_nodes(nodes: pl.DataFrame, point_geoms: np.ndarray, max_dist: Option
         List (same length as ``point_geoms``) of nearest ``node_id`` or
         ``None``.
     """
+    point_geoms = shapely.point_on_surface(point_geoms)  # places may be lines or polygons
     node_points = shapely.points(nodes["x"].to_numpy(), nodes["y"].to_numpy())
     tree = STRtree(node_points)
     idx = tree.nearest(point_geoms)

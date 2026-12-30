@@ -4,15 +4,15 @@ Each POI type is described by a small config dict::
 
     {
         "name": "groceries",           # label, also the output column name
-        "query": osm_io.groceries,     # callable(bounds) -> POI table, see osm_io
+        "query": poi.groceries,        # callable(bounds) -> POI table, see pygeofeatures.poi
         "geometry": "Point",           # "Point" or "Polygon" (e.g. parks)
         "importance": 8,               # relative weight in the final score
         "max_distance": 1500,          # meters walked beyond which the POI is worthless
         "icon": "🛒",                  # optional emoji shown on the maps
     }
 
-``query`` can be an OSM query (:mod:`UrbanAccessAnalyzer.osm_io`,
-:func:`UrbanAccessAnalyzer.osm_io.tag_query`) or your own file
+``query`` can be an OSM query (:mod:`pygeofeatures.poi`,
+:func:`pygeofeatures.poi.tag_query`) or your own file
 (:func:`query_from_file`).
 
 Grading, per POI type:

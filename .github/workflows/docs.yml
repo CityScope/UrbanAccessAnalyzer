@@ -23,6 +23,7 @@ jobs:
           python-version: "3.12"
       # The package is not installed: the API pages are read from the source.
       - run: pip install -r docs/requirements.txt
+      - run: python3 tools/docs_outputs.py fetch
       - run: mkdocs build --strict --site-dir site
       - uses: actions/upload-pages-artifact@v5
         with:

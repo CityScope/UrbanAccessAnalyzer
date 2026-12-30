@@ -3,7 +3,7 @@
 Results are a street-edges GeoDataFrame or an H3 Polars table:
 
     AreaOfInterest -> StreetNetwork (osm_io + graph_ops)
-                   -> PointsOfInterest (osm_io + scoring)
+                   -> PointsOfInterest (pygeofeatures.poi + scoring)
     StreetNetwork + PointsOfInterest -> AccessibilityAnalyzer (isochrones) -> .to_gdf() / .to_h3()
 """
 
@@ -17,6 +17,7 @@ import numpy as np
 import polars as pl
 import shapely
 
+from pygeofeatures import poi
 from pygeofeatures.osm import download_geofabrik
 
 from . import geometry_levels, graph_ops, h3_ops, isochrones, osm_io, routing, scoring, utils
@@ -338,7 +339,7 @@ class PointsOfInterest:
 
         Args:
             kind: One of the convenience functions in
-                :mod:`UrbanAccessAnalyzer.osm_io`: ``"schools"``,
+                :mod:`pygeofeatures.poi`: ``"schools"``,
                 ``"healthcare"``, ``"groceries"``, ``"shops"``,
                 ``"restaurants"``, ``"libraries"``, ``"pharmacies"``,
                 ``"gyms"``, ``"cinemas"``, ``"bus_stops"``, ``"green_areas"``.
@@ -348,14 +349,14 @@ class PointsOfInterest:
 
         Returns:
             A new :class:`PointsOfInterest`, with geometry in EPSG:4326 (see
-            :func:`UrbanAccessAnalyzer.osm_io.load_pois`).
+            :func:`pygeofeatures.poi.load_pois`).
 
         Raises:
             ValueError: For an unrecognized ``kind``.
         """
-        fn = getattr(osm_io, kind, None)
+        fn = getattr(poi, kind, None)
         if fn is None:
-            raise ValueError(f"Unknown POI kind {kind!r}; see UrbanAccessAnalyzer.osm_io for available queries.")
+            raise ValueError(f"Unknown POI kind {kind!r}; see pygeofeatures.poi for available queries.")
         return cls(fn(bounds, pbf_path=pbf_path), crs="EPSG:4326")
 
     def assign_score_by_values(self, column: str, value_priority: list, out_column: str = "poi_score") -> "PointsOfInterest":

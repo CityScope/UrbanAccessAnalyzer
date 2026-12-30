@@ -6,3 +6,4 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: python3 tools/check_large_files.py --hard
+      - run: python3 tools/docs_outputs.py check

@@ -3,7 +3,7 @@ import polars as pl
 import pytest
 import shapely
 
-from UrbanAccessAnalyzer import api, grading, osm_io
+from UrbanAccessAnalyzer import api, grading
 
 
 def _network(sample_pbf_path, sample_aoi):
@@ -16,11 +16,6 @@ def _specs():
         {"name": "a", "query": None, "geometry": "Point", "importance": 3, "max_distance": 800},
         {"name": "b", "query": None, "geometry": "Polygon", "importance": 1, "max_distance": 800},
     ]
-
-
-def test_tag_query_returns_callable():
-    q = osm_io.tag_query("amenity", "dentist")
-    assert callable(q) and q.__name__ == "amenity_dentist"
 
 
 def test_check_specs_rejects_bad_geometry():
