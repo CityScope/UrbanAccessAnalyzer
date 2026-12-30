@@ -85,7 +85,6 @@ feed_audit.csv
 feed_size_audit.csv
 feeds_dropped_by_analysis_date.csv
 score_audit.csv
-ptlos_by_state.csv
 stops_signature.txt
 h3_scheme_v*.txt
 

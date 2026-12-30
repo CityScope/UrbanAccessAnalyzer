@@ -6,12 +6,9 @@
 |---|---|
 | street networks from OSM, routing, isochrones, access to points of interest, centrality, access against population | GTFS and transit scores, census loaders (pyCensus), generic H3 (geohierarchy), OSM reading (pygeofeatures), generic maps (fancymaps) |
 
-```
-geohierarchy < pygeofeatures | fancymaps < pyCensus | pyGTFSHandler < UrbanAccessAnalyzer < transitLOS < TransitLOSStudies
-```
+* An independent package on top of its dependencies in `pyproject.toml`; its code and docs name no package that uses it.
 
-* Never import upward or sideways.
-* Shared code goes in the lowest layer that needs it; search the lower layers before writing it.
+* Search the dependencies before writing a function: shared code goes in the lowest package that needs it.
 * Check `pyproject.toml` before adding a dependency.
 
 ## 2. Structure

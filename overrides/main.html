@@ -25,6 +25,12 @@
     <div><img class="ml-art" src="{{ 'assets/hero.svg' | url }}" alt="{{ m.art or '' }}" width="800" height="600"></div>
   </section>
 
+  {% if m.map %}
+  <section class="ml-section">
+    <iframe class="ml-map" src="{{ m.map | url }}" title="Example map" loading="lazy"></iframe>
+  </section>
+  {% endif %}
+
   {% if m.steps %}
   <section class="ml-section">
     <h2>How it works</h2>

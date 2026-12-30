@@ -1,7 +1,7 @@
 """Build the API pages for mkdocs-gen-files: one page per module, grouped by topic, and an index.
 
 Settings are ``extra.api`` of ``mkdocs.yml``: ``package``, ``src``, ``topics`` (title to list of subpackage or module
-names), and optionally ``skip_views`` and ``frontend``.
+names), and optionally ``skip_views``, ``frontend`` and ``frontend_text``.
 """
 import ast
 import re
@@ -79,7 +79,7 @@ with mkdocs_gen_files.open("api/SUMMARY.md", "w") as f:
 
 if CONFIG.get("frontend"):   # one page with the header comment of each browser file
     with mkdocs_gen_files.open("browser.md", "w") as f:
-        f.write("# Browser API\n\nAll under `window.FancyMaps`.\n\n")
+        f.write(f"# Browser API\n\n{CONFIG.get('frontend_text', '')}\n\n")
         for path in sorted((REPO / CONFIG["frontend"]).glob("*.js")):
             head = path.read_text(encoding="utf-8").split("*/")[0].replace("/*", "")
             f.write(f"## `{path.name}`\n\n{' '.join(head.split())}\n\n")

@@ -1,7 +1,7 @@
 """Street network -> CSR graph, point snapping, and the edge <-> H3 cell records used by fast multi-source searches.
 
 `CsrNetwork` takes the node/edge tables of a `StreetNetwork` (projected metres; `StreetNetwork.save` folders load with `CsrNetwork.load`, read-only) and gives
-  * `indptr / adj / w`        undirected CSR graph (float32 metres), ready for compiled searches (transitlos.access.core.multilabel_search),
+  * `indptr / adj / w`        undirected CSR graph (float32 metres), ready for compiled searches,
   * `snap(lat, lon)`          each point becomes two sources: the two ends of the nearest edge, offset by the snap distance plus the position along the edge
                               (what splitting the edge at the point would give),
   * `edge_cell_records(res)`  for every H3 cell the streets touch, the edges that touch it with the stretch [a, b] of each edge inside the cell. The

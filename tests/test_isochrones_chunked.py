@@ -1,7 +1,6 @@
 """Correctness test: chunked vs. unchunked compute_node_access must agree.
 
-Highest-priority test for the H3-chunked isochrone pipeline (see
-`TransitLOSStudies/CS_transitLOS/docs/H3_CHUNKED_PIPELINE_DESIGN.md`): a
+Highest-priority test for the H3-chunked isochrone pipeline: a
 subtle bug in the chunking/merge logic would silently produce wrong
 access_score values for every city, not just the ones OOMing on the
 unchunked path. This runs the small real sample OSM extract both ways and
