@@ -1924,7 +1924,7 @@ wheels = [
 [[package]]
 name = "fancymaps"
 version = "0.1.0"
-source = { git = "https://github.com/CityScope/fancymaps.git#1e71bfe0f3af09c906f12fc14db40229be703f53" }
+source = { git = "https://github.com/CityScope/fancymaps.git#e97049eed755c02b06ca3d56c36ab416689c68dc" }
 dependencies = [
     { name = "branca" },
     { name = "folium" },
@@ -2237,7 +2237,7 @@ wheels = [
 [[package]]
 name = "geohierarchy"
 version = "1.0.0"
-source = { git = "https://github.com/CityScope/geohierarchy.git#355755ad5d044edc3778d9930ea05f3ba15ebdaa" }
+source = { git = "https://github.com/CityScope/geohierarchy.git#eeadabcab36fdd338e1a668060a74c2bde058d5e" }
 dependencies = [
     { name = "fiona" },
     { name = "geopandas" },
@@ -5655,7 +5655,7 @@ wheels = [
 [[package]]
 name = "pycensus"
 version = "1.1.0"
-source = { git = "https://github.com/CityScope/pyCensus.git#a0fbe8218a5e9d2e8c148222b3b8344710e42a8a" }
+source = { git = "https://github.com/CityScope/pyCensus.git#171c11bde66013fe39695fff42ae40a4dec32a43" }
 dependencies = [
     { name = "geohierarchy" },
     { name = "geopandas" },
@@ -5676,6 +5676,7 @@ dependencies = [
     { name = "shapely" },
     { name = "tqdm" },
     { name = "us" },
+    { name = "xlrd" },
 ]
 
 [[package]]
@@ -5770,7 +5771,7 @@ wheels = [
 [[package]]
 name = "pygeofeatures"
 version = "0.1.0"
-source = { git = "https://github.com/CityScope/pyGeoFeatures.git#878a0af6929352c784349a7ef22298524ae1f74a" }
+source = { git = "https://github.com/CityScope/pyGeoFeatures.git#bf4bec11471dace329e59f3c1b57d9d6284b2215" }
 dependencies = [
     { name = "duckdb" },
     { name = "geohierarchy" },
@@ -8364,6 +8365,15 @@ source = { registry = "https://pypi.org/simple" }
 sdist = { url = "https://files.pythonhosted.org/packages/bf/60/bc7a980fc78837d6ef8f5940cca4cadc433364503a4c4d42e2a7a0de3231/widgetsnbextension-4.0.16.tar.gz", hash = "sha256:adeea0ae78f0856ee4945f413299801b82a0a01416303301f39a704282a37b73", size = 1111094, upload-time = "2026-08-18T08:52:55.859Z" }
 wheels = [
     { url = "https://files.pythonhosted.org/packages/34/95/40e17e20046b7bc820d29d09ae84ec157ec8dd6e6f6cd722626292c31b2e/widgetsnbextension-4.0.16-py3-none-any.whl", hash = "sha256:a31a8774885b96fe825462f5d6496166f0c7cae111195b6465c801d230eb5a4e", size = 2225148, upload-time = "2026-08-18T08:52:53.736Z" },
+]
+
+[[package]]
+name = "xlrd"
+version = "2.0.2"
+source = { registry = "https://pypi.org/simple" }
+sdist = { url = "https://files.pythonhosted.org/packages/07/5a/377161c2d3538d1990d7af382c79f3b2372e880b65de21b01b1a2b78691e/xlrd-2.0.2.tar.gz", hash = "sha256:08b5e25de58f21ce71dc7db3b3b8106c1fa776f3024c54e45b45b374e89234c9", size = 100167, upload-time = "2025-06-14T08:46:39.039Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/1a/62/c8d562e7766786ba6587d09c5a8ba9f718ed3fa8af7f4553e8f91c36f302/xlrd-2.0.2-py2.py3-none-any.whl", hash = "sha256:ea762c3d29f4cca48d82df517b6d89fbce4db3107f9d78713e48cd321d5c9aa9", size = 96555, upload-time = "2025-06-14T08:46:37.766Z" },
 ]
 
 [[package]]
